@@ -1,80 +1,153 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
 using UnityEngine;
+using UnityEngine.UI;
 using ArabicSupport;
 using TMPro;
 
 [RequireComponent(typeof(TextMeshProUGUI))]
 public class NewFarsiTypewriter : MonoBehaviour
 {
-    [Header("Settings")]
-    public float startDelay = 0.2f; 
+    [Header("Typewriter Settings")]
+    public bool typeWriterEffect;
     public float typeCharTime = 0.05f;
-
+    public bool autoResetText;
+    
     private TextMeshProUGUI _textUI;
-    private string _lastObservedText = "";
-    private Coroutine _typingCoroutine;
-    private bool _isInternalChange = false;
+    private string _rawText;
+    private string _finalProcessedText;
+    public int len;
+    
+    private StringBuilder _builder = new StringBuilder();
+    
+    private float _boxHeight;
+    private float _counter;
+    private bool _canReset;
 
     void Awake()
     {
         _textUI = GetComponent<TextMeshProUGUI>();
-        // Required for ArabicFixer to look right
-        _textUI.isRightToLeftText = false; 
-        _textUI.alignment = TextAlignmentOptions.TopRight;
-    }
-
-    void LateUpdate()
-    {
-        // If the AI API (or anything else) changed the text component's string
-        if (_textUI.text != _lastObservedText && !_isInternalChange)
-        {
-            string newTextFromAPI = _textUI.text;
-            _lastObservedText = newTextFromAPI;
-
-            // Stop any current typing and restart with the new text
-            if (_typingCoroutine != null) StopCoroutine(_typingCoroutine);
-            _typingCoroutine = StartCoroutine(TypeTextCoroutine(newTextFromAPI));
-        }
-    }
-
-    private IEnumerator TypeTextCoroutine(string rawText)
-    {
-        // 1. Clear the UI so the raw/broken AI text isn't visible
-        _isInternalChange = true;
-        _textUI.text = "";
-        _isInternalChange = false;
-
-        // 2. The 0.2s Offset you requested
-        yield return new WaitForSeconds(startDelay);
-
-        if (string.IsNullOrEmpty(rawText)) yield break;
-
-        string currentProgress = "";
-        foreach (char c in rawText)
-        {
-            currentProgress += c;
-
-            // Process for Persian connectivity and line order
-            string processed = ProcessPersianText(currentProgress);
-
-            _isInternalChange = true;
-            _textUI.text = processed;
-            _lastObservedText = processed; // Update this so LateUpdate doesn't loop
-            _isInternalChange = false;
-
-            yield return new WaitForSeconds(typeCharTime);
-        }
-    }
-
-    private string ProcessPersianText(string input)
-    {
-        // Fixes the Persian letters (connecting shapes)
-        string fixedText = ArabicFixer.Fix(input, true, true);
         
-        // Handle multi-line: ArabicFixer + TMP often requires reversed lines
-        string[] lines = fixedText.Split('\n');
-        Array.Reverse(lines);
-        return string.Join("\n", lines);
+        // --- KEEP THESE TMP SETTINGS OFF ---
+        _textUI.isRightToLeftText = false; 
+        _textUI.alignment = TextAlignmentOptions.TopRight; 
+        // ---
+        
+        FixAndPrepareText(_textUI.text);
+    }
+
+    private void Start()
+    {
+        _boxHeight = _textUI.rectTransform.rect.height;
+    }
+
+    public void SetText(string newRawFarsiText)
+    {
+        StopAllCoroutines();
+        FixAndPrepareText(newRawFarsiText);
+
+        if (typeWriterEffect)
+        {
+            StartTyping();
+        }
+        else
+        {
+            _textUI.text = _finalProcessedText;
+        }
+    }
+
+    private void FixAndPrepareText(string rawText)
+    {
+        _rawText = rawText;
+        string[] lines = rawText.Split('\n');
+
+        for (int i = 0; i < lines.Length; i++)
+        {
+            // Fix each line individually
+            lines[i] = ArabicFixer.Fix(lines[i], true, true);
+        }
+    
+        // Join them normally - TMP handles the top-to-bottom order correctly
+        _finalProcessedText = string.Join("\n", lines);
+
+        _textUI.text = "";
+        _builder.Clear();
+        _counter = 0;
+    }
+
+    public void StartTyping()
+    {
+        StopAllCoroutines();
+        _builder.Clear();
+        StartCoroutine(TypeTextCoroutine());
+    }
+    
+    public void StopTyping()
+    {
+        StopAllCoroutines();
+    }
+
+    public void ResetText()
+    {
+        _canReset = true;
+    }
+
+    private IEnumerator TypeTextCoroutine()
+    {
+        if (string.IsNullOrEmpty(_rawText))
+        {
+            yield break;
+        }
+        
+        _counter = 0;
+        _builder.Clear();
+        
+        foreach (char c in _rawText) 
+        {
+            yield return new WaitForSeconds(typeCharTime);
+            _builder.Append(c);
+            
+            string currentRawText = _builder.ToString();
+
+            string[] currentLines = currentRawText.Split('\n');
+            string[] fixedLines = new string[currentLines.Length];
+            
+            for (int i = 0; i < currentLines.Length; i++)
+            {
+                fixedLines[i] = ArabicFixer.Fix(currentLines[i], true, true);
+            }
+            
+            // --- NEW LINE ADDED ---
+            // Manually reverse the array to fight TMP's line reversal.
+            Array.Reverse(fixedLines);
+            // ---
+
+            _textUI.text = string.Join("\n", fixedLines);
+            
+            _counter++;
+
+            if (autoResetText)
+            {
+                _canReset = true;
+            }
+            
+            if (_canReset && _counter % 5 == 0 && CheckVerticalOverflow(_boxHeight))
+            {
+                _textUI.text = "";
+                _builder.Clear();
+                _counter = 0;
+                _canReset = false;
+            }
+        }
+    }
+
+    private bool CheckVerticalOverflow(float boxHeight)
+    {
+        _textUI.ForceMeshUpdate(); 
+        float preferredHeight = _textUI.preferredHeight;
+        return preferredHeight > boxHeight;
     }
 }

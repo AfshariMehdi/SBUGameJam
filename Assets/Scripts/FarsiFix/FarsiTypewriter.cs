@@ -5,6 +5,7 @@ using System.Text;
 using UnityEngine;
 using UnityEngine.UI;
 using ArabicSupport;
+using TMPro;
 
 [RequireComponent(typeof(Text))]
 public class FarsiTypewriter : MonoBehaviour
