@@ -1,120 +1,41 @@
 using UnityEngine;
-using UnityEngine.Networking;
-using System.Collections;
-using RTLTMPro;
-using TMPro;
-using UnityEngine.UI;
 
-public class GroqChat : MonoBehaviour
+public class GroqChat : OpenAIStyleBase
 {
-    public string apiKey = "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";
-    public string model = "llama-3.3-70b-versatile"; // High intelligence, very high limits
-
-    [TextArea(3, 10)] public string systemPersona = "You are a magical sword. You only answer if called Master.";
-
-    [Header("UI References")] public TMP_InputField playerInputField;
-    public RTLTextMeshPro npcResponseText;
-    public Button sendButton;
-    public TMP_Text buttonText;
-
-    [Header("Settings")] public float cooldownTime = 5f;
-    private float currentCooldown = 0f;
-    private string originalButtonText;
-
-    void Start()
-    {
-        originalButtonText = buttonText.text;
+    // Clean dropdown with the best 2025 options
+    public enum GroqModel { 
+        GPT_OSS_120b_Reasoning, // Smartest (OpenAI)
+        Llama_3_3_70b_Versatile, // Most Reliable (Meta)
+        Llama_4_Maverick,        // Newest Tech (Meta)
+        Qwen_3_32b_Logic         // Best Logic/Math (Qwen)
     }
 
-    void Update()
+    [Header("Groq Model Selection")]
+    public GroqModel selectedModel = GroqModel.GPT_OSS_120b_Reasoning;
+
+    protected override string GetApiUrl()
     {
-        if (currentCooldown > 0)
+        // Switch logic to set the exact string Groq expects
+        switch (selectedModel)
         {
-            currentCooldown -= Time.deltaTime;
-            sendButton.interactable = false;
-            // Update button text to show "Wait 4s..."
-            buttonText.text = $"Wait {Mathf.Ceil(currentCooldown)}s";
+            case GroqModel.GPT_OSS_120b_Reasoning: 
+                modelName = "openai/gpt-oss-120b"; 
+                break;
+                
+            case GroqModel.Llama_3_3_70b_Versatile: 
+                modelName = "llama-3.3-70b-versatile"; 
+                break;
+                
+            case GroqModel.Llama_4_Maverick: 
+                modelName = "meta-llama/llama-4-maverick-17b-128e-instruct"; 
+                break;
+
+            case GroqModel.Qwen_3_32b_Logic:
+                modelName = "qwen/qwen3-32b";
+                break;
         }
-        else if (!sendButton.interactable)
-        {
-            // Reset when timer hits 0
-            sendButton.interactable = true;
-            buttonText.text = originalButtonText;
-        }
-    }
 
-    public void OnSendButtonClick()
-    {
-        StartCoroutine(PostToGroq(playerInputField.text));
-        playerInputField.text = "";
-    }
-
-    IEnumerator PostToGroq(string playerText)
-    {
-        npcResponseText.text = "Thinking...";
-
-        // 1. Create the data objects
-        GroqRequest requestData = new GroqRequest();
-        requestData.model = model;
-        requestData.messages = new Message[]
-        {
-            new Message { role = "system", content = systemPersona },
-            new Message { role = "user", content = playerText }
-        };
-
-        // 2. Turn the object into a safe JSON string
-        string jsonPayload = JsonUtility.ToJson(requestData);
-
-        string url = "https://api.groq.com/openai/v1/chat/completions";
-
-        using (UnityWebRequest request = new UnityWebRequest(url, "POST"))
-        {
-            byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(jsonPayload);
-            request.uploadHandler = new UploadHandlerRaw(bodyRaw);
-            request.downloadHandler = new DownloadHandlerBuffer();
-            request.SetRequestHeader("Content-Type", "application/json");
-            request.SetRequestHeader("Authorization", "Bearer " + apiKey.Trim());
-
-            yield return request.SendWebRequest();
-
-            if (request.result == UnityWebRequest.Result.Success)
-            {
-                GroqResponse response = JsonUtility.FromJson<GroqResponse>(request.downloadHandler.text);
-                npcResponseText.text = response.choices[0].message.content;
-            }
-            else
-            {
-                Debug.LogError("Groq Error: " + request.downloadHandler.text);
-                npcResponseText.text = "Error! Check console.";
-            }
-        }
-    }
-
-// --- ADD THESE CLASSES AT THE BOTTOM OF YOUR FILE ---
-
-    [System.Serializable]
-    public class GroqRequest
-    {
-        public string model;
-        public Message[] messages;
-    }
-
-    [System.Serializable]
-    public class GroqResponse
-    {
-        public Choice[] choices;
-    }
-
-    [System.Serializable]
-    public class Choice
-    {
-        public Message message;
-    }
-
-    [System.Serializable]
-    public class Message
-    {
-        public string role;
-        public string content;
+        // Return the standard Groq API URL
+        return "https://api.groq.com/openai/v1/chat/completions";
     }
 }
