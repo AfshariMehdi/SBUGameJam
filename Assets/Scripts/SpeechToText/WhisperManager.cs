@@ -7,18 +7,21 @@ using UnityEngine.Networking;
 
 public class WhisperManager : MonoBehaviour
 {
-    [TextArea] public string lastTranscript;
+    [TextArea] 
+    public string lastTranscript;
 
     [Header("UI")]
-    public TMP_Text transcriptText;   // حتماً توی اینسپکتور پرش کن
+    public TMP_Text transcriptText;   // اینو توی اینسپکتور ست کن
 
     [Header("NLP Cloud Settings")]
     [SerializeField] private string nlpCloudApiKey = "YOUR_NLPCLOUD_TOKEN";
 
     [Header("Language Settings")]
+    [Tooltip("کد زبان: fa برای فارسی، en برای انگلیسی...")]
     [SerializeField] private string inputLanguageCode = "fa";
 
     private const string WhisperUrl = "https://api.nlpcloud.io/v1/gpu/whisper/asr";
+    // اگر بعداً لازم شد می‌تونی به /whisper-large/asr تغییرش بدی
 
     [Serializable]
     private class AsrRequest
@@ -118,6 +121,10 @@ public class WhisperManager : MonoBehaviour
         if (transcriptText != null)
         {
             transcriptText.text = text;
+        }
+        else
+        {
+            Debug.LogWarning("transcriptText is NULL in inspector!");
         }
 
         Debug.Log("Transcript: " + text);
