@@ -3,7 +3,6 @@ using UnityEngine.Networking;
 using UnityEngine.UI;
 using System.Collections;
 using TMPro;
-using System.Collections.Generic;
 
 public abstract class BaseAIMemory : MonoBehaviour
 {
@@ -11,17 +10,18 @@ public abstract class BaseAIMemory : MonoBehaviour
     public string apiKey = "PASTE_KEY_HERE";
     [TextArea(5, 10)] public string systemPersona = "You are a Narrator. Respond ONLY in JSON.";
     
+    // چون GameState (یا GameData) را جداگانه دارید، اینجا فقط متغیرش را تعریف می‌کنیم
     [Header("Game State (Memory)")]
-    public GameState currentGameState = new GameState();
+    public GameState currentGameState = new GameState(); 
 
     [Header("UI References")]
     public TMP_InputField inputField;
-    public TMP_Text outputText;
+    public TMP_Text outputText; 
     public Button sendButton;
     public TMP_Text buttonText;
 
     [Header("Logic Settings")]
-    public int maxRetries = 3; 
+    public int maxRetries = 3;
     public float cooldownTime = 2f;
     private float currentCooldown = 0f;
 
@@ -47,7 +47,8 @@ public abstract class BaseAIMemory : MonoBehaviour
         bool success = false;
         currentCooldown = cooldownTime;
 
-        string promptWithState = $"[CURRENT_STATS: {currentGameState.ToJson()}]\n\nPlayer Action: {prompt}";
+        // فرض بر این است که متد ToJson() در کلاس GameState شما وجود دارد
+        string promptWithState = $"[CURRENT_STATS: {JsonUtility.ToJson(currentGameState)}]\n\nPlayer Action: {prompt}";
 
         while (attempts < maxRetries && !success) {
             if (outputText) outputText.text = attempts == 0 ? "Thinking..." : $"Retrying (Attempt {attempts})...";
@@ -72,44 +73,50 @@ public abstract class BaseAIMemory : MonoBehaviour
                     yield return new WaitForSeconds(1f);
                 } else {
                     Debug.LogError("API Error: " + req.downloadHandler.text);
-                    if (outputText) outputText.text = "API Error: " + req.responseCode;
+                    if (outputText) outputText.text = "Error: " + req.responseCode;
                     break;
                 }
             }
         }
-        if (!success && outputText) outputText.text = "Failed after multiple attempts. Check internet.";
+        if (!success && outputText) outputText.text = "Failed after multiple attempts.";
     }
 
     private void HandleSuccessfulResponse(string rawJson) {
         try {
-            // استخراج متن اصلی از فرمت API (مثلاً از داخل choices در OpenAI)
-            string innerJson = ParseResponse(rawJson); 
-
-            // تبدیل متن استخراج شده به دیتای بازی (Story + Stats)
+            string innerJson = ParseResponse(rawJson);
+            
             AIResponseData data = JsonUtility.FromJson<AIResponseData>(innerJson);
-        
-            // ذخیره وضعیت جدید در حافظه اسکریپت
+            
+            // --- تغییر جدید: چاپ تفکر هوش مصنوعی در کنسول یونیتی ---
+            Debug.Log($"<color=cyan>AI Reasoning:</color> {data.reasoning}");
+            // -------------------------------------------------------
+
             currentGameState = data.new_stats;
+            
+            string inventoryText = "Empty";
+            if (currentGameState.inventory != null && currentGameState.inventory.Count > 0) {
+                inventoryText = string.Join(", ", currentGameState.inventory);
+            }
 
             if (outputText) 
-                outputText.text = $"{data.story}\n\n[HP: {currentGameState.hp} | Gold: {currentGameState.gold}]";
-            
+                outputText.text = $"{data.story}\n\n----------------\n[HP: {currentGameState.hp} | Gold: {currentGameState.gold}]\n[Inventory: {inventoryText}]";
+                
         } catch (System.Exception e) {
-            if (outputText) outputText.text = "خطا در فرمت پاسخ. لطفاً دوباره تلاش کنید.";
+            if (outputText) outputText.text = "Error parsing JSON.";
             Debug.LogError("JSON Parse Error: " + e.Message);
         }
     }
 
     [System.Serializable] 
     public class AIResponseData {
+        public string reasoning; // <--- این خط جدید اضافه شد
         public string story;
         public GameState new_stats;
     }
 
-    // --- این بخش متدهای انتزاعی است که فرزندان باید پیاده‌سازی کنند ---
     protected abstract string GetApiUrl();
     protected abstract string GetJsonPayload(string userMessage);
-    protected abstract string ParseResponse(string jsonResponse); // این خط اضافه شد
+    protected abstract string ParseResponse(string jsonResponse);
 
     protected virtual void SetupHeaders(UnityWebRequest req) {
         req.SetRequestHeader("Content-Type", "application/json");
