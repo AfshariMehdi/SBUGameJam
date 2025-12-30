@@ -1162,10 +1162,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
+  provider: 2
   lastTranscript: 
   transcriptText: {fileID: 936178483}
   nlpCloudApiKey: 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
   inputLanguageCode: fa
+  groqApiKey: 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
+  groqModelName: whisper-large-v3-turbo
+  deepgramApiKey: 5bdec4db2ab3e98cb755dc2f301f130f1309e347
+  deepgramModel: 1
+  deepgramLanguage: en
+  deepgramSmartFormat: 1
 --- !u!114 &1624291923
 MonoBehaviour:
   m_ObjectHideFlags: 0
