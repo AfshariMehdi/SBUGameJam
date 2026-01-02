@@ -1,18 +1,27 @@
 using UnityEngine;
 
-// این کلاس پایه برای سرویس‌هایی است که از فرمت OpenAI استفاده می‌کنند (OpenRouter, Groq, DeepSeek)
+// این کلاس برای OpenRouter, Groq, DeepSeek و OpenAI مشترک است
 public abstract class OpenAIStyleBaseMemory : BaseAIMemory
 {
     [Header("Model Settings")]
-    public string modelName = "gpt-4o-mini"; 
+    public string modelName = "gpt-4o-mini";
 
     protected override string GetJsonPayload(string userMessage)
     {
-        // تمیز کردن متن برای جلوگیری از خراب شدن ساختار JSON
-        string cleanPrompt = userMessage.Replace("\\", "\\\\").Replace("\"", "\\\"").Replace("\n", "\\n");
-        string cleanSystem = systemPersona.Replace("\\", "\\\\").Replace("\"", "\\\"").Replace("\n", "\\n");
+        // --- پاکسازی متن برای جلوگیری از ارور JSON ---
+        string cleanPrompt = userMessage
+            .Replace("\\", "\\\\")
+            .Replace("\"", "\\\"")
+            .Replace("\r", "") // حذف کاراکتر مزاحم
+            .Replace("\n", "\\n");
 
-        // اضافه کردن response_format برای اجبار مدل به خروجی JSON (در مدل‌های جدید)
+        string cleanSystem = systemPersona
+            .Replace("\\", "\\\\")
+            .Replace("\"", "\\\"")
+            .Replace("\r", "") // حذف کاراکتر مزاحم
+            .Replace("\n", "\\n");
+
+        // اضافه کردن response_format برای اجبار به تولید JSON
         return $@"{{
             ""model"": ""{modelName}"",
             ""messages"": [
@@ -25,21 +34,23 @@ public abstract class OpenAIStyleBaseMemory : BaseAIMemory
 
     protected override string ParseResponse(string jsonResponse)
     {
-        // استخراج محتوای پیام از داخل پکیج پاسخ API
+        // استخراج محتوا از فرمت استاندارد OpenAI
         var response = JsonUtility.FromJson<OpenAIResponse>(jsonResponse);
         if (response.choices != null && response.choices.Length > 0)
         {
             string content = response.choices[0].message.content;
             
-            // حذف تگ‌های تفکر DeepSeek در صورت وجود
+            // اگر DeepSeek تگ‌های تفکر گذاشته بود، حذفشان کن
             if (content.Contains("</think>")) {
                 content = content.Split(new string[] { "</think>" }, System.StringSplitOptions.None)[1].Trim();
             }
-            return content; // این متن همان JSON بازی ماست (story + stats)
+            
+            return content;
         }
-        return "";
+        return "{}"; // بازگشت JSON خالی در صورت خطا
     }
 
+    // کلاس‌های کمکی برای خواندن پاسخ خام API
     [System.Serializable] private class OpenAIResponse { public Choice[] choices; }
     [System.Serializable] private class Choice { public Message message; }
     [System.Serializable] private class Message { public string content; }
