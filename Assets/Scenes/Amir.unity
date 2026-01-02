@@ -886,13 +886,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterUI
   faceImage: {fileID: 1756142735}
   decisionImages:
-  - type: 0
+  - type: 1
     minValue: 0
     sprite: {fileID: -4866799311725837297, guid: cfa0b003e416df541856caa23a7dfa6f, type: 3}
-  - type: 0
+  - type: 1
     minValue: 0.5
     sprite: {fileID: -8447939202836370958, guid: d8e4b52d5d0836146978ed3269ab59f2, type: 3}
-  - type: 0
+  - type: 1
     minValue: 0.8
     sprite: {fileID: 1249747015302288816, guid: 1efeae1b640b37c4c9136890fb3c969a, type: 3}
 --- !u!114 &1756142735
@@ -1141,7 +1141,7 @@ GameObject:
   - component: {fileID: 2108951066}
   - component: {fileID: 2108951067}
   m_Layer: 0
-  m_Name: GameManager
+  m_Name: CharacterManager1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
