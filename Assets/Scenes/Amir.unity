@@ -1179,7 +1179,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterManager
   character:
-    characterName: Character
+    characterName: Character1
     logicalMultiplier: 1
     emotionalMultiplier: 1.5
     happinessMultiplier: 1
