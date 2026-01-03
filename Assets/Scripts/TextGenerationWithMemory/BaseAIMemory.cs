@@ -26,7 +26,7 @@ public abstract class BaseAIMemory : MonoBehaviour
 
     [Header("Logic Settings")]
     public int maxRetries = 3;
-    public float cooldownTime = 2f;
+    public float cooldownTime = 5f;
     private float currentCooldown = 0f;
 
     void Update() {

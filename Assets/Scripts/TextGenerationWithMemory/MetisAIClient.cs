@@ -6,7 +6,7 @@ public class MetisAIClient : BaseAIMemory
 {
     [Header("MetisAI Config")]
     // نام مدل (چک کنید که در اینسپکتور درست باشد)
-    public string modelName = "gemini-1.5-flash"; 
+    public string modelName = "gpt-4o-mini"; 
 
     protected override string GetApiUrl()
     {
