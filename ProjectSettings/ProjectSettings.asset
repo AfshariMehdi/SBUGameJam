@@ -782,11 +782,24 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Android: TMP_VERSION_2_1_0_OR_NEWER
-    Standalone: TMP_VERSION_2_1_0_OR_NEWER
-    WebGL: TMP_VERSION_2_1_0_OR_NEWER
-    Windows Store Apps: TMP_VERSION_2_1_0_OR_NEWER
-    iPhone: TMP_VERSION_2_1_0_OR_NEWER
+    Android: TMP_VERSION_2_1_0_OR_NEWER;DOTWEEN
+    EmbeddedLinux: DOTWEEN
+    GameCoreScarlett: DOTWEEN
+    GameCoreXboxOne: DOTWEEN
+    Kepler: DOTWEEN
+    LinuxHeadlessSimulation: DOTWEEN
+    Nintendo Switch: DOTWEEN
+    Nintendo Switch 2: DOTWEEN
+    PS4: DOTWEEN
+    PS5: DOTWEEN
+    QNX: DOTWEEN
+    Standalone: TMP_VERSION_2_1_0_OR_NEWER;DOTWEEN
+    VisionOS: DOTWEEN
+    WebGL: TMP_VERSION_2_1_0_OR_NEWER;DOTWEEN
+    Windows Store Apps: TMP_VERSION_2_1_0_OR_NEWER;DOTWEEN
+    XboxOne: DOTWEEN
+    iPhone: TMP_VERSION_2_1_0_OR_NEWER;DOTWEEN
+    tvOS: DOTWEEN
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
