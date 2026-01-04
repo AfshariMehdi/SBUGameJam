@@ -6,7 +6,7 @@ public class DecisionImage
 {
     public DecisionType type;
 
-    [Range(0f, 1f)]
+    [Range(0f, 100f)]
     public float minValue;
 
     public Sprite sprite;
