@@ -10,7 +10,7 @@ public class MetisAIClient : BaseAIMemory
 
     protected override string GetApiUrl()
     {
-        return "https://api.metisai.ir/openai/v1/chat/completions";
+        return "https://api.tapsage.com/openai/v1/chat/completions";
     }
 
     protected override string GetJsonPayload(string promptWithContext)
@@ -97,7 +97,7 @@ public class MetisAIClient : BaseAIMemory
 
     private System.Collections.IEnumerator FetchModelList()
     {
-        string url = "[https://api.metisai.ir/openai/v1/models](https://api.metisai.ir/openai/v1/models)";
+        string url = "[https://api.tapsage.com/openai/v1/models](https://api.tapsage.com/openai/v1/models)";
         Debug.Log("Fetching models from: " + url);
 
         using (UnityWebRequest req = UnityWebRequest.Get(url))

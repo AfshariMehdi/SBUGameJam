@@ -118,7 +118,7 @@ MonoBehaviour:
   currentCharacterState:
     persuasion: 10
     mood: 5
-    current_emotion: Neutral
+    current_emotion: Normal
     item_given: 0
   inputField: {fileID: 0}
   outputText: {fileID: 0}
