@@ -28,6 +28,10 @@ public class DGWord
     public float confidence;
     public string punctuated_word;
 }
+[Header("AI Bridge")]
+[SerializeField] private BaseAIMemory aiMemory;   // همون MetisAIClient (یا هر کلاسی که از BaseAIMemory ارث می‌بره)
+[SerializeField] private bool autoSubmitToAI = true;
+
 
 [Serializable]
 public class DGAlternative
@@ -563,11 +567,16 @@ RetryLabel:
     {
         lastTranscript = text;
 
-        if (transcriptText != null)
-            transcriptText.text = text;
-        else
-            Debug.LogWarning("transcriptText is NULL in inspector!");
+        // if (transcriptText != null)
+        //     transcriptText.text = text;
+        // else
+        //     Debug.LogWarning("transcriptText is NULL in inspector!");
 
         Debug.Log("Transcript: " + text);
+
+        // ✅ این خط اتصال به سیستم NPC
+        if (autoSubmitToAI && aiMemory != null)
+            aiMemory.SubmitVoiceMessage(text);
     }
+
 }

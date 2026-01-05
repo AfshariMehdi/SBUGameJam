@@ -1830,6 +1830,8 @@ GameObject:
   - component: {fileID: 534528385}
   - component: {fileID: 534528384}
   - component: {fileID: 534528383}
+  - component: {fileID: 534528387}
+  - component: {fileID: 534528386}
   m_Layer: 0
   m_Name: MicButton
   m_TagString: Untagged
@@ -1880,7 +1882,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_PressedColor: {r: 0.4188679, g: 0.4188679, b: 0.4188679, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
@@ -1900,7 +1902,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 534528384}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 534528386}
+        m_TargetAssemblyTypeName: MicRecorder, Assembly-CSharp
+        m_MethodName: ToggleRecording
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &534528384
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1939,6 +1953,40 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 534528381}
   m_CullTransparentMesh: 1
+--- !u!114 &534528386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 534528381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8000a5276cbc4134d85108098b539c10, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MicRecorder
+  RecordedClip: {fileID: 0}
+  sampleRate: 16000
+  onRecordStart:
+    m_PersistentCalls:
+      m_Calls: []
+  onRecordStop:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &534528387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 534528381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdd22210c18f8a24abf09aa2fe50c291, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VoiceController
+  mic: {fileID: 534528386}
+  whisper: {fileID: 1347040484}
 --- !u!1 &653186410
 GameObject:
   m_ObjectHideFlags: 0
@@ -2647,11 +2695,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6215621408548532331, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1347040484}
   m_SourcePrefab: {fileID: 100100000, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
 --- !u!4 &788319433 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+  m_PrefabInstance: {fileID: 788319432}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &788319434 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6215621408548532331, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
   m_PrefabInstance: {fileID: 788319432}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &794254983
@@ -3776,7 +3832,7 @@ RectTransform:
   m_Father: {fileID: 2023008106}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0.000015258789, y: -1.8995008}
   m_SizeDelta: {x: -0.000030518, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -4009,12 +4065,46 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
   m_PrefabInstance: {fileID: 788319432}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 788319434}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
+--- !u!114 &1347040484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 788319434}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
+  aiMemory: {fileID: 1347040483}
+  autoSubmitToAI: 1
+  provider: 0
+  lastTranscript: 
+  transcriptText: {fileID: 0}
+  nlpCloudApiKey: 9bbaece40050c8d9c7169e9e5f09dc7825403741
+  inputLanguageCode: fa
+  groqApiKey: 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
+  groqModelName: whisper-large-v3-turbo
+  deepgramApiKey: 5bdec4db2ab3e98cb755dc2f301f130f1309e347
+  deepgramModel: 1
+  deepgramLanguage: en
+  deepgramSmartFormat: 1
+  nlpCloudApiKeys:
+  - 9bbaece40050c8d9c7169e9e5f09dc7825403741
+  - 77b5e0fee2120b330943f547935f3ec46b58ba6b
+  - a667933836da993945364d1fb4b5bebf952f27ae
+  - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
+  currentApiKeyIndex: 0
+  maxTotalAttempts: 6
+  baseRetryDelaySec: 0.8
+  maxRetryDelaySec: 6
 --- !u!1 &1357890816
 GameObject:
   m_ObjectHideFlags: 0
@@ -4921,7 +5011,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1572072342
 MonoBehaviour:
   m_ObjectHideFlags: 0
