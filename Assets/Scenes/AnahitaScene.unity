@@ -1891,26 +1891,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
   aiMemory: {fileID: 0}
   autoSubmitToAI: 1
-  provider: 0
+  provider: 1
   lastTranscript: 
   transcriptText: {fileID: 936178483}
-  nlpCloudApiKey: 9bbaece40050c8d9c7169e9e5f09dc7825403741
-  inputLanguageCode: fa
-  groqApiKey: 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
-  groqModelName: whisper-large-v3-turbo
-  deepgramApiKey: 5bdec4db2ab3e98cb755dc2f301f130f1309e347
-  deepgramModel: 1
-  deepgramLanguage: en
-  deepgramSmartFormat: 1
   nlpCloudApiKeys:
   - 9bbaece40050c8d9c7169e9e5f09dc7825403741
   - 77b5e0fee2120b330943f547935f3ec46b58ba6b
   - a667933836da993945364d1fb4b5bebf952f27ae
   - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
   currentApiKeyIndex: 0
+  inputLanguageCode: fa
   maxTotalAttempts: 6
   baseRetryDelaySec: 0.8
   maxRetryDelaySec: 6
+  metisApiKey: tpsg-ZrmS8ORqIsMIzkiK6arWMT2ug7SkWDQ
+  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
+  metisSttModelName: gpt-4o-transcribe
+  metisSendLanguage: 1
+  metisSendResponseFormat: 1
 --- !u!114 &1624291923
 MonoBehaviour:
   m_ObjectHideFlags: 0
