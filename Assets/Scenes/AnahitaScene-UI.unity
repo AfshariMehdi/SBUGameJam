@@ -1903,9 +1903,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 534528386}
-        m_TargetAssemblyTypeName: MicRecorder, Assembly-CSharp
-        m_MethodName: ToggleRecording
+      - m_Target: {fileID: 534528387}
+        m_TargetAssemblyTypeName: VoiceController, Assembly-CSharp
+        m_MethodName: ToggleRecAndSend
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2739,20 +2739,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc72074d1da048b40a6ca8c258353b88, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  levels:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  First_Level: 0
-  Second_Level: 0
-  Third_Level: 0
 --- !u!4 &794254985
 Transform:
   m_ObjectHideFlags: 0
@@ -2996,7 +2982,7 @@ MonoBehaviour:
   m_MinValue: 0
   m_MaxValue: 100
   m_WholeNumbers: 0
-  m_Value: 100
+  m_Value: 10
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
