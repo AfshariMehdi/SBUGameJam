@@ -1,11 +1,14 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
+using System.Net;
+using System.Net.Http;
 using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Networking;
-using System.Net.Http;
-using System.Threading.Tasks;
 
 public class WhisperManager : MonoBehaviour
 {
@@ -70,32 +73,9 @@ public class DeepgramResponse
     [Tooltip("کد زبان: fa برای فارسی، en برای انگلیسی... (برای هر ۳ سرویس)")]
     [SerializeField] private string inputLanguageCode = "fa";
 
-    private const string NlpCloudUrl = "https://api.nlpcloud.io/v1/gpu/whisper/asr";
 
-    [Serializable]
-    private class NlpAsrRequest
-    {
-        public string encoded_file;
-        public string input_language;
-    }
 
-    [Serializable]
-    private class NlpSegment
-    {
-        public int id;
-        public float start;
-        public float end;
-        public string text;
-    }
-
-    [Serializable]
-    private class NlpAsrResponse
-    {
-        public string text;
-        public float duration;
-        public string language;
-        public NlpSegment[] segments;
-    }
+   
 
     // =========================================================
     //  Groq Whisper
@@ -191,72 +171,227 @@ private const string DeepgramBaseUrl = "https://api.deepgram.com/v1/listen";
     // =========================================================
     //  NLP Cloud
     // =========================================================
-    private static readonly HttpClient _http = new HttpClient();
+    // یک HttpClient مشترک (درست‌ترین حالت)
+private static readonly HttpClient _http = new HttpClient(new HttpClientHandler
+{
+    AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate
+})
+{
+    Timeout = TimeSpan.FromSeconds(45)
+};
 
-    private IEnumerator TranscribeWithNlpCloud(byte[] wavData)
+[Header("NLP Cloud Settings")]
+[SerializeField] private List<string> nlpCloudApiKeys = new List<string>
+{
+    "KEY1",
+    "KEY2",
+    "KEY3"
+};
+
+[SerializeField] private int currentApiKeyIndex = 0;
+
+private const string NlpCloudUrl = "https://api.nlpcloud.io/v1/gpu/whisper/asr";
+
+[Serializable]
+private class NlpAsrRequest
+{
+    public string encoded_file;
+    public string input_language;
+}
+
+[Serializable]
+private class NlpAsrResponse
+{
+    public string text;
+    public float duration;
+    public string language;
+}
+
+// -------------------- تنظیمات Retry --------------------
+[SerializeField] private int maxTotalAttempts = 6;          // مجموع تلاش‌ها (بین همه keyها)
+[SerializeField] private float baseRetryDelaySec = 0.8f;    // مکث پایه
+[SerializeField] private float maxRetryDelaySec = 6f;       // سقف مکث
+
+// ============ Coroutine اصلی ============
+private IEnumerator TranscribeWithNlpCloud(byte[] wavData)
+{
+    var task = TranscribeWithNlpCloud_Robust(wavData);
+
+    while (!task.IsCompleted)
+        yield return null;
+
+    if (task.IsFaulted)
     {
-        // Task را اجرا کن و داخل Coroutine منتظرش بمان
-        var task = TranscribeWithNlpCloud_Http11(wavData);
+        Debug.LogError("[NLP Cloud] Exception: " + task.Exception?.GetBaseException().Message);
+        yield break;
+    }
 
-        while (!task.IsCompleted)
-            yield return null;
+    var rawJson = task.Result;
+    Debug.Log("[NLP Cloud] Raw body:\n" + rawJson);
 
-        if (task.IsFaulted)
-        {
-            Debug.LogError("[NLP Cloud] Exception: " + task.Exception?.GetBaseException().Message);
-            yield break;
-        }
+    NlpAsrResponse result = null;
+    try
+    {
+        result = JsonUtility.FromJson<NlpAsrResponse>(rawJson);
+    }
+    catch (Exception e)
+    {
+        Debug.LogError("[NLP Cloud] JSON parse failed: " + e.Message);
+        yield break;
+    }
 
-        string rawJson = task.Result;
-        Debug.Log("[NLP Cloud] Raw body: " + rawJson);
+    if (!string.IsNullOrWhiteSpace(result?.text))
+        SetTranscript(result.text);
+    else
+        Debug.LogError("[NLP Cloud] transcript empty. JSON:\n" + rawJson);
+}
 
-        NlpAsrResponse result = null;
+// ============ منطق Robust: retry + rotate keys ============
+private async Task<string> TranscribeWithNlpCloud_Robust(byte[] wavData)
+{
+    if (nlpCloudApiKeys == null || nlpCloudApiKeys.Count == 0)
+        throw new InvalidOperationException("NLP Cloud api key list is empty.");
+
+    // ساخت بدنه
+    string base64 = Convert.ToBase64String(wavData);
+    var reqBody = new NlpAsrRequest
+    {
+        encoded_file = base64,
+        input_language = string.IsNullOrWhiteSpace(inputLanguageCode) ? null : inputLanguageCode
+    };
+    string json = JsonUtility.ToJson(reqBody);
+
+    Exception lastException = null;
+
+    for (int attempt = 1; attempt <= maxTotalAttempts; attempt++)
+    {
+        string key = nlpCloudApiKeys[currentApiKeyIndex];
+
         try
         {
-            result = JsonUtility.FromJson<NlpAsrResponse>(rawJson);
-        }
-        catch (Exception e)
-        {
-            Debug.LogError("NLP Cloud JSON parse failed: " + e.Message);
-            yield break;
-        }
+            var (statusCode, body) = await SendNlpCloudHttp11(json, key).ConfigureAwait(false);
 
-        if (!string.IsNullOrWhiteSpace(result?.text))
-            SetTranscript(result.text);
-        else
-            Debug.LogError("NLP Cloud: transcript text empty. JSON:\n" + rawJson);
+            // ---------- LOG ----------
+            Debug.Log($"[NLP Cloud] Attempt {attempt}/{maxTotalAttempts} | KeyIndex={currentApiKeyIndex} | HTTP={(int)statusCode}");
+            if (!string.IsNullOrWhiteSpace(body))
+                Debug.Log($"[NLP Cloud] Body snippet: {Truncate(body, 220)}");
+
+            // ---------- موفق ----------
+            if ((int)statusCode >= 200 && (int)statusCode <= 299)
+                return body;
+
+            // ---------- Rate Limit ----------
+            // NLPCloud ممکنه 429 بده یا حتی متن Rate limit بده
+            if (statusCode == HttpStatusCode.TooManyRequests ||
+                BodyLooksLikeRateLimit(body))
+            {
+                RotateKey();
+                // برای rate limit بهتره سریع پشت‌سرهم نزنی
+                await DelayWithBackoff(attempt, extra: 1.5f).ConfigureAwait(false);
+                continue;
+            }
+
+            // ---------- Unauthorized / Forbidden (کلید مشکل دارد) ----------
+            if (statusCode == HttpStatusCode.Unauthorized || statusCode == HttpStatusCode.Forbidden)
+            {
+                RotateKey();
+                // اینجا نیاز نیست خیلی منتظر بمونی
+                await DelayWithBackoff(attempt, extra: 0.2f).ConfigureAwait(false);
+                continue;
+            }
+
+            // ---------- خطاهای موقتی سرور ----------
+            // 5xx معمولاً قابل retry هست
+            if ((int)statusCode >= 500 && (int)statusCode <= 599)
+            {
+                await DelayWithBackoff(attempt).ConfigureAwait(false);
+                continue;
+            }
+
+            // ---------- 400/404 و امثالهم: معمولاً مشکل ورودی است، retry فایده ندارد ----------
+            throw new HttpRequestException($"NLP Cloud non-retryable HTTP {(int)statusCode}: {body}");
+        }
+        catch (TaskCanceledException ex)
+        {
+            // Timeout هم از این جنس می‌آد
+            lastException = ex;
+            Debug.LogWarning($"[NLP Cloud] Timeout/Cancelled on attempt {attempt}. Retrying...");
+            await DelayWithBackoff(attempt).ConfigureAwait(false);
+        }
+        catch (HttpRequestException ex)
+        {
+            // خطای شبکه / قطع ارتباط
+            lastException = ex;
+            Debug.LogWarning($"[NLP Cloud] Network/HTTP exception on attempt {attempt}: {ex.Message}");
+            await DelayWithBackoff(attempt).ConfigureAwait(false);
+        }
+        catch (Exception ex)
+        {
+            lastException = ex;
+            Debug.LogError($"[NLP Cloud] Unexpected exception: {ex.Message}");
+            // اینجا معمولاً retry کورکورانه نکن
+            break;
+        }
     }
 
-    private async Task<string> TranscribeWithNlpCloud_Http11(byte[] wavData)
-    {
-        string base64 = Convert.ToBase64String(wavData);
+    throw new Exception("[NLP Cloud] All attempts failed.", lastException);
+}
 
-        var reqBody = new NlpAsrRequest
-        {
-            encoded_file = base64,
-            input_language = string.IsNullOrWhiteSpace(inputLanguageCode) ? null : inputLanguageCode
-        };
+// ============ ارسال HTTP/1.1 ============
+private async Task<(HttpStatusCode code, string body)> SendNlpCloudHttp11(string json, string apiKey)
+{
+    using var req = new HttpRequestMessage(HttpMethod.Post, NlpCloudUrl);
 
-        string json = JsonUtility.ToJson(reqBody);
+    req.Headers.TryAddWithoutValidation("Authorization", "Token " + apiKey);
 
-        using var req = new HttpRequestMessage(HttpMethod.Post, NlpCloudUrl);
-        req.Headers.TryAddWithoutValidation("Authorization", "Token " + nlpCloudApiKey);
+    // کلید اصلی دور زدن HTTP/2
+    req.Version = new Version(1, 1);
+    req.Headers.ConnectionClose = true;
 
-        // این ۲ خط کلیدی‌اند برای دور زدن HTTP/2 issues
-        req.Version = new Version(1, 1);
-        req.Headers.ConnectionClose = true;
+    req.Content = new StringContent(json, Encoding.UTF8, "application/json");
 
-        req.Content = new StringContent(json, Encoding.UTF8, "application/json");
+    using var resp = await _http.SendAsync(req).ConfigureAwait(false);
+    string body = await resp.Content.ReadAsStringAsync().ConfigureAwait(false);
 
-        using var resp = await _http.SendAsync(req).ConfigureAwait(false);
-        string body = await resp.Content.ReadAsStringAsync().ConfigureAwait(false);
+    return (resp.StatusCode, body);
+}
 
-        // برای دیباگ
-        // Debug.Log($"[NLP Cloud] HTTP {(int)resp.StatusCode}: {body}");
+// ============ ابزارها ============
+private void RotateKey()
+{
+    currentApiKeyIndex = (currentApiKeyIndex + 1) % nlpCloudApiKeys.Count;
+    Debug.Log($"[NLP Cloud] Rotating key -> new KeyIndex={currentApiKeyIndex}");
+}
 
-        resp.EnsureSuccessStatusCode();
-        return body;
-    }
+private async Task DelayWithBackoff(int attempt, float extra = 0f)
+{
+    // backoff نمایی + یک مقدار jitter کوچک (تصادفی)
+    // attempt=1 => ~0.8s ، attempt=2 => ~1.6s ...
+    float exp = baseRetryDelaySec * Mathf.Pow(2f, attempt - 1);
+    float jitter = UnityEngine.Random.Range(0f, 0.35f);
+    float delay = Mathf.Min(maxRetryDelaySec, exp + jitter + extra);
+
+    Debug.Log($"[NLP Cloud] Waiting {delay:0.00}s before retry...");
+    await Task.Delay(TimeSpan.FromSeconds(delay)).ConfigureAwait(false);
+}
+
+private static bool BodyLooksLikeRateLimit(string body)
+{
+    if (string.IsNullOrWhiteSpace(body)) return false;
+
+    // همون متنی که خودت دیدی
+    return body.IndexOf("Rate limit", StringComparison.OrdinalIgnoreCase) >= 0
+        || body.IndexOf("maximum number of requests", StringComparison.OrdinalIgnoreCase) >= 0
+        || body.IndexOf("Too Many Requests", StringComparison.OrdinalIgnoreCase) >= 0;
+}
+
+private static string Truncate(string s, int max)
+{
+    if (string.IsNullOrEmpty(s)) return s;
+    if (s.Length <= max) return s;
+    return s.Substring(0, max) + "...";
+}
+
 
 
     // =========================================================
