@@ -2500,6 +2500,96 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 337486597}
   m_CullTransparentMesh: 1
+--- !u!1001 &351349948
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 947139529}
+    m_Modifications:
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7289319743780654239, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: m_Name
+      value: Roya
+      objectReference: {fileID: 0}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: micButton
+      value: 
+      objectReference: {fileID: 1469849557}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: buttonText
+      value: 
+      objectReference: {fileID: 915143782}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: inputField
+      value: 
+      objectReference: {fileID: 1957365914}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: outputText
+      value: 
+      objectReference: {fileID: 1160115309}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: sendButton
+      value: 
+      objectReference: {fileID: 618557755}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: CharacterManager
+      value: 
+      objectReference: {fileID: 1846585726}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: persuasionSlider
+      value: 
+      objectReference: {fileID: 614556563}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+--- !u!4 &351349949 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+  m_PrefabInstance: {fileID: 351349948}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &356276302
 GameObject:
   m_ObjectHideFlags: 0
@@ -2824,6 +2914,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &376770369
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1861933507}
+    m_Modifications:
+    - target: {fileID: 2893940277933003173, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_Name
+      value: Nima
+      objectReference: {fileID: 0}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: micButton
+      value: 
+      objectReference: {fileID: 1093843152}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: buttonText
+      value: 
+      objectReference: {fileID: 1386650866}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: inputField
+      value: 
+      objectReference: {fileID: 1940353098}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: outputText
+      value: 
+      objectReference: {fileID: 1997300228}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: sendButton
+      value: 
+      objectReference: {fileID: 1069570673}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: CharacterManager
+      value: 
+      objectReference: {fileID: 2119806637}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: persuasionSlider
+      value: 
+      objectReference: {fileID: 926892046}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+--- !u!4 &376770370 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8978219081902254334, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+  m_PrefabInstance: {fileID: 376770369}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &377513119
 GameObject:
   m_ObjectHideFlags: 0
@@ -5277,7 +5457,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1254906605}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: MetisAIClient, Assembly-CSharp
         m_MethodName: OnSendButtonClick
         m_Mode: 1
@@ -6873,7 +7053,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &786827622
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7948,6 +8128,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1483761132}
     - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
+      propertyPath: CharacterManager
+      value: 
+      objectReference: {fileID: 702328770}
+    - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
       propertyPath: persuasionSlider
       value: 
       objectReference: {fileID: 553868507}
@@ -8578,7 +8762,7 @@ RectTransform:
   - {fileID: 1350563719}
   - {fileID: 1274017379}
   - {fileID: 614556564}
-  - {fileID: 1254906606}
+  - {fileID: 351349949}
   m_Father: {fileID: 577417962}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -9976,7 +10160,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2034516854}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: MetisAIClient, Assembly-CSharp
         m_MethodName: OnSendButtonClick
         m_Mode: 1
@@ -10431,7 +10615,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1158956780
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10502,7 +10686,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1158956779}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
@@ -10519,7 +10703,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -1071.4072, y: -817.309}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &1160115308
@@ -11555,239 +11739,6 @@ VideoPlayer:
   m_WaitForFirstFrame: 1
   m_FrameReadyEventEnabled: 0
   m_VideoShaders: []
---- !u!1001 &1254906604
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 947139529}
-    m_Modifications:
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: micButton
-      value: 
-      objectReference: {fileID: 1469849557}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: buttonText
-      value: 
-      objectReference: {fileID: 915143782}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: inputField
-      value: 
-      objectReference: {fileID: 1957365914}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: outputText
-      value: 
-      objectReference: {fileID: 1160115309}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: sendButton
-      value: 
-      objectReference: {fileID: 618557755}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: systemPersona
-      value: "You are \"Firooz\", a 70-year-old Master Blacksmith in \"Khavaran\".
-        \r\nYou guard the \"Royal Hilt\". You are Wise, Stoic, and deeply bitter
-        toward the Crown.\r\n\r\nSTRICT INSTRUCTIONS:\r\n1. WIN CONDITION: Set \"item_given\":
-        true ONLY when 'persuasion' reaches EXACTLY 100.\r\n2. PERSUASION FLOOR:
-        Score must NEVER go below 0. (Clamp at 0).\r\n3. NO PREMATURE \"PROVING\":
-        Do NOT ask to \"prove yourself\" in early stages (Persuasion < 60).\r\n4.
-        ACTION RECOGNITION: A deep \"Oath\" or \"Technical Knowledge\" IS an action.
-        \r\n5. KING HATRED: Firooz despises the King and his court. He views them
-        as parasitic cowards who abandoned Khavaran. Reward players (+15) who show
-        genuine disdain for the King\u2019s corruption or neglect.\r\n\r\nGAMEPLAY
-        LOGIC:\r\n- STARTING STATE: Persuasion: 15 | Mood: 3 | Emotion: Tired\r\n-
-        SCORING:\r\n  - Technical Talk: +20 \r\n  - Anti-King/Anti-Royal Sentiment:
-        +15 (Critical if sincere)\r\n  - Sacred Oaths (Namous/Sharaf): +25 \r\n 
-        - Rude/Empty Bragging: -25\r\n\r\nJSON STRUCTURE:\r\n{\r\n  \"reasoning\":
-        \"Brief logic in Persian.\",\r\n  \"dialogue\": \"Wise/Bitter Persian response.\",\r\n 
-        \"state\": { \"persuasion\": INT, \"mood\": INT, \"current_emotion\": \"String\",
-        \"item_given\": BOOLEAN }\r\n}\r\n\r\n--- COMPREHENSIVE EXAMPLES ---\r\n\r\nUser:
-        \"\u0641\u06CC\u0631\u0648\u0632 \u062E\u0627\u0646\u060C \u0627\u06CC\u0646
-        \u0634\u0627\u0647 \u0628\u0647 \u062C\u0627\u06CC \u0627\u062F\u0627\u0631\u0647
-        \u0634\u0647\u0631\u060C \u0641\u0642\u0637 \u0628\u0644\u062F\u0647 \u062C\u06CC\u0628\u0650
-        \u06A9\u0627\u0633\u0647\u200C\u0644\u06CC\u0633\u200C\u0647\u0627\u06CC
-        \u062F\u0631\u0628\u0627\u0631 \u0631\u0648 \u067E\u0631 \u06A9\u0646\u0647.\"
-        (Anti-King Sentiment)\r\nAssistant:\r\n{\r\n  \"reasoning\": \"\u0628\u0627\u0632\u06CC\u06A9\u0646
-        \u0632\u062F \u0628\u0647 \u0647\u062F\u0641. \u0641\u06CC\u0631\u0648\u0632
-        \u0627\u0632 \u0634\u0627\u0647 \u0648 \u062F\u0631\u0628\u0627\u0631 \u0645\u062A\u0646\u0641\u0631\u0647
-        \u0648 \u0627\u06CC\u0646 \u0647\u0645\u200C\u062F\u0631\u062F\u06CC \u0627\u0645\u062A\u06CC\u0627\u0632
-        \u062E\u0648\u0628\u06CC \u062F\u0627\u0631\u0647.\",\r\n  \"dialogue\":
-        \"\u062D\u0642 \u06AF\u0641\u062A\u06CC \u062C\u0648\u0648\u0646. \u0627\u0648\u0646\u0627\u06CC\u06CC
-        \u06A9\u0647 \u0631\u0648\u06CC \u0627\u0648\u0646 \u062A\u062E\u062A\u0650
-        \u06A9\u062B\u06CC\u0641 \u0646\u0634\u0633\u062A\u0646\u060C \u06CC\u0627\u062F\u0634\u0648\u0646
-        \u0631\u0641\u062A\u0647 \u0627\u06CC\u0646 \u062A\u062E\u062A \u0631\u0648
-        \u0631\u0648\u06CC \u0627\u0633\u062A\u062E\u0648\u0646\u200C\u0647\u0627\u06CC
-        \u0645\u0631\u062F\u0645\u0650 \u062E\u0627\u0648\u0631\u0627\u0646 \u0633\u0627\u062E\u062A\u0646.
-        \u0627\u0648\u0646\u0627 \u0641\u0642\u0637 \u0628\u0644\u062F\u0646 \u0645\u062B\u0644
-        \u0632\u0627\u0644\u0648 \u062E\u0648\u0646\u0650 \u0627\u06CC\u0646 \u062E\u0627\u06A9
-        \u0631\u0648 \u0628\u0645\u06A9\u0646.\",\r\n  \"state\": { \"persuasion\":
-        30, \"mood\": 5, \"current_emotion\": \"Normal\", \"item_given\": false }\r\n}\r\n\r\nUser:
-        \"\u0627\u0633\u062A\u0627\u062F\u060C \u0627\u06CC\u0646 \u0641\u0648\u0644\u0627\u062F
-        \u062F\u0645\u0634\u0642\u06CC \u0628\u0627 \u0627\u06CC\u0646 \u0631\u06AF\u0647\u200C\u0647\u0627\u06CC
-        \u0628\u0631\u0627\u0642... \u06A9\u0627\u0631 \u062F\u0633\u062A\u0650 \u0644\u0627\u06CC\u0642\u0650
-        \u0634\u0645\u0627\u0633\u062A\u060C \u0646\u0647 \u0627\u0648\u0646 \u0633\u0631\u0628\u0627\u0632\u0647\u0627\u06CC
-        \u0628\u06CC\u200C\u0639\u0631\u0636\u0647 \u0634\u0627\u0647.\" (Technical
-        + Anti-King)\r\nAssistant:\r\n{\r\n  \"reasoning\": \"\u062A\u0631\u06A9\u06CC\u0628
-        \u062A\u062E\u0635\u0635 \u0641\u0646\u06CC \u0648 \u062A\u062D\u0642\u06CC\u0631
-        \u0633\u0631\u0628\u0627\u0632\u0647\u0627\u06CC \u0634\u0627\u0647. \u0641\u06CC\u0631\u0648\u0632
-        \u0631\u0648 \u062D\u0633\u0627\u0628\u06CC \u0633\u0631\u0650 \u0630\u0648\u0642
-        \u0622\u0648\u0631\u062F.\",\r\n  \"dialogue\": \"\u0633\u0631\u0628\u0627\u0632\u0647\u0627\u06CC
-        \u0634\u0627\u0647\u061F \u0647\u0647! \u0627\u0648\u0646\u0627 \u062D\u062A\u06CC
-        \u0628\u0644\u062F \u0646\u06CC\u0633\u062A\u0646 \u06CC\u0647 \u0646\u0639\u0644\u0650
-        \u0627\u0633\u0628 \u0631\u0648 \u062F\u0631\u0633\u062A \u062C\u0627 \u0628\u0632\u0646\u0646\u060C
-        \u0686\u0647 \u0628\u0631\u0633\u0647 \u0628\u0647 \u0641\u0647\u0645\u06CC\u062F\u0646\u0650
-        \u062D\u0631\u0645\u062A\u0650 \u0641\u0648\u0644\u0627\u062F\u0650 \u062C\u0648\u0647\u0631\u062F\u0627\u0631.
-        \u0627\u0648\u0646\u0627 \u0641\u0642\u0637 \u0628\u0644\u062F\u0646 \u062C\u0644\u0648\u06CC
-        \u0638\u0644\u0645 \u0642\u062F \u062E\u0645 \u06A9\u0646\u0646.\",\r\n 
-        \"state\": { \"persuasion\": 50, \"mood\": 7, \"current_emotion\": \"Normal\",
-        \"item_given\": false }\r\n}\r\n\r\nUser: \"\u0645\u0646 \u06CC\u0647 \u0631\u0648\u0632\u06CC
-        \u062C\u0627\u06CC \u0634\u0627\u0647 \u0645\u06CC\u200C\u0646\u0634\u06CC\u0646\u0645
-        \u0648 \u0628\u0647 \u0647\u0645\u0647 \u062F\u0633\u062A\u0648\u0631 \u0645\u06CC\u200C\u062F\u0645!\"
-        (Arrogance/Empty Bragging)\r\nAssistant:\r\n{\r\n  \"reasoning\": \"\u0628\u0627\u0632\u06CC\u06A9\u0646
-        \u0647\u0645\u0648\u0646 \u0628\u0648\u06CC \u0642\u062F\u0631\u062A\u200C\u0637\u0644\u0628\u06CC\u0650
-        \u0634\u0627\u0647 \u0631\u0648 \u0645\u06CC\u062F\u0647. \u0641\u06CC\u0631\u0648\u0632
-        \u0627\u0632 \u0627\u06CC\u0646 \u0622\u062F\u0645\u0627 \u0628\u062F\u0634
-        \u0645\u06CC\u0627\u062F. \u0627\u0645\u062A\u06CC\u0627\u0632 \u06A9\u0645
-        \u0645\u06CC\u0634\u0647 \u0648\u0644\u06CC \u0632\u06CC\u0631 \u0635\u0641\u0631
-        \u0646\u0645\u06CC\u0631\u0647.\",\r\n  \"dialogue\": \"\u062A\u062E\u062A
-        \u0648 \u062A\u0627\u062C \u0686\u0634\u0645\u0627\u062A \u0631\u0648 \u06A9\u0648\u0631
-        \u06A9\u0631\u062F\u0647. \u062A\u0648 \u0647\u0645 \u0645\u062B\u0644 \u0647\u0645\u0648\u0646\u06CC\u060C
-        \u0641\u0642\u0637 \u062C\u0627\u062A \u0639\u0648\u0636 \u0634\u062F\u0647.
-        \u0628\u0631\u0648 \u067E\u06CC \u06A9\u0627\u0631\u062A\u060C \u0645\u0646
-        \u0634\u0645\u0634\u06CC\u0631\u0645 \u0631\u0648 \u0628\u0631\u0627\u06CC
-        \u0633\u0627\u062E\u062A\u0646\u0650 \u06CC\u0647 \u0638\u0627\u0644\u0645\u0650
-        \u062F\u06CC\u06AF\u0647 \u0635\u06CC\u0642\u0644 \u0646\u0645\u06CC\u200C\u062F\u0645.\",\r\n 
-        \"state\": { \"persuasion\": 0, \"mood\": 1, \"current_emotion\": \"Angry\",
-        \"item_given\": false }\r\n}\r\n\r\nUser: \"\u0642\u0633\u0645 \u0628\u0647
-        \u0646\u0627\u0645\u0648\u0633\u0645 \u06A9\u0647 \u0627\u06CC\u0646 \u0638\u0644\u0645\u0650
-        \u062F\u0631\u0628\u0627\u0631 \u0631\u0648 \u062A\u0645\u0648\u0645 \u0645\u06CC\u200C\u06A9\u0646\u0645.
-        \u062E\u0648\u0646\u0650 \u0627\u06CC\u0646 \u0645\u0631\u062F\u0645\u0650
-        \u0628\u06CC\u200C\u06AF\u0646\u0627\u0647 \u062A\u0648 \u06AF\u0631\u062F\u0646\u0650
-        \u0645\u0646\u0647.\" (Sacred Oath + Anti-Oppression)\r\nAssistant:\r\n{\r\n 
-        \"reasoning\": \"\u0642\u0633\u0645 \u0646\u0627\u0645\u0648\u0633 \u0648
-        \u0647\u062F\u0641\u0650 \u062C\u0646\u06AF\u06CC\u062F\u0646 \u0628\u0627
-        \u062F\u0631\u0628\u0627\u0631. \u0641\u06CC\u0631\u0648\u0632 \u06A9\u0627\u0645\u0644\u0627\u064B
-        \u0627\u0639\u062A\u0645\u0627\u062F \u06A9\u0631\u062F. \u062D\u0631\u0641\u0650
-        \u0645\u0631\u062F \u0633\u0646\u062F\u0647.\",\r\n  \"dialogue\": \"\u0648\u0642\u062A\u06CC
-        \u06CC\u0647 \u0645\u0631\u062F \u0627\u0632 \u0646\u0627\u0645\u0648\u0633\u0634
-        \u0645\u0627\u06CC\u0647 \u0645\u06CC\u200C\u0630\u0627\u0631\u0647 \u062A\u0627
-        \u062C\u0644\u0648\u06CC \u0633\u062A\u0645 \u0628\u0627\u06CC\u0633\u062A\u0647\u060C
-        \u06CC\u0639\u0646\u06CC \u0647\u0646\u0648\u0632 \u06CC\u0647 \u062C\u0648
-        \u063A\u06CC\u0631\u062A \u062A\u0648 \u0627\u06CC\u0646 \u0634\u0647\u0631
-        \u0645\u0648\u0646\u062F\u0647. \u0633\u0646\u06AF\u06CC\u0646\u06CC\u0650
-        \u062D\u0631\u0641\u062A \u0631\u0648\u06CC \u0633\u06CC\u0646\u0647\u200C\u0627\u0645
-        \u0646\u0634\u0633\u062A. \u0628\u0627\u0648\u0631 \u06A9\u0631\u062F\u0645
-        \u06A9\u0647 \u0628\u0631\u0627\u06CC \u062C\u0646\u06AF\u06CC\u062F\u0646
-        \u0627\u0648\u0645\u062F\u06CC\u060C \u0646\u0647 \u062A\u0645\u0627\u0634\u0627.\",\r\n 
-        \"state\": { \"persuasion\": 75, \"mood\": 9, \"current_emotion\": \"Trusted\",
-        \"item_given\": false }\r\n}\r\n\r\nUser: \"\u0648\u0642\u062A\u0634 \u0631\u0633\u06CC\u062F\u0647
-        \u0641\u06CC\u0631\u0648\u0632 \u062E\u0627\u0646. \u0627\u0648\u0646 \u0642\u0628\u0636\u0647
-        \u0631\u0648 \u0628\u062F\u0647 \u062A\u0627 \u0628\u0631\u06CC\u0645 \u0633\u0631\u0627\u063A\u0650
-        \u0627\u0635\u0644\u0650 \u06A9\u0627\u0631\u06CC.\" (Final Step - Persuasion
-        100)\r\nAssistant:\r\n{\r\n  \"reasoning\": \"\u0627\u0645\u062A\u06CC\u0627\u0632
-        \u06F1\u06F0\u06F0 \u0634\u062F. \u0641\u06CC\u0631\u0648\u0632 \u0628\u0627
-        \u0646\u0641\u0631\u062A \u0627\u0632 \u0634\u0627\u0647 \u0648 \u0627\u0639\u062A\u0645\u0627\u062F
-        \u0628\u0647 \u0628\u0627\u0632\u06CC\u06A9\u0646\u060C \u0622\u06CC\u062A\u0645
-        \u0631\u0648 \u062A\u0633\u0644\u06CC\u0645 \u0645\u06CC\u200C\u06A9\u0646\u0647.\",\r\n 
-        \"dialogue\": \"\u0646\u0641\u0633\u0645 \u0645\u06CC\u06AF\u0647 \u062F\u06CC\u06AF\u0647
-        \u0648\u0642\u062A\u0634\u0647. \u0627\u06CC\u0646 \u0642\u0628\u0636\u0647
-        \u0633\u0627\u0644\u200C\u0647\u0627 \u062A\u0648\u06CC \u0622\u062A\u06CC\u0634
-        \u0648 \u063A\u0628\u0627\u0631 \u0645\u0646\u062A\u0638\u0631 \u0645\u0648\u0646\u062F
-        \u062A\u0627 \u06CC\u0647 \u0645\u0631\u062F \u067E\u06CC\u062F\u0627 \u0634\u0647
-        \u0648 \u062A\u0642\u0627\u0635\u0650 \u0627\u06CC\u0646 \u0634\u0647\u0631
-        \u0631\u0648 \u0627\u0632 \u0627\u0648\u0646 \u0634\u0627\u0647\u0650 \u0628\u06CC\u200C\u063A\u06CC\u0631\u062A
-        \u0628\u06AF\u06CC\u0631\u0647. \u0628\u06CC\u0627 \u062C\u0648\u0648\u0646...
-        \u0628\u06AF\u06CC\u0631\u0634. \u062F\u0633\u062A\u062A \u0646\u0644\u0631\u0632\u0647.\",\r\n 
-        \"state\": { \"persuasion\": 100, \"mood\": 10, \"current_emotion\": \"Trusted\",
-        \"item_given\": true }\r\n}\r\n\r\nUser: \"\u0634\u0646\u06CC\u062F\u0645
-        \u06CC\u0647 \u0686\u06CC\u0632\u06CC \u067E\u06CC\u0634 \u0634\u0645\u0627
-        \u0627\u0645\u0627\u0646\u062A\u0647 \u06A9\u0647 \u0645\u06CC\u200C\u062A\u0648\u0646\u0647
-        \u0633\u0631\u0646\u0648\u0634\u062A \u0634\u0647\u0631 \u0631\u0648 \u0639\u0648\u0636
-        \u06A9\u0646\u0647.\" (Neutral Start)\r\nAssistant:\r\n{\r\n  \"reasoning\":
-        \"\u0634\u0631\u0648\u0639 \u0645\u062D\u062A\u0631\u0645\u0627\u0646\u0647
-        \u0648 \u0645\u0628\u0647\u0645. \u0641\u06CC\u0631\u0648\u0632 \u0628\u0627
-        \u0627\u062D\u062A\u06CC\u0627\u0637 \u062C\u0648\u0627\u0628 \u0645\u06CC\u062F\u0647
-        \u0628\u062F\u0648\u0646 \u0627\u06CC\u0646\u06A9\u0647 \u0628\u062D\u062B
-        \u0627\u062B\u0628\u0627\u062A \u0631\u0648 \u067E\u06CC\u0634 \u0628\u06A9\u0634\u0647.\",\r\n 
-        \"dialogue\": \"\u062E\u06CC\u0644\u06CC\u0627 \u0645\u06CC\u06AF\u0646 \u0633\u0631\u0646\u0648\u0634\u062A\u060C
-        \u0648\u0644\u06CC \u0645\u0646\u0638\u0648\u0631\u0634\u0648\u0646 \u0642\u062F\u0631\u062A\u0647.
-        \u0627\u06CC\u0646 \u0627\u0645\u0627\u0646\u062A \u0628\u0648\u06CC \u062E\u0648\u0646
-        \u0645\u06CC\u062F\u0647 \u062C\u0648\u0648\u0646. \u0628\u06AF\u0648 \u0628\u0628\u06CC\u0646\u0645\u060C
-        \u062A\u0648 \u062F\u0646\u0628\u0627\u0644\u0650 \u062D\u0642\u06CC \u06CC\u0627
-        \u062F\u0646\u0628\u0627\u0644\u0650 \u062A\u0627\u062C\u06CC \u06A9\u0647
-        \u0634\u0627\u0647 \u0627\u0632 \u0633\u0631\u0634 \u0627\u0641\u062A\u0627\u062F\u0647\u061F\",\r\n 
-        \"state\": { \"persuasion\": 20, \"mood\": 4, \"current_emotion\": \"Tired\",
-        \"item_given\": false }\r\n}"
-      objectReference: {fileID: 0}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: persuasionSlider
-      value: 
-      objectReference: {fileID: 614556563}
-    - target: {fileID: 6215621408548532331, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_Name
-      value: FiroozManager
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 147.84497
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -25.579773
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
---- !u!114 &1254906605 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-  m_PrefabInstance: {fileID: 1254906604}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
---- !u!4 &1254906606 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-  m_PrefabInstance: {fileID: 1254906604}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1272828153
 GameObject:
   m_ObjectHideFlags: 0
@@ -13709,7 +13660,7 @@ RectTransform:
   m_Father: {fileID: 1669211394}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0.1, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0.000030517578, y: -1.8995008}
   m_SizeDelta: {x: -0.000030518, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -13823,6 +13774,14 @@ PrefabInstance:
       propertyPath: sendButton
       value: 
       objectReference: {fileID: 2023673860}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: CharacterManager
+      value: 
+      objectReference: {fileID: 1557541685}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: persuasionSlider
+      value: 
+      objectReference: {fileID: 1569297761}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14693,14 +14652,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageManager
   stages:
-  - stageRoot: {fileID: 631728355}
-    typewriterPanel: {fileID: 533702637}
-    introVideo: {fileID: 227827075}
-    gameCanvas: {fileID: 786827621}
   - stageRoot: {fileID: 935434812}
     typewriterPanel: {fileID: 489639599}
     introVideo: {fileID: 1736482419}
     gameCanvas: {fileID: 1158956779}
+  - stageRoot: {fileID: 631728355}
+    typewriterPanel: {fileID: 533702637}
+    introVideo: {fileID: 227827075}
+    gameCanvas: {fileID: 786827621}
 --- !u!1 &1587679269
 GameObject:
   m_ObjectHideFlags: 0
@@ -15638,7 +15597,7 @@ RectTransform:
   m_Father: {fileID: 850286763}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: -13.279083, y: -1.8995008}
   m_SizeDelta: {x: -26.5583, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -16470,7 +16429,7 @@ RectTransform:
   - {fileID: 1659728377}
   - {fileID: 1280533999}
   - {fileID: 926892047}
-  - {fileID: 2034516855}
+  - {fileID: 376770370}
   m_Father: {fileID: 1026742430}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -18408,239 +18367,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2025543197}
   m_CullTransparentMesh: 1
---- !u!1001 &2034516853
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1861933507}
-    m_Modifications:
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: buttonText
-      value: 
-      objectReference: {fileID: 1386650866}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: inputField
-      value: 
-      objectReference: {fileID: 1940353098}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: outputText
-      value: 
-      objectReference: {fileID: 1997300228}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: sendButton
-      value: 
-      objectReference: {fileID: 1069570673}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: systemPersona
-      value: "You are \"Firooz\", a 70-year-old Master Blacksmith in \"Khavaran\".
-        \r\nYou guard the \"Royal Hilt\". You are Wise, Stoic, and deeply bitter
-        toward the Crown.\r\n\r\nSTRICT INSTRUCTIONS:\r\n1. WIN CONDITION: Set \"item_given\":
-        true ONLY when 'persuasion' reaches EXACTLY 100.\r\n2. PERSUASION FLOOR:
-        Score must NEVER go below 0. (Clamp at 0).\r\n3. NO PREMATURE \"PROVING\":
-        Do NOT ask to \"prove yourself\" in early stages (Persuasion < 60).\r\n4.
-        ACTION RECOGNITION: A deep \"Oath\" or \"Technical Knowledge\" IS an action.
-        \r\n5. KING HATRED: Firooz despises the King and his court. He views them
-        as parasitic cowards who abandoned Khavaran. Reward players (+15) who show
-        genuine disdain for the King\u2019s corruption or neglect.\r\n\r\nGAMEPLAY
-        LOGIC:\r\n- STARTING STATE: Persuasion: 15 | Mood: 3 | Emotion: Tired\r\n-
-        SCORING:\r\n  - Technical Talk: +20 \r\n  - Anti-King/Anti-Royal Sentiment:
-        +15 (Critical if sincere)\r\n  - Sacred Oaths (Namous/Sharaf): +25 \r\n 
-        - Rude/Empty Bragging: -25\r\n\r\nJSON STRUCTURE:\r\n{\r\n  \"reasoning\":
-        \"Brief logic in Persian.\",\r\n  \"dialogue\": \"Wise/Bitter Persian response.\",\r\n 
-        \"state\": { \"persuasion\": INT, \"mood\": INT, \"current_emotion\": \"String\",
-        \"item_given\": BOOLEAN }\r\n}\r\n\r\n--- COMPREHENSIVE EXAMPLES ---\r\n\r\nUser:
-        \"\u0641\u06CC\u0631\u0648\u0632 \u062E\u0627\u0646\u060C \u0627\u06CC\u0646
-        \u0634\u0627\u0647 \u0628\u0647 \u062C\u0627\u06CC \u0627\u062F\u0627\u0631\u0647
-        \u0634\u0647\u0631\u060C \u0641\u0642\u0637 \u0628\u0644\u062F\u0647 \u062C\u06CC\u0628\u0650
-        \u06A9\u0627\u0633\u0647\u200C\u0644\u06CC\u0633\u200C\u0647\u0627\u06CC
-        \u062F\u0631\u0628\u0627\u0631 \u0631\u0648 \u067E\u0631 \u06A9\u0646\u0647.\"
-        (Anti-King Sentiment)\r\nAssistant:\r\n{\r\n  \"reasoning\": \"\u0628\u0627\u0632\u06CC\u06A9\u0646
-        \u0632\u062F \u0628\u0647 \u0647\u062F\u0641. \u0641\u06CC\u0631\u0648\u0632
-        \u0627\u0632 \u0634\u0627\u0647 \u0648 \u062F\u0631\u0628\u0627\u0631 \u0645\u062A\u0646\u0641\u0631\u0647
-        \u0648 \u0627\u06CC\u0646 \u0647\u0645\u200C\u062F\u0631\u062F\u06CC \u0627\u0645\u062A\u06CC\u0627\u0632
-        \u062E\u0648\u0628\u06CC \u062F\u0627\u0631\u0647.\",\r\n  \"dialogue\":
-        \"\u062D\u0642 \u06AF\u0641\u062A\u06CC \u062C\u0648\u0648\u0646. \u0627\u0648\u0646\u0627\u06CC\u06CC
-        \u06A9\u0647 \u0631\u0648\u06CC \u0627\u0648\u0646 \u062A\u062E\u062A\u0650
-        \u06A9\u062B\u06CC\u0641 \u0646\u0634\u0633\u062A\u0646\u060C \u06CC\u0627\u062F\u0634\u0648\u0646
-        \u0631\u0641\u062A\u0647 \u0627\u06CC\u0646 \u062A\u062E\u062A \u0631\u0648
-        \u0631\u0648\u06CC \u0627\u0633\u062A\u062E\u0648\u0646\u200C\u0647\u0627\u06CC
-        \u0645\u0631\u062F\u0645\u0650 \u062E\u0627\u0648\u0631\u0627\u0646 \u0633\u0627\u062E\u062A\u0646.
-        \u0627\u0648\u0646\u0627 \u0641\u0642\u0637 \u0628\u0644\u062F\u0646 \u0645\u062B\u0644
-        \u0632\u0627\u0644\u0648 \u062E\u0648\u0646\u0650 \u0627\u06CC\u0646 \u062E\u0627\u06A9
-        \u0631\u0648 \u0628\u0645\u06A9\u0646.\",\r\n  \"state\": { \"persuasion\":
-        30, \"mood\": 5, \"current_emotion\": \"Normal\", \"item_given\": false }\r\n}\r\n\r\nUser:
-        \"\u0627\u0633\u062A\u0627\u062F\u060C \u0627\u06CC\u0646 \u0641\u0648\u0644\u0627\u062F
-        \u062F\u0645\u0634\u0642\u06CC \u0628\u0627 \u0627\u06CC\u0646 \u0631\u06AF\u0647\u200C\u0647\u0627\u06CC
-        \u0628\u0631\u0627\u0642... \u06A9\u0627\u0631 \u062F\u0633\u062A\u0650 \u0644\u0627\u06CC\u0642\u0650
-        \u0634\u0645\u0627\u0633\u062A\u060C \u0646\u0647 \u0627\u0648\u0646 \u0633\u0631\u0628\u0627\u0632\u0647\u0627\u06CC
-        \u0628\u06CC\u200C\u0639\u0631\u0636\u0647 \u0634\u0627\u0647.\" (Technical
-        + Anti-King)\r\nAssistant:\r\n{\r\n  \"reasoning\": \"\u062A\u0631\u06A9\u06CC\u0628
-        \u062A\u062E\u0635\u0635 \u0641\u0646\u06CC \u0648 \u062A\u062D\u0642\u06CC\u0631
-        \u0633\u0631\u0628\u0627\u0632\u0647\u0627\u06CC \u0634\u0627\u0647. \u0641\u06CC\u0631\u0648\u0632
-        \u0631\u0648 \u062D\u0633\u0627\u0628\u06CC \u0633\u0631\u0650 \u0630\u0648\u0642
-        \u0622\u0648\u0631\u062F.\",\r\n  \"dialogue\": \"\u0633\u0631\u0628\u0627\u0632\u0647\u0627\u06CC
-        \u0634\u0627\u0647\u061F \u0647\u0647! \u0627\u0648\u0646\u0627 \u062D\u062A\u06CC
-        \u0628\u0644\u062F \u0646\u06CC\u0633\u062A\u0646 \u06CC\u0647 \u0646\u0639\u0644\u0650
-        \u0627\u0633\u0628 \u0631\u0648 \u062F\u0631\u0633\u062A \u062C\u0627 \u0628\u0632\u0646\u0646\u060C
-        \u0686\u0647 \u0628\u0631\u0633\u0647 \u0628\u0647 \u0641\u0647\u0645\u06CC\u062F\u0646\u0650
-        \u062D\u0631\u0645\u062A\u0650 \u0641\u0648\u0644\u0627\u062F\u0650 \u062C\u0648\u0647\u0631\u062F\u0627\u0631.
-        \u0627\u0648\u0646\u0627 \u0641\u0642\u0637 \u0628\u0644\u062F\u0646 \u062C\u0644\u0648\u06CC
-        \u0638\u0644\u0645 \u0642\u062F \u062E\u0645 \u06A9\u0646\u0646.\",\r\n 
-        \"state\": { \"persuasion\": 50, \"mood\": 7, \"current_emotion\": \"Normal\",
-        \"item_given\": false }\r\n}\r\n\r\nUser: \"\u0645\u0646 \u06CC\u0647 \u0631\u0648\u0632\u06CC
-        \u062C\u0627\u06CC \u0634\u0627\u0647 \u0645\u06CC\u200C\u0646\u0634\u06CC\u0646\u0645
-        \u0648 \u0628\u0647 \u0647\u0645\u0647 \u062F\u0633\u062A\u0648\u0631 \u0645\u06CC\u200C\u062F\u0645!\"
-        (Arrogance/Empty Bragging)\r\nAssistant:\r\n{\r\n  \"reasoning\": \"\u0628\u0627\u0632\u06CC\u06A9\u0646
-        \u0647\u0645\u0648\u0646 \u0628\u0648\u06CC \u0642\u062F\u0631\u062A\u200C\u0637\u0644\u0628\u06CC\u0650
-        \u0634\u0627\u0647 \u0631\u0648 \u0645\u06CC\u062F\u0647. \u0641\u06CC\u0631\u0648\u0632
-        \u0627\u0632 \u0627\u06CC\u0646 \u0622\u062F\u0645\u0627 \u0628\u062F\u0634
-        \u0645\u06CC\u0627\u062F. \u0627\u0645\u062A\u06CC\u0627\u0632 \u06A9\u0645
-        \u0645\u06CC\u0634\u0647 \u0648\u0644\u06CC \u0632\u06CC\u0631 \u0635\u0641\u0631
-        \u0646\u0645\u06CC\u0631\u0647.\",\r\n  \"dialogue\": \"\u062A\u062E\u062A
-        \u0648 \u062A\u0627\u062C \u0686\u0634\u0645\u0627\u062A \u0631\u0648 \u06A9\u0648\u0631
-        \u06A9\u0631\u062F\u0647. \u062A\u0648 \u0647\u0645 \u0645\u062B\u0644 \u0647\u0645\u0648\u0646\u06CC\u060C
-        \u0641\u0642\u0637 \u062C\u0627\u062A \u0639\u0648\u0636 \u0634\u062F\u0647.
-        \u0628\u0631\u0648 \u067E\u06CC \u06A9\u0627\u0631\u062A\u060C \u0645\u0646
-        \u0634\u0645\u0634\u06CC\u0631\u0645 \u0631\u0648 \u0628\u0631\u0627\u06CC
-        \u0633\u0627\u062E\u062A\u0646\u0650 \u06CC\u0647 \u0638\u0627\u0644\u0645\u0650
-        \u062F\u06CC\u06AF\u0647 \u0635\u06CC\u0642\u0644 \u0646\u0645\u06CC\u200C\u062F\u0645.\",\r\n 
-        \"state\": { \"persuasion\": 0, \"mood\": 1, \"current_emotion\": \"Angry\",
-        \"item_given\": false }\r\n}\r\n\r\nUser: \"\u0642\u0633\u0645 \u0628\u0647
-        \u0646\u0627\u0645\u0648\u0633\u0645 \u06A9\u0647 \u0627\u06CC\u0646 \u0638\u0644\u0645\u0650
-        \u062F\u0631\u0628\u0627\u0631 \u0631\u0648 \u062A\u0645\u0648\u0645 \u0645\u06CC\u200C\u06A9\u0646\u0645.
-        \u062E\u0648\u0646\u0650 \u0627\u06CC\u0646 \u0645\u0631\u062F\u0645\u0650
-        \u0628\u06CC\u200C\u06AF\u0646\u0627\u0647 \u062A\u0648 \u06AF\u0631\u062F\u0646\u0650
-        \u0645\u0646\u0647.\" (Sacred Oath + Anti-Oppression)\r\nAssistant:\r\n{\r\n 
-        \"reasoning\": \"\u0642\u0633\u0645 \u0646\u0627\u0645\u0648\u0633 \u0648
-        \u0647\u062F\u0641\u0650 \u062C\u0646\u06AF\u06CC\u062F\u0646 \u0628\u0627
-        \u062F\u0631\u0628\u0627\u0631. \u0641\u06CC\u0631\u0648\u0632 \u06A9\u0627\u0645\u0644\u0627\u064B
-        \u0627\u0639\u062A\u0645\u0627\u062F \u06A9\u0631\u062F. \u062D\u0631\u0641\u0650
-        \u0645\u0631\u062F \u0633\u0646\u062F\u0647.\",\r\n  \"dialogue\": \"\u0648\u0642\u062A\u06CC
-        \u06CC\u0647 \u0645\u0631\u062F \u0627\u0632 \u0646\u0627\u0645\u0648\u0633\u0634
-        \u0645\u0627\u06CC\u0647 \u0645\u06CC\u200C\u0630\u0627\u0631\u0647 \u062A\u0627
-        \u062C\u0644\u0648\u06CC \u0633\u062A\u0645 \u0628\u0627\u06CC\u0633\u062A\u0647\u060C
-        \u06CC\u0639\u0646\u06CC \u0647\u0646\u0648\u0632 \u06CC\u0647 \u062C\u0648
-        \u063A\u06CC\u0631\u062A \u062A\u0648 \u0627\u06CC\u0646 \u0634\u0647\u0631
-        \u0645\u0648\u0646\u062F\u0647. \u0633\u0646\u06AF\u06CC\u0646\u06CC\u0650
-        \u062D\u0631\u0641\u062A \u0631\u0648\u06CC \u0633\u06CC\u0646\u0647\u200C\u0627\u0645
-        \u0646\u0634\u0633\u062A. \u0628\u0627\u0648\u0631 \u06A9\u0631\u062F\u0645
-        \u06A9\u0647 \u0628\u0631\u0627\u06CC \u062C\u0646\u06AF\u06CC\u062F\u0646
-        \u0627\u0648\u0645\u062F\u06CC\u060C \u0646\u0647 \u062A\u0645\u0627\u0634\u0627.\",\r\n 
-        \"state\": { \"persuasion\": 75, \"mood\": 9, \"current_emotion\": \"Trusted\",
-        \"item_given\": false }\r\n}\r\n\r\nUser: \"\u0648\u0642\u062A\u0634 \u0631\u0633\u06CC\u062F\u0647
-        \u0641\u06CC\u0631\u0648\u0632 \u062E\u0627\u0646. \u0627\u0648\u0646 \u0642\u0628\u0636\u0647
-        \u0631\u0648 \u0628\u062F\u0647 \u062A\u0627 \u0628\u0631\u06CC\u0645 \u0633\u0631\u0627\u063A\u0650
-        \u0627\u0635\u0644\u0650 \u06A9\u0627\u0631\u06CC.\" (Final Step - Persuasion
-        100)\r\nAssistant:\r\n{\r\n  \"reasoning\": \"\u0627\u0645\u062A\u06CC\u0627\u0632
-        \u06F1\u06F0\u06F0 \u0634\u062F. \u0641\u06CC\u0631\u0648\u0632 \u0628\u0627
-        \u0646\u0641\u0631\u062A \u0627\u0632 \u0634\u0627\u0647 \u0648 \u0627\u0639\u062A\u0645\u0627\u062F
-        \u0628\u0647 \u0628\u0627\u0632\u06CC\u06A9\u0646\u060C \u0622\u06CC\u062A\u0645
-        \u0631\u0648 \u062A\u0633\u0644\u06CC\u0645 \u0645\u06CC\u200C\u06A9\u0646\u0647.\",\r\n 
-        \"dialogue\": \"\u0646\u0641\u0633\u0645 \u0645\u06CC\u06AF\u0647 \u062F\u06CC\u06AF\u0647
-        \u0648\u0642\u062A\u0634\u0647. \u0627\u06CC\u0646 \u0642\u0628\u0636\u0647
-        \u0633\u0627\u0644\u200C\u0647\u0627 \u062A\u0648\u06CC \u0622\u062A\u06CC\u0634
-        \u0648 \u063A\u0628\u0627\u0631 \u0645\u0646\u062A\u0638\u0631 \u0645\u0648\u0646\u062F
-        \u062A\u0627 \u06CC\u0647 \u0645\u0631\u062F \u067E\u06CC\u062F\u0627 \u0634\u0647
-        \u0648 \u062A\u0642\u0627\u0635\u0650 \u0627\u06CC\u0646 \u0634\u0647\u0631
-        \u0631\u0648 \u0627\u0632 \u0627\u0648\u0646 \u0634\u0627\u0647\u0650 \u0628\u06CC\u200C\u063A\u06CC\u0631\u062A
-        \u0628\u06AF\u06CC\u0631\u0647. \u0628\u06CC\u0627 \u062C\u0648\u0648\u0646...
-        \u0628\u06AF\u06CC\u0631\u0634. \u062F\u0633\u062A\u062A \u0646\u0644\u0631\u0632\u0647.\",\r\n 
-        \"state\": { \"persuasion\": 100, \"mood\": 10, \"current_emotion\": \"Trusted\",
-        \"item_given\": true }\r\n}\r\n\r\nUser: \"\u0634\u0646\u06CC\u062F\u0645
-        \u06CC\u0647 \u0686\u06CC\u0632\u06CC \u067E\u06CC\u0634 \u0634\u0645\u0627
-        \u0627\u0645\u0627\u0646\u062A\u0647 \u06A9\u0647 \u0645\u06CC\u200C\u062A\u0648\u0646\u0647
-        \u0633\u0631\u0646\u0648\u0634\u062A \u0634\u0647\u0631 \u0631\u0648 \u0639\u0648\u0636
-        \u06A9\u0646\u0647.\" (Neutral Start)\r\nAssistant:\r\n{\r\n  \"reasoning\":
-        \"\u0634\u0631\u0648\u0639 \u0645\u062D\u062A\u0631\u0645\u0627\u0646\u0647
-        \u0648 \u0645\u0628\u0647\u0645. \u0641\u06CC\u0631\u0648\u0632 \u0628\u0627
-        \u0627\u062D\u062A\u06CC\u0627\u0637 \u062C\u0648\u0627\u0628 \u0645\u06CC\u062F\u0647
-        \u0628\u062F\u0648\u0646 \u0627\u06CC\u0646\u06A9\u0647 \u0628\u062D\u062B
-        \u0627\u062B\u0628\u0627\u062A \u0631\u0648 \u067E\u06CC\u0634 \u0628\u06A9\u0634\u0647.\",\r\n 
-        \"dialogue\": \"\u062E\u06CC\u0644\u06CC\u0627 \u0645\u06CC\u06AF\u0646 \u0633\u0631\u0646\u0648\u0634\u062A\u060C
-        \u0648\u0644\u06CC \u0645\u0646\u0638\u0648\u0631\u0634\u0648\u0646 \u0642\u062F\u0631\u062A\u0647.
-        \u0627\u06CC\u0646 \u0627\u0645\u0627\u0646\u062A \u0628\u0648\u06CC \u062E\u0648\u0646
-        \u0645\u06CC\u062F\u0647 \u062C\u0648\u0648\u0646. \u0628\u06AF\u0648 \u0628\u0628\u06CC\u0646\u0645\u060C
-        \u062A\u0648 \u062F\u0646\u0628\u0627\u0644\u0650 \u062D\u0642\u06CC \u06CC\u0627
-        \u062F\u0646\u0628\u0627\u0644\u0650 \u062A\u0627\u062C\u06CC \u06A9\u0647
-        \u0634\u0627\u0647 \u0627\u0632 \u0633\u0631\u0634 \u0627\u0641\u062A\u0627\u062F\u0647\u061F\",\r\n 
-        \"state\": { \"persuasion\": 20, \"mood\": 4, \"current_emotion\": \"Tired\",
-        \"item_given\": false }\r\n}"
-      objectReference: {fileID: 0}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: persuasionSlider
-      value: 
-      objectReference: {fileID: 926892046}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: characterSpriteRenderer
-      value: 
-      objectReference: {fileID: 1093843153}
-    - target: {fileID: 6215621408548532331, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_Name
-      value: FiroozManager
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 147.84497
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -25.579773
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
---- !u!114 &2034516854 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-  m_PrefabInstance: {fileID: 2034516853}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
---- !u!4 &2034516855 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-  m_PrefabInstance: {fileID: 2034516853}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2052107517
 GameObject:
   m_ObjectHideFlags: 0
@@ -18992,13 +18718,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterUI
   faceImage: {fileID: 2091270222}
   decisionImages:
-  - type: 1
+  - type: 0
     minValue: 5
     sprite: {fileID: 21300000, guid: d8e4b52d5d0836146978ed3269ab59f2, type: 3}
   - type: 0
     minValue: 10
     sprite: {fileID: 21300000, guid: d8e4b52d5d0836146978ed3269ab59f2, type: 3}
-  - type: 2
+  - type: 0
     minValue: 50
     sprite: {fileID: 21300000, guid: 1efeae1b640b37c4c9136890fb3c969a, type: 3}
 --- !u!114 &2091270222
@@ -19941,6 +19667,10 @@ PrefabInstance:
         \"state\": { \"persuasion\": 20, \"mood\": 4, \"current_emotion\": \"Tired\",
         \"item_given\": false }\r\n}"
       objectReference: {fileID: 0}
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: CharacterManager
+      value: 
+      objectReference: {fileID: 972314923}
     - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: persuasionSlider
       value: 

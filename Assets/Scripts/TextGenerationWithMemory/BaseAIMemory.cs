@@ -26,6 +26,7 @@ public abstract class BaseAIMemory : MonoBehaviour
     [Header("New Gameplay UI")]
     public Slider persuasionSlider; // اسلایدر برای نشان دادن میزان راضی شدن NPC
     public Image characterSpriteRenderer; // (اختیاری) برای تغییر چهره
+    public CharacterManager CharacterManager;
 
     [Header("Logic Settings")]
     public int maxRetries = 3;
@@ -123,6 +124,7 @@ public abstract class BaseAIMemory : MonoBehaviour
         // 4. آپدیت اسلایدر اقناع
         if (persuasionSlider) {
             persuasionSlider.value = currentCharacterState.persuasion;
+            CharacterManager.EV = currentCharacterState.persuasion;
         }
 
         // 5. بررسی Voice Line (اگر سیستم صوتی دارید)
