@@ -4,6 +4,8 @@ using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Networking;
+using System.Net.Http;
+using System.Threading.Tasks;
 
 public class WhisperManager : MonoBehaviour
 {
@@ -189,61 +191,73 @@ private const string DeepgramBaseUrl = "https://api.deepgram.com/v1/listen";
     // =========================================================
     //  NLP Cloud
     // =========================================================
+    private static readonly HttpClient _http = new HttpClient();
+
     private IEnumerator TranscribeWithNlpCloud(byte[] wavData)
+    {
+        // Task را اجرا کن و داخل Coroutine منتظرش بمان
+        var task = TranscribeWithNlpCloud_Http11(wavData);
+
+        while (!task.IsCompleted)
+            yield return null;
+
+        if (task.IsFaulted)
+        {
+            Debug.LogError("[NLP Cloud] Exception: " + task.Exception?.GetBaseException().Message);
+            yield break;
+        }
+
+        string rawJson = task.Result;
+        Debug.Log("[NLP Cloud] Raw body: " + rawJson);
+
+        NlpAsrResponse result = null;
+        try
+        {
+            result = JsonUtility.FromJson<NlpAsrResponse>(rawJson);
+        }
+        catch (Exception e)
+        {
+            Debug.LogError("NLP Cloud JSON parse failed: " + e.Message);
+            yield break;
+        }
+
+        if (!string.IsNullOrWhiteSpace(result?.text))
+            SetTranscript(result.text);
+        else
+            Debug.LogError("NLP Cloud: transcript text empty. JSON:\n" + rawJson);
+    }
+
+    private async Task<string> TranscribeWithNlpCloud_Http11(byte[] wavData)
     {
         string base64 = Convert.ToBase64String(wavData);
 
         var reqBody = new NlpAsrRequest
         {
-            encoded_file   = base64,
+            encoded_file = base64,
             input_language = string.IsNullOrWhiteSpace(inputLanguageCode) ? null : inputLanguageCode
         };
 
         string json = JsonUtility.ToJson(reqBody);
-        byte[] bodyRaw = Encoding.UTF8.GetBytes(json);
 
-        using (UnityWebRequest www = new UnityWebRequest(NlpCloudUrl, "POST"))
-        {
-            www.uploadHandler   = new UploadHandlerRaw(bodyRaw);
-            www.downloadHandler = new DownloadHandlerBuffer();
+        using var req = new HttpRequestMessage(HttpMethod.Post, NlpCloudUrl);
+        req.Headers.TryAddWithoutValidation("Authorization", "Token " + nlpCloudApiKey);
 
-            www.SetRequestHeader("Authorization", "Token " + nlpCloudApiKey);
-            www.SetRequestHeader("Content-Type", "application/json");
+        // این ۲ خط کلیدی‌اند برای دور زدن HTTP/2 issues
+        req.Version = new Version(1, 1);
+        req.Headers.ConnectionClose = true;
 
-            www.chunkedTransfer = false;
-            www.useHttpContinue = false;
+        req.Content = new StringContent(json, Encoding.UTF8, "application/json");
 
-            Debug.Log("Sending ASR request to NLP Cloud...");
-            yield return www.SendWebRequest();
+        using var resp = await _http.SendAsync(req).ConfigureAwait(false);
+        string body = await resp.Content.ReadAsStringAsync().ConfigureAwait(false);
 
-            Debug.Log($"[NLP Cloud] HTTP Code: {www.responseCode}, Result: {www.result}");
-            Debug.Log("[NLP Cloud] Error: " + www.error);
-            Debug.Log("[NLP Cloud] Raw body: " + www.downloadHandler.text);
+        // برای دیباگ
+        // Debug.Log($"[NLP Cloud] HTTP {(int)resp.StatusCode}: {body}");
 
-            if (www.result != UnityWebRequest.Result.Success)
-                yield break;
-
-            NlpAsrResponse result = null;
-            try
-            {
-                result = JsonUtility.FromJson<NlpAsrResponse>(www.downloadHandler.text);
-            }
-            catch (Exception e)
-            {
-                Debug.LogError("NLP Cloud JSON parse failed: " + e.Message);
-                yield break;
-            }
-
-            if (result != null)
-            {
-                SetTranscript(result.text);
-            }
-            else
-            {
-                Debug.LogError("NLP Cloud parsed result is null. JSON was:\n" + www.downloadHandler.text);
-            }
-        }
+        resp.EnsureSuccessStatusCode();
+        return body;
     }
+
 
     // =========================================================
     //  Groq Whisper
