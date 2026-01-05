@@ -10,7 +10,7 @@ public class RTLTypewriter : MonoBehaviour
     [Header("Settings")]
     public bool typeWriterEffect = true;
     public float typeCharTime = 0.05f;
-
+    public bool IsFinished { get; private set; } = true;
     public event Action OnTypingFinished;
 
     private RTLTextMeshPro _textUI;
@@ -23,35 +23,24 @@ public class RTLTypewriter : MonoBehaviour
 
     public void SetText(string newRawText)
     {
-        if (_typeRoutine != null)
-            StopCoroutine(_typeRoutine);
-
-        // 1. Set the WHOLE text immediately. 
-        // This lets RTLTMPro fix the ligatures for the entire sentence.
+        IsFinished = false; // شروع تایپ
+        if (_typeRoutine != null) StopCoroutine(_typeRoutine);
+    
         _textUI.text = newRawText;
-        
+    
         if (typeWriterEffect)
-        {
             _typeRoutine = StartCoroutine(TypeTextCoroutine());
-        }
         else
         {
             _textUI.maxVisibleCharacters = 9999;
-            OnTypingFinished?.Invoke();
+            FinishTyping();
         }
     }
 
     private IEnumerator TypeTextCoroutine()
     {
-        // 2. IMPORTANT FOR UNITY 6: 
-        // We must force the mesh to update so Unity knows how many characters exist.
         _textUI.ForceMeshUpdate();
-        
-        // Get the count of characters AFTER they have been fixed/reshaped.
-        TMP_TextInfo textInfo = _textUI.textInfo;
-        int totalCharacters = textInfo.characterCount;
-
-        // 3. Start with 0 visible
+        int totalCharacters = _textUI.textInfo.characterCount;
         _textUI.maxVisibleCharacters = 0;
 
         for (int i = 0; i <= totalCharacters; i++)
@@ -60,8 +49,11 @@ public class RTLTypewriter : MonoBehaviour
             yield return new WaitForSeconds(typeCharTime);
         }
 
-        // Ensure everything is visible at the end
-        _textUI.maxVisibleCharacters = 9999;
+        FinishTyping();
+    }
+    private void FinishTyping()
+    {
+        IsFinished = true; 
         _typeRoutine = null;
         OnTypingFinished?.Invoke();
     }
