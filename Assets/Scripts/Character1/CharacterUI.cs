@@ -1,26 +1,33 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class CharacterUI : MonoBehaviour
 {
-    public Image faceImage;
-    public List<DecisionImage> decisionImages;
+    public Sprite[] sprites;
+    private Image targetImage;
+    public List<int> minvalue;
 
-    public void UpdateUI(DecisionType type, float value)
+    private void Start()
     {
-        DecisionImage selected = null;
+        targetImage = GetComponent<Image>();
+    }
 
-        foreach (var img in decisionImages)
+    public void UpdateUI(float value)
+    {
+        int index = sprites.Length - 1; 
+        for (int i = 0; i < minvalue.Count && i < sprites.Length; i++)
         {
-            if (img.type == type && value >= img.minValue)
+            if (value < minvalue[i])
             {
-                if (selected == null || img.minValue > selected.minValue)
-                    selected = img;
+                index = i;
+                break;
             }
         }
 
-        if (selected != null)
-            faceImage.sprite = selected.sprite;
+        targetImage.sprite = sprites[index];
     }
+
+
 }
