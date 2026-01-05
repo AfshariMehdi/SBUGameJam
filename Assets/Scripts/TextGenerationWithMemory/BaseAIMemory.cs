@@ -19,6 +19,9 @@ public abstract class BaseAIMemory : MonoBehaviour
     public TMP_Text outputText; // نمایش دیالوگ کاراکتر
     public Button sendButton;
     public TMP_Text buttonText;
+        
+    // --- تغییر جدید: دکمه میکروفون ---
+    public GameObject micButton; // این دکمه را در اینسپکتور وصل کن
     
     [Header("New Gameplay UI")]
     public Slider persuasionSlider; // اسلایدر برای نشان دادن میزان راضی شدن NPC
@@ -100,47 +103,107 @@ public abstract class BaseAIMemory : MonoBehaviour
     }
 
     private void HandleSuccessfulResponse(string rawJson) {
-        try {
-            string innerJson = ParseResponse(rawJson);
-            AIResponseData data = JsonUtility.FromJson<AIResponseData>(innerJson);
-            
-            // 1. نمایش منطق در کنسول (برای دیباگ کردن رفتار NPC)
-            Debug.Log($"<color=cyan>AI Logic:</color> {data.reasoning}");
-            Debug.Log($"<color=magenta>Emotion:</color> {data.state.current_emotion}");
-
-            // 2. آپدیت وضعیت کاراکتر (حافظه)
+    try {
+        string innerJson = ParseResponse(rawJson);
+        AIResponseData data = JsonUtility.FromJson<AIResponseData>(innerJson);
+        
+        // 1. نمایش منطق در کنسول
+        Debug.Log($"<color=cyan>AI Logic:</color> {data.reasoning}");
+        
+        // 2. آپدیت وضعیت کاراکتر (حافظه)
+        // نکته: اول استیت رو آپدیت می‌کنیم تا متغیرهای voice_required جدید اعمال بشن
+        if (data.state != null) {
             currentCharacterState = data.state;
-            
-            // 3. آپدیت UI (دیالوگ)
-            if (outputText) outputText.text = data.dialogue;
-
-            // 4. آپدیت اسلایدر اقناع
-            if (persuasionSlider) {
-                persuasionSlider.value = currentCharacterState.persuasion;
-            }
-
-            // 5. بررسی Voice Line (اگر وجود داشت به سیستم صدا بفرست)
-            if (!string.IsNullOrEmpty(data.voice_line)) {
-                Debug.Log($"<color=yellow>Play Audio:</color> {data.voice_line}");
-                // VoiceManager.Instance.Speak(data.voice_line);
-            }
-
-            // 6. بررسی شرط برنده شدن (گرفتن آیتم)
-            if (currentCharacterState.item_given) {
-                Debug.Log("<color=green>SUCCESS! Item Received.</color>");
-                // اینجا متدی را صدا بزنید که بازی را به مرحله بعد می‌برد
-            }
-            
-            // مطمئن شو که data.state مقادیرش درست برگشته
-            if (data.state != null) {
-                this.currentCharacterState = data.state; // ذخیره در حافظه برای دور بعد
-                Debug.Log($"NEW MEMORY SAVED: Persuasion is now {this.currentCharacterState.persuasion}");
-            }
-                
-        } catch (System.Exception e) {
-            if (outputText) outputText.text = "Error parsing JSON.";
-            Debug.LogError("JSON Parse Error: " + e.Message);
+            Debug.Log($"NEW STATE: Persuasion={currentCharacterState.persuasion}, VoiceReq={currentCharacterState.voice_required}");
         }
+
+        // 3. آپدیت UI (دیالوگ)
+        if (outputText) outputText.text = data.dialogue;
+
+        // 4. آپدیت اسلایدر اقناع
+        if (persuasionSlider) {
+            persuasionSlider.value = currentCharacterState.persuasion;
+        }
+
+        // 5. بررسی Voice Line (اگر سیستم صوتی دارید)
+        if (!string.IsNullOrEmpty(data.voice_line)) {
+            // VoiceManager.Instance.Speak(data.voice_line);
+        }
+
+        // ---------------------------------------------------------
+        // 6. مدیریت حالت ورودی (تایپ یا ویس؟) -- بخش جدید
+        // ---------------------------------------------------------
+        UpdateInputMode(currentCharacterState.voice_required);
+
+
+        // 7. بررسی شرط برنده شدن
+        if (currentCharacterState.item_given) {
+            Debug.Log("<color=green>SUCCESS! Item Received.</color>");
+            // اینجا کد پایان مرحله را صدا بزنید
+            // مثلا: GameManager.Instance.LevelComplete();
+        }
+            
+    } catch (System.Exception e) {
+        if (outputText) outputText.text = "Error parsing JSON.";
+        Debug.LogError("JSON Parse Error: " + e.Message);
+    }
+}
+
+// --- متد جدید برای سوییچ کردن بین کیبورد و میکروفون ---
+private void UpdateInputMode(bool isVoiceMode)
+{
+    if (isVoiceMode)
+    {
+        // === حالت چالش صوتی فعال شد ===
+        
+        // 1. غیرفعال کردن تایپ
+        if (inputField) {
+            inputField.text = ""; 
+            inputField.interactable = false;
+            // نمایش متن راهنما داخل فیلد
+            if (inputField.placeholder is TMP_Text placeholder) {
+                placeholder.text = $"بگو: \"{currentCharacterState.expected_phrase}\"";
+            }
+        }
+
+        // 2. مخفی کردن دکمه ارسال متنی
+        if (sendButton) sendButton.gameObject.SetActive(false);
+
+        // 3. نمایش دکمه میکروفون
+        if (micButton) micButton.SetActive(true);
+        
+        Debug.Log($"<color=orange>VOICE MODE ACTIVATED. Waiting for: {currentCharacterState.expected_phrase}</color>");
+    }
+    else
+    {
+        // === برگشت به حالت عادی (تایپ) ===
+
+        // 1. فعال کردن تایپ
+        if (inputField) {
+            inputField.interactable = true;
+            if (inputField.placeholder is TMP_Text placeholder) {
+                placeholder.text = "Type here...";
+            }
+        }
+
+        // 2. نمایش دکمه ارسال
+        if (sendButton) sendButton.gameObject.SetActive(true);
+
+        // 3. مخفی کردن دکمه میکروفون
+        if (micButton) micButton.SetActive(false);
+    }
+}
+    
+    // این تابع را از اسکریپت VoiceManager خودت صدا بزن
+    // وقتی کاربر ویسش تمام شد و متن تبدیل شد، متن را به این تابع بده
+    public void SubmitVoiceMessage(string transcribedText)
+    {
+        if (string.IsNullOrEmpty(transcribedText)) return;
+
+        Debug.Log("Voice Received: " + transcribedText);
+        
+        // ارسال متن استخراج شده به هوش مصنوعی (انگار کاربر تایپ کرده)
+        StartCoroutine(ProcessRequestWithRetry(transcribedText));
     }
 
     // --- کلاس‌های داده جدید ---
@@ -159,6 +222,10 @@ public abstract class BaseAIMemory : MonoBehaviour
         [Range(1, 10)] public int mood = 5;         // حال روحی
         public string current_emotion = "Neutral";  // حس (برای تغییر اسپرایت)
         public bool item_given = false;             // آیا آیتم را داد؟
+        
+        // >>>>> این دو خط حتماً باید باشند تا کد ویس کار کند <<<<<
+        public bool voice_required = false;   // آیا الان نوبت ویس است؟
+        public string expected_phrase = "";   // جمله‌ای که باید گفته شود
     }
 
     // --- متدهای انتزاعی ---
