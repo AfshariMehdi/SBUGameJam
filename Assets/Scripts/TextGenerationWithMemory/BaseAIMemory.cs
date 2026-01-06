@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.Networking;
 using UnityEngine.UI;
@@ -32,6 +33,13 @@ public abstract class BaseAIMemory : MonoBehaviour
     public int maxRetries = 3;
     public float cooldownTime = 5f;
     private float currentCooldown = 0f;
+
+    private StageManager _sm;
+
+    private void Start()
+    {
+        _sm = GameObject.FindAnyObjectByType<StageManager>();
+    }
 
     void Update() {
         if (currentCooldown > 0) {
@@ -142,7 +150,7 @@ public abstract class BaseAIMemory : MonoBehaviour
         if (currentCharacterState.item_given) {
             Debug.Log("<color=green>SUCCESS! Item Received.</color>");
             // اینجا کد پایان مرحله را صدا بزنید
-            // مثلا: GameManager.Instance.LevelComplete();
+            _sm.NextStage();
         }
             
     } catch (System.Exception e) {
