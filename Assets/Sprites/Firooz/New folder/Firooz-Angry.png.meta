@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: fc776bfea5af8c64094ba321a1fcef7c
+guid: 335b975988414014aae9f299064d8ebb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2421986819354365971
-    second: pixellab-A-stern-50-year-old-military-c-1767449168130 (3)_0
+      213: -6741480888123031296
+    second: Firooz-Angry_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -152,13 +152,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: pixellab-A-stern-50-year-old-military-c-1767449168130 (3)_0
+      name: Firooz-Angry_0
       rect:
         serializedVersion: 2
-        x: 6
+        x: 0
         y: 0
-        width: 121
-        height: 124
+        width: 128
+        height: 122
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -167,8 +167,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: def64bde1df536ed0800000000000000
-      internalID: -2421986819354365971
+      spriteID: 0018753a9d27172a0800000000000000
+      internalID: -6741480888123031296
       vertices: []
       indices: 
       edges: []
@@ -177,7 +177,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -187,7 +187,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      pixellab-A-stern-50-year-old-military-c-1767449168130 (3)_0: -2421986819354365971
+      Firooz-Angry_0: -6741480888123031296
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

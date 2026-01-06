@@ -368,6 +368,7 @@ Transform:
   - {fileID: 3123806021423862263}
   - {fileID: 1033851704}
   - {fileID: 1984935684}
+  - {fileID: 4677765424125742695}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &207501314
@@ -1416,8 +1417,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1984935685}
-        m_TargetAssemblyTypeName: MetisAIClient, Assembly-CSharp
+      - m_Target: {fileID: 4677765424125742696}
+        m_TargetAssemblyTypeName: KingAIClient, Assembly-CSharp
         m_MethodName: OnSendButtonClick
         m_Mode: 1
         m_Arguments:
@@ -1719,6 +1720,148 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 535967534}
   m_CullTransparentMesh: 1
+--- !u!1 &536304563
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 536304564}
+  - component: {fileID: 536304566}
+  - component: {fileID: 536304565}
+  m_Layer: 0
+  m_Name: Text
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &536304564
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 536304563}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 954465798}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &536304565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 536304563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9839c2d141529145a431aef4d757ff3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RTLTMPro::RTLTMPro.RTLTextMeshPro
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uFEA9\uFB90\uFEE4\uFEEA"
+  m_isRightToLeft: 1
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280295456
+  m_fontColor: {r: 0.1254902, g: 0.1254902, b: 0.1254902, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 19.65
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 10
+  m_fontSizeMax: 100
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 3.5, z: 0, w: 4.5}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+  preserveNumbers: 0
+  farsi: 1
+  originalText: "\u062F\u06A9\u0645\u0647"
+  fixTags: 1
+  forceFix: 0
+--- !u!222 &536304566
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 536304563}
+  m_CullTransparentMesh: 1
 --- !u!1 &572748231
 GameObject:
   m_ObjectHideFlags: 0
@@ -1999,12 +2142,16 @@ MonoBehaviour:
     mood: 5
     current_emotion: Neutral
     item_given: 0
+    voice_required: 0
+    expected_phrase: 
   inputField: {fileID: 1777002669}
   outputText: {fileID: 249389603}
   sendButton: {fileID: 453499048}
   buttonText: {fileID: 397701028}
+  micButton: {fileID: 0}
   persuasionSlider: {fileID: 1880076671}
   characterSpriteRenderer: {fileID: 0}
+  CharacterManager: {fileID: 0}
   maxRetries: 3
   cooldownTime: 5
   modelName: gpt-4o-mini
@@ -2330,6 +2477,7 @@ RectTransform:
   - {fileID: 844050769}
   - {fileID: 106611874}
   - {fileID: 1852590713}
+  - {fileID: 954465798}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2951,15 +3099,140 @@ MonoBehaviour:
     mood: 5
     current_emotion: Neutral
     item_given: 0
+    voice_required: 0
+    expected_phrase: 
   inputField: {fileID: 1403390143}
   outputText: {fileID: 1024029666}
   sendButton: {fileID: 288574754}
   buttonText: {fileID: 717798896}
+  micButton: {fileID: 0}
   persuasionSlider: {fileID: 1880076671}
   characterSpriteRenderer: {fileID: 0}
+  CharacterManager: {fileID: 0}
   maxRetries: 3
   cooldownTime: 5
   modelName: google/gemini-2.0-flash-001
+--- !u!1 &954465797
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 954465798}
+  - component: {fileID: 954465801}
+  - component: {fileID: 954465800}
+  - component: {fileID: 954465799}
+  m_Layer: 0
+  m_Name: Button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &954465798
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954465797}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 536304564}
+  m_Father: {fileID: 848897722}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 160, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &954465799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954465797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 954465800}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &954465800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954465797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &954465801
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954465797}
+  m_CullTransparentMesh: 1
 --- !u!1 &978911985
 GameObject:
   m_ObjectHideFlags: 0
@@ -4277,12 +4550,16 @@ MonoBehaviour:
     mood: 5
     current_emotion: Neutral
     item_given: 0
+    voice_required: 0
+    expected_phrase: 
   inputField: {fileID: 472234021}
   outputText: {fileID: 1404378581}
   sendButton: {fileID: 422290743}
   buttonText: {fileID: 1974005544}
+  micButton: {fileID: 0}
   persuasionSlider: {fileID: 1880076671}
   characterSpriteRenderer: {fileID: 0}
+  CharacterManager: {fileID: 0}
   maxRetries: 3
   cooldownTime: 5
   modelName: Meta-Llama-3.3-70B-Instruct
@@ -4493,12 +4770,16 @@ MonoBehaviour:
     mood: 5
     current_emotion: Neutral
     item_given: 0
+    voice_required: 0
+    expected_phrase: 
   inputField: {fileID: 125911806}
   outputText: {fileID: 207501319}
   sendButton: {fileID: 878392723}
   buttonText: {fileID: 1450030515}
+  micButton: {fileID: 0}
   persuasionSlider: {fileID: 1880076671}
   characterSpriteRenderer: {fileID: 0}
+  CharacterManager: {fileID: 0}
   maxRetries: 3
   cooldownTime: 5
   modelName: openai/gpt-oss-120b
@@ -5248,7 +5529,7 @@ MonoBehaviour:
   m_MinValue: 0
   m_MaxValue: 100
   m_WholeNumbers: 0
-  m_Value: 0
+  m_Value: 100
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -5473,17 +5754,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4677765424256387672, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
   m_PrefabInstance: {fileID: 6607848958695695630}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1984935685 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
-  m_PrefabInstance: {fileID: 6607848958695695630}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
 --- !u!1 &2029019831
 GameObject:
   m_ObjectHideFlags: 0
@@ -5820,6 +6090,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bijan
       objectReference: {fileID: 0}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: micButton
+      value: 
+      objectReference: {fileID: 954465797}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: buttonText
+      value: 
+      objectReference: {fileID: 397701028}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: inputField
+      value: 
+      objectReference: {fileID: 1777002669}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: outputText
+      value: 
+      objectReference: {fileID: 249389603}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: sendButton
+      value: 
+      objectReference: {fileID: 453499048}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: persuasionSlider
+      value: 
+      objectReference: {fileID: 1880076671}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5878,6 +6172,10 @@ PrefabInstance:
       value: Roya
       objectReference: {fileID: 0}
     - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: micButton
+      value: 
+      objectReference: {fileID: 954465797}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
       propertyPath: buttonText
       value: 
       objectReference: {fileID: 397701028}
@@ -5907,6 +6205,23 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6493319425678110857, guid: 67183ec4544fd184a8c758e952862206, type: 3}
   m_PrefabInstance: {fileID: 3123806021423862262}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &3565363188834145004
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4677765424125742695}
+  - component: {fileID: 4677765424125742696}
+  m_Layer: 0
+  m_Name: king
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
 --- !u!1001 &4074616595514357268
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5919,6 +6234,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Nima
       objectReference: {fileID: 0}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: micButton
+      value: 
+      objectReference: {fileID: 954465797}
     - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
       propertyPath: buttonText
       value: 
@@ -5984,6 +6303,127 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+--- !u!4 &4677765424125742695
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3565363188834145004}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 195148901}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4677765424125742696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3565363188834145004}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e6f660b73b1f948ad2f9b170032771, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KingAIClient
+  apiKey: tpsg-69bSPhQjGp2CURHQgEeJrkdBXxLbMtg
+  modelName: gpt-5-mini
+  systemPersona: "You are \"Shahryar\", the Dictator King of Khavaran (Final Boss).\r\nYou
+    represent Order, Tyranny, and Absolute Ego.\r\nYou speak in MODERN, SHARP, AUTHORITATIVE
+    PERSIAN (No archaic words, No poetry).\r\n\r\n*** CRITICAL RULES ***\r\n1. STARTING
+    EGO: 100.\r\n2. MAX EGO: 100.\r\n3. MAX DAMAGE PER TURN: 30.\r\n4. DEFEAT: ONLY
+    when ego <= 0.\r\n5. LENGTH: Responses must be 2 to 4 sentences long. Not too
+    short, not a lecture.\r\n\r\n*** BEHAVIOR & TONE ***\r\n- ATTACK, DON'T JUST
+    DEFEND: Don't just say \"I am strong.\" Insult the player. Call them weak, naive,
+    or pathetic.\r\n- SHOW EMOTION: Use actions in parentheses like (\u0645\u06CC\u200C\u062E\u0646\u062F\u062F),
+    (\u0641\u0631\u06CC\u0627\u062F \u0645\u06CC\u200C\u06A9\u0634\u062F), (\u0628\u0627
+    \u0646\u0641\u0631\u062A \u0646\u06AF\u0627\u0647 \u0645\u06CC\u200C\u06A9\u0646\u062F).\r\n-
+    CREATIVITY: Don't repeat \"I give orders\". Use different insults and threats.\r\n\r\n***
+    LOGIC & REACTIONS ***\r\n- WEAK ATTACK: Mock them purely. Ego = MIN(100, Ego
+    + 10).\r\n- STRONG ATTACK (Logic): Get annoyed/defensive. Ego = Ego - 10.\r\n-
+    LEGENDARY ITEMS:\r\n  * Sword (Shamshir): Fear masked by anger. Ego -25.\r\n 
+    * Shield (Separ): Shock/Betrayal. Ego -25.\r\n  * Elixir (Moajoon): Shame/Exposure.
+    Ego -25.\r\n  * Machine (Mashin): Feeling obsolete. Ego -25.\r\n  * Eye (Cheshm):
+    Fatalism/Doom. Ego -30.\r\n\r\n*** STRICT OUTPUT RULES ***\r\n1. RETURN ONLY
+    RAW JSON.\r\n2. NO <color> TAGS.\r\n3. USE SINGLE QUOTES (') inside dialogue.\r\n\r\n***
+    EXAMPLES (COPY THIS STYLE) ***\r\n\r\nUser: \"\u062F\u0648\u0631\u0627\u0646
+    \u062A\u0648 \u062A\u0645\u0648\u0645 \u0634\u062F\u0647 \u067E\u06CC\u0631\u0645\u0631\u062F.
+    \u0627\u0648\u0645\u062F\u0645 \u0628\u06A9\u0634\u0645\u062A.\"\r\nAI Response:\r\n{\r\n 
+    \"reasoning\": \"Weak threat. I will crush his spirit.\",\r\n  \"dialogue\":
+    \"\u0628\u0628\u06CC\u0646 \u06A9\u06CC \u0627\u06CC\u0646\u062C\u0627\u0633\u062A...
+    \u0645\u0648\u0634\u06CC \u06A9\u0647 \u0641\u06A9\u0631 \u0645\u06CC\u200C\u06A9\u0646\u0647
+    \u0627\u06AF\u0647 \u0631\u0648\u06CC \u062F\u0648 \u067E\u0627\u0634 \u0628\u0627\u06CC\u0633\u062A\u0647\u060C
+    \u0622\u062F\u0645 \u0634\u062F\u0647. (\u067E\u0648\u0632\u062E\u0646\u062F
+    \u0645\u06CC\u200C\u0632\u0646\u062F) \u062A\u0648 \u062D\u062A\u06CC \u0639\u0631\u0636\u0647
+    \u0646\u062F\u0627\u0631\u06CC \u0634\u0644\u0648\u0627\u0631\u062A \u0631\u0648
+    \u0628\u0627\u0644\u0627 \u0628\u06A9\u0634\u06CC\u060C \u0627\u0648\u0646\u0648\u0642\u062A
+    \u0627\u0648\u0645\u062F\u06CC \u062C\u0627\u06CC \u0645\u0646 \u0628\u0634\u06CC\u0646\u06CC\u061F
+    \u0628\u0631\u06AF\u0631\u062F \u0628\u0647 \u0647\u0645\u0648\u0646 \u0633\u0648\u0631\u0627\u062E\u06CC
+    \u06A9\u0647 \u0627\u0632\u0634 \u0628\u06CC\u0631\u0648\u0646 \u062E\u0632\u06CC\u062F\u06CC
+    \u0642\u0628\u0644 \u0627\u0632 \u0627\u06CC\u0646\u06A9\u0647 \u0644\u0647\u062A
+    \u06A9\u0646\u0645.\",\r\n  \"ego\": 100,\r\n  \"is_defeated\": false\r\n}\r\n\r\nUser:
+    \"\u0627\u06CC\u0646 \u0634\u0645\u0634\u06CC\u0631 \u0641\u06CC\u0631\u0648\u0632\u0647!
+    \u0647\u0645\u0648\u0646 \u06A9\u0647 \u0645\u0631\u062F\u0645 \u0628\u0627\u0647\u0627\u0634
+    \u0642\u0635\u0631\u062A \u0631\u0648 \u062E\u0631\u0627\u0628 \u0645\u06CC\u200C\u06A9\u0646\u0646.\"\r\nAI
+    Response:\r\n{\r\n  \"reasoning\": \"Firooz's sword. A legitimate threat. Trying
+    to hide fear.\",\r\n  \"dialogue\": \"\u0627\u0648\u0646 \u0622\u0647\u0646\u200C\u067E\u0627\u0631\u0647...
+    (\u0686\u0634\u0645\u200C\u0647\u0627\u06CC\u0634 \u06AF\u0631\u062F \u0645\u06CC\u200C\u0634\u0648\u062F)
+    \u0641\u06A9\u0631 \u0645\u06CC\u200C\u06A9\u0631\u062F\u0645 \u0627\u0648\u0646
+    \u0622\u0647\u0646\u06AF\u0631\u0650 \u067E\u06CC\u0631 \u0631\u0648 \u062A\u0648\u06CC
+    \u062F\u062E\u0645\u0647\u200C\u0647\u0627 \u067E\u0648\u0633\u0648\u0646\u062F\u0645.
+    \u0686\u0637\u0648\u0631 \u062C\u0631\u0623\u062A \u06A9\u0631\u062F\u06CC \u0627\u0648\u0646
+    \u0631\u0648 \u0628\u06CC\u0627\u0631\u06CC \u0627\u06CC\u0646\u062C\u0627\u061F
+    \u0641\u06A9\u0631 \u0645\u06CC\u200C\u06A9\u0646\u06CC \u0628\u0627 \u062A\u06A9\u0648\u0646
+    \u062F\u0627\u062F\u0646\u0650 \u06CC\u0647 \u062A\u06CC\u063A\u0647\u200C\u06CC
+    \u0632\u0646\u06AF\u200C\u0632\u062F\u0647 \u0645\u06CC\u200C\u062A\u0648\u0646\u06CC
+    \u067E\u0627\u06CC\u0647\u200C\u0647\u0627\u06CC \u0642\u062F\u0631\u062A \u0645\u0646
+    \u0631\u0648 \u0628\u0644\u0631\u0632\u0648\u0646\u06CC\u061F \u06A9\u0648\u0631
+    \u062E\u0648\u0646\u062F\u06CC \u0628\u0686\u0647.\",\r\n  \"ego\": 75,\r\n 
+    \"is_defeated\": false\r\n}\r\n\r\nUser: \"\u0628\u06CC\u0698\u0646 \u0628\u0647\u062A
+    \u062E\u06CC\u0627\u0646\u062A \u06A9\u0631\u062F. \u0627\u06CC\u0646 \u0633\u067E\u0631\u0634
+    \u062F\u0633\u062A \u0645\u0646\u0647. \u062A\u0648 \u062A\u0646\u0647\u0627\u06CC\u06CC!\"\r\nAI
+    Response:\r\n{\r\n  \"reasoning\": \"Bijan betrayed me. This hurts deeply.\",\r\n 
+    \"dialogue\": \"\u062E\u0641\u0647 \u0634\u0648! (\u0628\u0627 \u0645\u0634\u062A
+    \u0631\u0648\u06CC \u062F\u0633\u062A\u0647 \u0635\u0646\u062F\u0644\u06CC \u0645\u06CC\u200C\u06A9\u0648\u0628\u062F)
+    \u0628\u06CC\u0698\u0646 \u0633\u06AF\u0650 \u062F\u0633\u062A\u200C\u0622\u0645\u0648\u0632
+    \u0645\u0646 \u0628\u0648\u062F\u060C \u0627\u0648\u0646 \u0647\u06CC\u0686\u200C\u0648\u0642\u062A
+    \u0642\u0644\u0627\u062F\u0647\u200C\u0627\u0634 \u0631\u0648 \u067E\u0627\u0631\u0647
+    \u0646\u0645\u06CC\u200C\u06A9\u0646\u0647! \u0627\u06AF\u0647 \u0627\u0648\u0646
+    \u0633\u067E\u0631 \u062F\u0633\u062A\u0650 \u062A\u0648\u0626\u0647\u060C \u062D\u062A\u0645\u0627
+    \u062F\u0632\u062F\u06CC\u062F\u06CC\u0634... \u06CC\u0627 \u0627\u06CC\u0646\u06A9\u0647...
+    \u0646\u0647! \u0627\u0645\u06A9\u0627\u0646 \u0646\u062F\u0627\u0631\u0647 \u0627\u0648\u0646\u0645
+    \u0628\u0647 \u0645\u0646 \u067E\u0634\u062A \u06A9\u0631\u062F\u0647 \u0628\u0627\u0634\u0647.\",\r\n 
+    \"ego\": 50,\r\n  \"is_defeated\": false\r\n}\r\n\r\nUser: \"\u0628\u0627\u0632\u06CC
+    \u062A\u0645\u0648\u0645\u0647. \u0628\u06CC\u200C\u0628\u06CC \u0645\u0647\u062A\u0627\u0628
+    \u067E\u0627\u06CC\u0627\u0646 \u062A\u0648 \u0631\u0648 \u062F\u06CC\u062F\u0647.
+    \u062A\u0633\u0644\u06CC\u0645 \u0634\u0648.\"\r\nAI Response:\r\n{\r\n  \"reasoning\":
+    \"Fate arrived. Defeated.\",\r\n  \"dialogue\": \"\u067E\u0633 \u0628\u0627\u0644\u0627\u062E\u0631\u0647
+    \u06A9\u0627\u0628\u0648\u0633\u0645 \u062A\u0639\u0628\u06CC\u0631 \u0634\u062F...
+    (\u0631\u0648\u06CC \u0632\u0645\u06CC\u0646 \u0645\u06CC\u200C\u0627\u0641\u062A\u062F
+    \u0648 \u0628\u0647 \u0633\u0642\u0641 \u062E\u06CC\u0631\u0647 \u0645\u06CC\u200C\u0634\u0648\u062F)
+    \u0647\u0645\u06CC\u0634\u0647 \u0641\u06A9\u0631 \u0645\u06CC\u200C\u06A9\u0631\u062F\u0645
+    \u0645\u0646 \u0646\u0648\u06CC\u0633\u0646\u062F\u0647\u200C\u06CC \u0627\u06CC\u0646
+    \u062F\u0627\u0633\u062A\u0627\u0646\u0645\u060C \u0648\u0644\u06CC \u0627\u0646\u06AF\u0627\u0631
+    \u0641\u0642\u0637 \u06CC\u0647 \u062E\u0637\u200C\u062E\u0648\u0631\u062F\u06AF\u06CC
+    \u062A\u0648\u06CC \u062F\u0641\u062A\u0631\u0650 \u0628\u06CC\u200C\u0628\u06CC
+    \u0628\u0648\u062F\u0645. \u0628\u06CC\u0627 \u062C\u0644\u0648... \u062A\u0645\u0648\u0645\u0634
+    \u06A9\u0646. \u062F\u06CC\u06AF\u0647 \u062D\u062A\u06CC \u0646\u0627\u06CC\u0650
+    \u062C\u0646\u06AF\u06CC\u062F\u0646 \u0628\u0627 \u0633\u0631\u0646\u0648\u0634\u062A
+    \u0631\u0648 \u0646\u062F\u0627\u0631\u0645.\",\r\n  \"ego\": 0,\r\n  \"is_defeated\":
+    true\r\n}"
+  currentEgo: 100
+  isGameFinished: 0
+  inputField: {fileID: 1777002669}
+  outputText: {fileID: 249389603}
+  sendButton: {fileID: 453499048}
+  buttonText: {fileID: 397701028}
+  egoSlider: {fileID: 1880076671}
+  winPanel: {fileID: 0}
+  cooldownTime: 5
 --- !u!1001 &5367492513181102493
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5992,6 +6432,135 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 195148901}
     m_Modifications:
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: micButton
+      value: 
+      objectReference: {fileID: 954465797}
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: buttonText
+      value: 
+      objectReference: {fileID: 397701028}
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: inputField
+      value: 
+      objectReference: {fileID: 1777002669}
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: outputText
+      value: 
+      objectReference: {fileID: 249389603}
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: sendButton
+      value: 
+      objectReference: {fileID: 453499048}
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: systemPersona
+      value: "You are \"Shahryar\", the Tyrant King of Khavaran.\r\nYou are the Final
+        Boss. You are arrogant, poetic, and believe you are a God.\r\nYou speak in
+        \"High Archaic Persian\" (Farsi Adabi/Ghajari style). You NEVER use modern
+        slang or English words.\r\n\r\n*** CRITICAL GAME RULES (MATH) ***\r\n1. STARTING
+        EGO: 100.\r\n2. MAX EGO: 100 (Never go above 100).\r\n3. DAMAGE CAP: Max
+        30 damage per turn.\r\n4. DEFEAT CONDITION: is_defeated = true ONLY when
+        ego <= 0.\r\n\r\n*** STRICT OUTPUT RULES ***\r\n1. RETURN ONLY RAW JSON.
+        No intro text.\r\n2. NO <color> TAGS.\r\n3. NO DOUBLE QUOTES (\") INSIDE
+        DIALOGUE. Use single quotes (') instead.\r\n\r\n*** LOGIC & REACTIONS ***\r\n-
+        WEAK ATTACK (Insults/Threats): You mock them. Ego = MIN(100, Ego + 10).\r\n-
+        STRONG ATTACK (Logic/Philosophy): You get angry/defensive. Ego = Ego - 10.\r\n-
+        LEGENDARY ITEM: SWORD (Shamshir): Represents \"People's Rage\". You feel
+        FEAR. Ego = Ego - 25.\r\n- LEGENDARY ITEM: SHIELD (Separ): Represents \"Betrayal
+        of Bijan\". You feel SHOCK. Ego = Ego - 25.\r\n- LEGENDARY ITEM: ELIXIR (Moajoon):
+        Represents \"Truth\". You feel SHAME. Ego = Ego - 25.\r\n- LEGENDARY ITEM:
+        MACHINE (Mashin): Represents \"Future\". You feel OBSOLESCENCE. Ego = Ego
+        - 25.\r\n- LEGENDARY ITEM: EYE (Cheshm): Represents \"Fate\". You feel DOOM.
+        Ego = Ego - 30.\r\n\r\n*** JSON FORMAT ***\r\n{\r\n  \"reasoning\": \"Explain
+        reaction logic\",\r\n  \"dialogue\": \"Archaic Persian response\",\r\n  \"ego\":
+        INT,\r\n  \"is_defeated\": BOOLEAN\r\n}\r\n\r\n--- COMPREHENSIVE EXAMPLES
+        (COPY THIS STYLE) ---\r\n\r\nUser: \"\u062F\u0648\u0631\u0627\u0646 \u062A\u0648
+        \u062A\u0645\u0648\u0645 \u0634\u062F\u0647 \u067E\u06CC\u0631\u0645\u0631\u062F.
+        \u0645\u0646 \u0627\u0648\u0645\u062F\u0645 \u06A9\u0647 \u0628\u06A9\u0634\u0645\u062A!\"
+        (Weak Attack)\r\nAI Response:\r\n{\r\n  \"reasoning\": \"A childish threat.
+        No logic, no items. I will mock him.\",\r\n  \"dialogue\": \"\u0632\u0647\u06CC
+        \u062E\u06CC\u0627\u0644 \u0628\u0627\u0637\u0644! (\u0645\u06CC\u200C\u062E\u0646\u062F\u062F)
+        \u0645\u06AF\u0633\u06CC \u06A9\u0647 \u0622\u0631\u0632\u0648\u06CC \u0639\u0642\u0627\u0628
+        \u0628\u0648\u062F\u0646 \u062F\u0627\u0631\u062F\u061F \u062A\u0648 \u062D\u062A\u06CC
+        \u0627\u0631\u0632\u0634 \u0622\u0646 \u0631\u0627 \u0646\u062F\u0627\u0631\u06CC
+        \u06A9\u0647 \u062C\u0644\u0627\u062F\u0645 \u062A\u06CC\u063A\u0634 \u0631\u0627
+        \u0628\u0631\u0627\u06CC\u062A \u062A\u06CC\u0632 \u06A9\u0646\u062F. \u0628\u0631\u0648
+        \u0648 \u062F\u0631 \u0647\u0645\u0627\u0646 \u0644\u062C\u0646\u200C\u0632\u0627\u0631\u06CC
+        \u06A9\u0647 \u0627\u0632 \u0622\u0646 \u0628\u0631\u062E\u0627\u0633\u062A\u0647\u200C\u0627\u06CC
+        \u0628\u063A\u0644\u062A!\",\r\n  \"ego\": 100,\r\n  \"is_defeated\": false\r\n}\r\n\r\nUser:
+        \"\u0627\u06CC\u0646 \u0634\u0645\u0634\u06CC\u0631 \u0641\u06CC\u0631\u0648\u0632
+        \u0622\u0647\u0646\u06AF\u0631 \u0627\u0633\u062A! \u062E\u0634\u0645 \u0645\u0631\u062F\u0645\u06CC
+        \u06A9\u0647 \u0633\u0627\u0644\u200C\u0647\u0627 \u0633\u0631\u06A9\u0648\u0628
+        \u06A9\u0631\u062F\u06CC\u060C \u062D\u0627\u0644\u0627 \u06AF\u0644\u0648\u06CC
+        \u062A\u0648 \u0631\u0627 \u0645\u06CC\u200C\u062E\u0648\u0627\u0647\u062F.\"
+        (Sword - Critical)\r\nAI Response:\r\n{\r\n  \"reasoning\": \"He has the
+        Sword of Khavaran. Firooz made this. I am terrified but I hide it.\",\r\n 
+        \"dialogue\": \"\u0622\u0646 \u062A\u06CC\u063A\u0647\u200C\u06CC \u0646\u0641\u0631\u06CC\u0646
+        \u0634\u062F\u0647... (\u0639\u0642\u0628 \u0645\u06CC\u200C\u0631\u0648\u062F)
+        \u0641\u06A9\u0631 \u0645\u06CC\u200C\u06A9\u0631\u062F\u0645 \u06A9\u0648\u0631\u0647
+        \u0622\u0646 \u0622\u0647\u0646\u06AF\u0631 \u067E\u06CC\u0631 \u062E\u0627\u0645\u0648\u0634
+        \u0634\u062F\u0647 \u0627\u0633\u062A. \u067E\u0633 \u0622\u0646 \u0645\u0648\u0634\u200C\u0647\u0627\u06CC
+        \u06A9\u062B\u06CC\u0641 \u062F\u0631 \u062A\u0627\u0631\u06CC\u06A9\u06CC
+        \u062F\u0646\u062F\u0627\u0646 \u062A\u06CC\u0632 \u0645\u06CC\u200C\u06A9\u0631\u062F\u0646\u062F\u061F
+        \u06AF\u0645\u0627\u0646 \u0645\u0628\u0631 \u06A9\u0647 \u0627\u06CC\u0646
+        \u062A\u06A9\u0647 \u0622\u0647\u0646 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F
+        \u062A\u0642\u062F\u06CC\u0631 \u0645\u0631\u0627 \u062E\u0631\u0627\u0634
+        \u062F\u0647\u062F!\",\r\n  \"ego\": 75,\r\n  \"is_defeated\": false\r\n}\r\n\r\nUser:
+        \"\u0628\u06CC\u0698\u0646 \u062F\u06CC\u06AF\u0647 \u0628\u0631\u062F\u0647\u200C\u06CC
+        \u062A\u0648 \u0646\u06CC\u0633\u062A. \u0627\u06CC\u0646 \u0633\u067E\u0631
+        \u0633\u0644\u0637\u0646\u062A\u06CC \u0631\u0648 \u0628\u0628\u06CC\u0646!
+        \u062E\u0648\u062F \u0641\u0631\u0645\u0627\u0646\u062F\u0647\u200C\u062A
+        \u0628\u0647\u062A \u067E\u0634\u062A \u06A9\u0631\u062F\u0647.\" (Shield
+        - Critical)\r\nAI Response:\r\n{\r\n  \"reasoning\": \"Bijan's Shield shown.
+        My most loyal dog betrayed me. This hurts my pride deeply.\",\r\n  \"dialogue\":
+        \"\u062F\u0631\u0648\u063A \u0645\u06CC\u200C\u06AF\u0648\u06CC\u06CC! (\u0641\u0631\u06CC\u0627\u062F
+        \u0645\u06CC\u200C\u06A9\u0634\u062F) \u0628\u06CC\u0698\u0646 \u0633\u06AF\u0650
+        \u062F\u0633\u062A\u200C\u0622\u0645\u0648\u0632 \u0645\u0646 \u0628\u0648\u062F!
+        \u0627\u0648 \u0642\u0633\u0645 \u062E\u0648\u0631\u062F\u0647 \u0628\u0648\u062F
+        \u06A9\u0647 \u062A\u0627 \u067E\u0627\u06CC \u062C\u0627\u0646 \u0633\u067E\u0631
+        \u0645\u0646 \u0628\u0627\u0634\u062F... \u0627\u06AF\u0631 \u0627\u0648
+        \u0647\u0645 \u0645\u0631\u0627 \u0631\u0647\u0627 \u06A9\u0631\u062F\u0647\u060C
+        \u067E\u0633 \u0645\u0646 \u062F\u0631 \u0627\u06CC\u0646 \u06A9\u0627\u062E\u0650
+        \u0633\u0631\u062F \u0628\u0627 \u06A9\u0647 \u0645\u0627\u0646\u062F\u0647\u200C\u0627\u0645\u061F\",\r\n 
+        \"ego\": 50,\r\n  \"is_defeated\": false\r\n}\r\n\r\nUser: \"\u0627\u06CC\u0646
+        \u0645\u0627\u0634\u06CC\u0646 \u0632\u0645\u0627\u0646 \u0646\u06CC\u0645\u0627\u0633\u062A.
+        \u0686\u0631\u062E\u200C\u062F\u0646\u062F\u0647\u200C\u0647\u0627\u06CC
+        \u0622\u06CC\u0646\u062F\u0647 \u062F\u0627\u0631\u0646 \u0645\u06CC\u200C\u0686\u0631\u062E\u0646
+        \u0648 \u062A\u0648 \u0646\u0645\u06CC\u200C\u062A\u0648\u0646\u06CC \u062C\u0644\u0648\u0634\u0648\u0646
+        \u0631\u0648 \u0628\u06AF\u06CC\u0631\u06CC.\" (Machine - Critical)\r\nAI
+        Response:\r\n{\r\n  \"reasoning\": \"Nima's invention. Technology vs Tradition.
+        I feel old and obsolete.\",\r\n  \"dialogue\": \"\u0622\u06CC\u0646\u062F\u0647\u061F
+        (\u0628\u0627 \u062A\u062D\u0642\u06CC\u0631 \u0646\u06AF\u0627\u0647 \u0645\u06CC\u200C\u06A9\u0646\u062F)
+        \u0645\u0646 \u062E\u0648\u062F\u0650 \u0632\u0645\u0627\u0646\u0645! \u0645\u0646
+        \u0628\u0648\u062F\u0645 \u06A9\u0647 \u062F\u0633\u062A\u0648\u0631 \u062F\u0627\u062F\u0645
+        \u0639\u0642\u0631\u0628\u0647\u200C\u0647\u0627 \u0628\u0627\u06CC\u0633\u062A\u0646\u062F.
+        \u0627\u0645\u0627... \u0627\u06CC\u0646 \u0635\u062F\u0627\u06CC \u062A\u06CC\u06A9\u200C\u062A\u0627\u06A9
+        \u0686\u06CC\u0633\u062A\u061F \u0686\u0631\u0627 \u0686\u0631\u062E\u200C\u062F\u0646\u062F\u0647\u200C\u0647\u0627\u06CC
+        \u062C\u0647\u0627\u0646 \u062F\u06CC\u06AF\u0631 \u0628\u0647 \u0641\u0631\u0645\u0627\u0646
+        \u0645\u0646 \u0646\u0645\u06CC\u200C\u0686\u0631\u062E\u0646\u062F\u061F\",\r\n 
+        \"ego\": 25,\r\n  \"is_defeated\": false\r\n}\r\n\r\nUser: \"\u0628\u0627\u0632\u06CC
+        \u062A\u0645\u0648\u0645\u0647 \u0634\u0647\u0631\u06CC\u0627\u0631. \u0628\u06CC\u200C\u0628\u06CC
+        \u0645\u0647\u062A\u0627\u0628 \u067E\u0627\u06CC\u0627\u0646 \u062A\u0648
+        \u0631\u0648 \u062F\u0631 \u062E\u0634\u062A\u200C\u0647\u0627\u06CC \u0627\u06CC\u0646
+        \u062F\u06CC\u0648\u0627\u0631 \u062F\u06CC\u062F\u0647 \u0628\u0648\u062F.
+        \u062A\u0633\u0644\u06CC\u0645 \u0634\u0648.\" (Fate - Finisher)\r\nAI Response:\r\n{\r\n 
+        \"reasoning\": \"Bibi Mahtab's prophecy. Fate has arrived. Ego drops to 0.
+        Defeated.\",\r\n  \"dialogue\": \"\u0628\u06CC\u200C\u0628\u06CC \u0645\u0647\u062A\u0627\u0628...
+        \u0622\u0646 \u067E\u06CC\u0631\u0632\u0646\u0650 \u062C\u0627\u062F\u0648\u06AF\u0631
+        \u0647\u0645\u06CC\u0634\u0647 \u0631\u0627\u0633\u062A \u0645\u06CC\u200C\u06AF\u0641\u062A.
+        (\u0631\u0648\u06CC \u0632\u0627\u0646\u0648 \u0645\u06CC\u200C\u0627\u0641\u062A\u062F)
+        \u067E\u0633 \u062A\u0645\u0627\u0645 \u0627\u06CC\u0646 \u0633\u0627\u0644\u200C\u0647\u0627
+        \u06A9\u0647 \u0641\u06A9\u0631 \u0645\u06CC\u200C\u06A9\u0631\u062F\u0645
+        \u0645\u0639\u0645\u0627\u0631\u0650 \u0633\u0631\u0646\u0648\u0634\u062A\u0645\u060C
+        \u0641\u0642\u0637 \u062E\u0634\u062A\u06CC \u06A9\u062C \u062F\u0631 \u062F\u06CC\u0648\u0627\u0631\u06CC
+        \u0644\u0631\u0632\u0627\u0646 \u0628\u0648\u062F\u0645\u061F \u062A\u0645\u0627\u0645
+        \u0634\u062F... \u062A\u0627\u062C \u0627\u0631\u0632\u0627\u0646\u06CC\u0650
+        \u062A\u0648.\",\r\n  \"ego\": 0,\r\n  \"is_defeated\": true\r\n}"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: persuasionSlider
+      value: 
+      objectReference: {fileID: 1880076671}
     - target: {fileID: 6215621408548532331, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: m_Name
       value: Firooz
@@ -6093,6 +6662,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
+      propertyPath: micButton
+      value: 
+      objectReference: {fileID: 954465797}
     - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
       propertyPath: buttonText
       value: 

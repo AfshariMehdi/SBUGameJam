@@ -17,7 +17,7 @@ public class MetisAIClient : BaseAIMemory
     {
         RequestPayload payload = new RequestPayload();
         payload.model = modelName;
-        payload.temperature = 0.6f; // دمای متعادل
+        payload.temperature = 1f; // دمای متعادل
         
         List<MessageData> messagesList = new List<MessageData>();
         
