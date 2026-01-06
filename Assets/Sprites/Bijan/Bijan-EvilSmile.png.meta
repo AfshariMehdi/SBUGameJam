@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d8e4b52d5d0836146978ed3269ab59f2
+guid: 332d13c83f4686c4cb45449e25b1cdc4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8447939202836370958
-    second: pixellab-a-60-years-old-iranian-blacksm-1767353227864_0
+      213: -8902443893407707976
+    second: Bijan-EvilSmile_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -152,13 +152,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: pixellab-a-60-years-old-iranian-blacksm-1767353227864_0
+      name: Bijan-EvilSmile_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 6
         y: 0
-        width: 128
-        height: 122
+        width: 121
+        height: 124
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -167,8 +167,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2f967dadd04e2ca80800000000000000
-      internalID: -8447939202836370958
+      spriteID: 8bc8694327a247480800000000000000
+      internalID: -8902443893407707976
       vertices: []
       indices: 
       edges: []
@@ -187,7 +187,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      pixellab-a-60-years-old-iranian-blacksm-1767353227864_0: -8447939202836370958
+      Bijan-EvilSmile_0: -8902443893407707976
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

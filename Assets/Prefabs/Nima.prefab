@@ -190,6 +190,7 @@ MonoBehaviour:
   micButton: {fileID: 0}
   persuasionSlider: {fileID: 0}
   characterSpriteRenderer: {fileID: 0}
+  CharacterManager: {fileID: 0}
   maxRetries: 3
   cooldownTime: 5
   modelName: gpt-4o-mini
