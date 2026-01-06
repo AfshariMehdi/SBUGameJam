@@ -2614,30 +2614,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 49490914}
     m_Modifications:
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: micButton
-      value: 
-      objectReference: {fileID: 534528381}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: buttonText
-      value: 
-      objectReference: {fileID: 744555889}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: inputField
-      value: 
-      objectReference: {fileID: 86283732}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: outputText
-      value: 
-      objectReference: {fileID: 1697379492}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: sendButton
-      value: 
-      objectReference: {fileID: 311954120}
-    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: persuasionSlider
-      value: 
-      objectReference: {fileID: 823123225}
     - target: {fileID: 6215621408548532331, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: m_Name
       value: FiroozManager
@@ -2685,19 +2661,11 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6215621408548532331, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1347040484}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
 --- !u!4 &788319433 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-  m_PrefabInstance: {fileID: 788319432}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &788319434 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6215621408548532331, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
   m_PrefabInstance: {fileID: 788319432}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &794254983
@@ -4041,44 +4009,23 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
   m_PrefabInstance: {fileID: 788319432}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 788319434}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
---- !u!114 &1347040484
+--- !u!114 &1347040484 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+  m_PrefabInstance: {fileID: 788319432}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 788319434}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
-  aiMemory: {fileID: 1347040483}
-  autoSubmitToAI: 1
-  provider: 0
-  lastTranscript: 
-  transcriptText: {fileID: 0}
-  nlpCloudApiKeys:
-  - 9bbaece40050c8d9c7169e9e5f09dc7825403741
-  - 77b5e0fee2120b330943f547935f3ec46b58ba6b
-  - a667933836da993945364d1fb4b5bebf952f27ae
-  - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
-  currentApiKeyIndex: 0
-  inputLanguageCode: fa
-  maxTotalAttempts: 6
-  baseRetryDelaySec: 0.8
-  maxRetryDelaySec: 6
-  metisApiKey: tpsg-ZrmS8ORqIsMIzkiK6arWMT2ug7SkWDQ
-  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
-  metisSttModelName: gpt-4o-transcribe
-  metisSendLanguage: 1
-  metisSendResponseFormat: 1
 --- !u!1 &1357890816
 GameObject:
   m_ObjectHideFlags: 0

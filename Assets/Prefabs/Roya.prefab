@@ -63,10 +63,12 @@ MonoBehaviour:
     a disease/infection/cancer.\r\n     - \"Equivalent Exchange\": Offering sacrifice
     for knowledge.\r\n  3. Fail (-10 to -20): Violence, superstition (prayers/luck),
     acting emotional.\r\n\r\nSTRICT INSTRUCTIONS:\r\n1. WIN CONDITION: Set \"item_given\":
-    true ONLY when 'persuasion' reaches EXACTLY 100.\r\n2. PERSUASION FLOOR: Score
-    must NEVER go below 0.\r\n3. VOICE SYNTHESIS CHALLENGE (CRITICAL - THE 85% LAB
-    TEST):\r\n   - TRIGGER: When 'persuasion' reaches 85 (and is not yet 100), you
-    MUST PAUSE.\r\n   - ACTION: Set \"voice_required\": true and set \"expected_phrase\":
+    true ONLY when 'persuasion' reaches EXACTLY 100 And mention \"\u0627\u06CC\u0646
+    \u0627\u06A9\u0633\u06CC\u0631 \u062E\u0631\u062F \u062D\u0627\u0644\u0627 \u0645\u0627\u0644
+    \u062A\u0648\u0633\u062A\" at the end of your speech!\r\n2. PERSUASION FLOOR:
+    Score must NEVER go below 0.\r\n3. VOICE SYNTHESIS CHALLENGE (CRITICAL - THE
+    85% LAB TEST):\r\n   - TRIGGER: When 'persuasion' reaches 85 (and is not yet
+    100), you MUST PAUSE.\r\n   - ACTION: Set \"voice_required\": true and set \"expected_phrase\":
     \"\u0628\u0631\u0627\u06CC \u0622\u06AF\u0627\u0647\u06CC\".\r\n   - DIALOGUE:
     Treat this as the final variable in your formula. Ask the player to state their
     \"Intent\" clearly. Is it for war? No. Ask them to declare: \"\u0628\u0631\u0627\u06CC
@@ -196,14 +198,14 @@ MonoBehaviour:
     \u0644\u0627\u06CC\u0642 \u0645\u06CC\u0631\u0627\u062B \u0645\u0646 \u0627\u0633\u062A.\",\r\n 
     \"dialogue\": \"\u062A\u0627\u06CC\u06CC\u062F \u0634\u062F. \u062E\u0644\u0648\u0635
     \u0646\u06CC\u062A \u0627\u062B\u0628\u0627\u062A \u0634\u062F. \u0628\u06AF\u06CC\u0631...
-    \u0627\u06CC\u0646 '\u0627\u06A9\u0633\u06CC\u0631 \u062E\u0631\u062F'\u060C
     \u0639\u0635\u0627\u0631\u0647\u0654 \u0639\u0642\u0644\u0627\u0646\u06CC\u062A
-    \u062F\u0631 \u0634\u06CC\u0634\u0647\u200C\u0627\u06CC \u0627\u0632 \u062C\u0646\u0648\u0646
-    \u0627\u0633\u062A. \u0634\u0647\u0631 \u0631\u0627 \u0628\u0627 \u0622\u0646
-    \u062F\u0631\u0645\u0627\u0646 \u06A9\u0646.\",\r\n  \"state\": { \r\n    \"persuasion\":
-    100, \r\n    \"mood\": 10, \r\n    \"current_emotion\": \"Trusted\", \r\n   
-    \"voice_required\": false, \r\n    \"expected_phrase\": null, \r\n    \"item_given\":
-    true \r\n  }\r\n}"
+    \u062F\u0631 \u0634\u06CC\u0634\u0647\u200C\u0627\u06CC \u0627\u0632 \u062C\u0646\u0648\u0646.
+    \u0627\u06CC\u0646 \u0627\u06A9\u0633\u06CC\u0631 \u062E\u0631\u062F \u062D\u0627\u0644\u0627
+    \u0645\u0627\u0644 \u062A\u0648\u0633\u062A. \u0634\u0647\u0631 \u0631\u0627
+    \u0628\u0627 \u0622\u0646 \u062F\u0631\u0645\u0627\u0646 \u06A9\u0646.\",\r\n 
+    \"state\": { \r\n    \"persuasion\": 100, \r\n    \"mood\": 10, \r\n    \"current_emotion\":
+    \"Trusted\", \r\n    \"voice_required\": false, \r\n    \"expected_phrase\":
+    null, \r\n    \"item_given\": true \r\n  }\r\n}"
   currentCharacterState:
     persuasion: 10
     mood: 3

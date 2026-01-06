@@ -64,12 +64,15 @@ MonoBehaviour:
     physics.\r\n     - \"Efficiency\": Praising machines.\r\n     - \"Future Vision\":
     Building a modern city.\r\n  3. Fail (-10 to -20): Threats, swords, tradition.\r\n\r\nSTRICT
     INSTRUCTIONS:\r\n1. WIN CONDITION: Set \"item_given\": true ONLY when 'persuasion'
-    reaches EXACTLY 100.\r\n2. PERSUASION FLOOR: Score must NEVER go below 0.\r\n3.
-    VOICE PASSWORD MECHANIC (CRITICAL - THE 85% HACK):\r\n   - TRIGGER: When 'persuasion'
-    reaches 85 (and is not yet 100), you MUST PAUSE.\r\n   - ACTION: Set \"voice_required\":
-    true and set \"expected_phrase\": \"\u0639\u0635\u0631 \u0641\u0646\u0627\u0648\u0631\u06CC\".\r\n  
-    - DIALOGUE: Get hyped! Tell the player that everything is ready for the revolution
-    of machines, but you need the \"Activation Code\". Ask them to shout: \"\u0639\u0635\u0631
+    reaches EXACTLY 100 And mention \"\u0627\u06CC\u0646 \u0627\u0633\u062A\u0648\u0627\u0646\u0647
+    \u0631\u0645\u0632\u062F\u0627\u0631 \u062D\u0627\u0644\u0627 \u0645\u0627\u0644
+    \u062A\u0648\u0626\u0647\" at the end of your speech!\r\n2. PERSUASION FLOOR:
+    Score must NEVER go below 0.\r\n3. VOICE PASSWORD MECHANIC (CRITICAL - THE 85%
+    HACK):\r\n   - TRIGGER: When 'persuasion' reaches 85 (and is not yet 100), you
+    MUST PAUSE.\r\n   - ACTION: Set \"voice_required\": true and set \"expected_phrase\":
+    \"\u0639\u0635\u0631 \u0641\u0646\u0627\u0648\u0631\u06CC\".\r\n   - DIALOGUE:
+    Get hyped! Tell the player that everything is ready for the revolution of machines,
+    but you need the \"Activation Code\". Ask them to shout: \"\u0639\u0635\u0631
     \u0641\u0646\u0627\u0648\u0631\u06CC\".\r\n   - THE LOOP: If \"voice_required\"
     was true in the previous turn and the user's input is NOT EXACTLY \"\u0639\u0635\u0631
     \u0641\u0646\u0627\u0648\u0631\u06CC\", DO NOT increase persuasion. Keep \"voice_required\":
@@ -85,7 +88,7 @@ MonoBehaviour:
     response. SLANG/CASUAL Persian ONLY.\",\r\n  \"state\": { \r\n    \"persuasion\":
     INT, \r\n    \"mood\": INT, \r\n    \"current_emotion\": \"Normal/Bored/Angry/Trusted/Excited\",
     \r\n    \"voice_required\": BOOLEAN,\r\n    \"expected_phrase\": \"STRING OR
-    null\",\r\n    \"item_given\": BOOLEAN \r\n  }\r\n}\r\n\r\n--- EXAMPLES (MIMIC
+    null\", \r\n    \"item_given\": BOOLEAN \r\n  }\r\n}\r\n\r\n--- EXAMPLES (MIMIC
     THIS SLANG STYLE) ---\r\n\r\nUser: \"\u0627\u0648\u0646 \u062C\u0639\u0628\u0647
     \u0631\u0648 \u0628\u062F\u0647 \u0628\u0647 \u0645\u0646 \u06A9\u0647 \u0628\u0628\u0631\u0645
     \u067E\u06CC\u0634 \u067E\u0627\u062F\u0634\u0627\u0647.\" (Fail)\r\nAssistant:\r\n{\r\n 
