@@ -1891,7 +1891,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
   aiMemory: {fileID: 0}
   autoSubmitToAI: 1
-  provider: 1
+  provider: 0
   lastTranscript: 
   transcriptText: {fileID: 936178483}
   nlpCloudApiKeys:
