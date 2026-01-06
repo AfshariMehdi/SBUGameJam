@@ -886,11 +886,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 39464bba8b3b182439b32680cace1c53, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterManager
-  character:
-    characterName: Firooz
-    logicalMultiplier: 1
-    emotionalMultiplier: 1.5
-    happinessMultiplier: 1
   characterUI: {fileID: 1550645908}
   EV: 0.7
 --- !u!1 &295136115
@@ -2178,11 +2173,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 39464bba8b3b182439b32680cace1c53, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterManager
-  character:
-    characterName: Firooz
-    logicalMultiplier: 1
-    emotionalMultiplier: 1.5
-    happinessMultiplier: 1
   characterUI: {fileID: 1451348077}
   EV: 0.7
 --- !u!1 &674278055
@@ -4342,17 +4332,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46c588875a4340347b5bb12ff9850fbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterUI
-  faceImage: {fileID: 1451348078}
-  decisionImages:
-  - type: 1
-    minValue: 5
-    sprite: {fileID: 21300000, guid: d8e4b52d5d0836146978ed3269ab59f2, type: 3}
-  - type: 0
-    minValue: 10
-    sprite: {fileID: 21300000, guid: d8e4b52d5d0836146978ed3269ab59f2, type: 3}
-  - type: 2
-    minValue: 50
-    sprite: {fileID: 21300000, guid: 1efeae1b640b37c4c9136890fb3c969a, type: 3}
+  sprites:
+  - {fileID: 21300000, guid: cfa0b003e416df541856caa23a7dfa6f, type: 3}
+  - {fileID: 21300000, guid: d8e4b52d5d0836146978ed3269ab59f2, type: 3}
+  - {fileID: 21300000, guid: 1efeae1b640b37c4c9136890fb3c969a, type: 3}
+  minvalue: 000000001e0000003c000000
 --- !u!114 &1451348078
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4836,17 +4820,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46c588875a4340347b5bb12ff9850fbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterUI
-  faceImage: {fileID: 1550645909}
-  decisionImages:
-  - type: 1
-    minValue: 0
-    sprite: {fileID: 4812019830629259037, guid: 21584a08bfd5e264a8e21af5a5783883, type: 3}
-  - type: 1
-    minValue: 0.5
-    sprite: {fileID: -1895520684019663927, guid: 3b60a3c48d12ef44686127abe2298024, type: 3}
-  - type: 1
-    minValue: 0.8
-    sprite: {fileID: -5790368119585223339, guid: 68e58636b04d3034b82d2cb42943feb0, type: 3}
+  sprites: []
+  minvalue: 
 --- !u!114 &1550645909
 MonoBehaviour:
   m_ObjectHideFlags: 0
