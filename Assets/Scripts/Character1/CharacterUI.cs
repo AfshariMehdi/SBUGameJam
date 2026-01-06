@@ -16,13 +16,12 @@ public class CharacterUI : MonoBehaviour
 
     public void UpdateUI(float value)
     {
-        int index = sprites.Length - 1; 
+        int index = 0; 
         for (int i = 0; i < minvalue.Count && i < sprites.Length; i++)
         {
-            if (value < minvalue[i])
+            if (value > minvalue[i])
             {
                 index = i;
-                break;
             }
         }
 
