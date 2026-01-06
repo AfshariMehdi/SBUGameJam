@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 269756d7400f63b449609606dd74d1d5
+guid: 8ade5e555ee73a24db387794827c32bf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6768375788625473659
-    second: pixellab-A-stern-50-year-old-military-c-1767449168130_0001_0
+      213: -5526313299951958102
+    second: Bijan-Angry_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -152,7 +152,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: pixellab-A-stern-50-year-old-military-c-1767449168130_0001_0
+      name: Bijan-Angry_0
       rect:
         serializedVersion: 2
         x: 6
@@ -167,8 +167,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 58fcf94a416e112a0800000000000000
-      internalID: -6768375788625473659
+      spriteID: aa7c8d655579e43b0800000000000000
+      internalID: -5526313299951958102
       vertices: []
       indices: 
       edges: []
@@ -177,7 +177,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -187,7 +187,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      pixellab-A-stern-50-year-old-military-c-1767449168130_0001_0: -6768375788625473659
+      Bijan-Angry_0: -5526313299951958102
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

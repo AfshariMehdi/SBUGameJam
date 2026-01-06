@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: cfa0b003e416df541856caa23a7dfa6f
+guid: 356dd85b41f507b4aa4cecf68dc5cf91
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4866799311725837297
-    second: Picsart_26-01-02_18-02-58-616_0
+      213: -6136542820371289365
+    second: Bijan-Laughing_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -152,13 +152,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Picsart_26-01-02_18-02-58-616_0
+      name: Bijan-Laughing_0
       rect:
         serializedVersion: 2
-        x: 11
+        x: 6
         y: 0
-        width: 1069
-        height: 1019
+        width: 121
+        height: 124
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -167,8 +167,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f044777bfc7a57cb0800000000000000
-      internalID: -4866799311725837297
+      spriteID: beaabc251de96daa0800000000000000
+      internalID: -6136542820371289365
       vertices: []
       indices: 
       edges: []
@@ -187,7 +187,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Picsart_26-01-02_18-02-58-616_0: -4866799311725837297
+      Bijan-Laughing_0: -6136542820371289365
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
