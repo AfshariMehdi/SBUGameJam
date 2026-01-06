@@ -5190,7 +5190,7 @@ MonoBehaviour:
   m_MinValue: 0
   m_MaxValue: 100
   m_WholeNumbers: 0
-  m_Value: 10
+  m_Value: 0
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -6202,7 +6202,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterManager
   characterUI: {fileID: 85890988}
-  EV: 0.7
+  EV: 0
 --- !u!1 &706242453
 GameObject:
   m_ObjectHideFlags: 0
@@ -6453,7 +6453,7 @@ RectTransform:
   m_Father: {fileID: 635230362}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0.15, y: 1}
   m_AnchoredPosition: {x: 0.000030517578, y: -1.8995008}
   m_SizeDelta: {x: -0.000030518, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -6815,7 +6815,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &786827622
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11402,10 +11402,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterUI
   sprites:
-  - {fileID: -2193620147487897171, guid: fa7b9f393935b3d419d02b13ae361afb, type: 3}
   - {fileID: 3712597663563684054, guid: 24d924cdbf73a6e4b8e7bca68cd07f40, type: 3}
+  - {fileID: -2193620147487897171, guid: fa7b9f393935b3d419d02b13ae361afb, type: 3}
   - {fileID: 1870899044469430052, guid: 1a42a9ccabd183844809c8c92dccbe5e, type: 3}
-  minvalue: 0a0000001e0000003c000000
+  minvalue: 000000001e0000003c000000
 --- !u!114 &1274017377
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11640,7 +11640,7 @@ MonoBehaviour:
   - {fileID: 8272651114464666793, guid: 3eb8d743ba768fb46ab498e83b735071, type: 3}
   - {fileID: -4564758777430929664, guid: 8185eba79fd665143a72b083bacb3d07, type: 3}
   - {fileID: 4158568634192901150, guid: d1171658736132e41be8ed37264a33ff, type: 3}
-  minvalue: 0a0000001e0000003c000000
+  minvalue: 000000001e0000003c000000
 --- !u!114 &1280533997
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12995,7 +12995,7 @@ RectTransform:
   m_Father: {fileID: 5287711}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0.1, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 0.000030517578, y: -1.8995008}
   m_SizeDelta: {x: -0.000030518, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -13239,7 +13239,7 @@ RectTransform:
   m_Father: {fileID: 1669211394}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0.1, y: 1}
   m_AnchoredPosition: {x: 0.000030517578, y: -1.8995008}
   m_SizeDelta: {x: -0.000030518, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -13717,7 +13717,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 8ade5e555ee73a24db387794827c32bf, type: 3}
   - {fileID: 21300000, guid: 624e107369cf3b048be360e9a7f5aab1, type: 3}
   - {fileID: 21300000, guid: 332d13c83f4686c4cb45449e25b1cdc4, type: 3}
-  minvalue: 0a0000001e0000003c000000
+  minvalue: 000000001e0000003c000000
 --- !u!114 &1511680805
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14009,7 +14009,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterManager
   characterUI: {fileID: 1511680804}
-  EV: 0.7
+  EV: 0
 --- !u!1 &1567457761
 GameObject:
   m_ObjectHideFlags: 0
@@ -14149,7 +14149,7 @@ MonoBehaviour:
   m_MinValue: 0
   m_MaxValue: 100
   m_WholeNumbers: 0
-  m_Value: 15
+  m_Value: 0
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -15177,7 +15177,7 @@ RectTransform:
   m_Father: {fileID: 850286763}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: -13.279083, y: -1.8995008}
   m_SizeDelta: {x: -26.5583, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -15972,7 +15972,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterManager
   characterUI: {fileID: 1274017376}
-  EV: 0.7
+  EV: 0
 --- !u!1 &1861933506
 GameObject:
   m_ObjectHideFlags: 0
@@ -18209,10 +18209,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterUI
   sprites:
-  - {fileID: 21300000, guid: e173f48a2df461c42963bfefe3b30d40, type: 3}
   - {fileID: 21300000, guid: 335b975988414014aae9f299064d8ebb, type: 3}
+  - {fileID: 21300000, guid: e173f48a2df461c42963bfefe3b30d40, type: 3}
   - {fileID: 21300000, guid: b4866e6b66805a7479e41d11f8e61e4b, type: 3}
-  minvalue: 050000000a0000003c000000
+  minvalue: 000000001e0000003c000000
 --- !u!114 &2091270222
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18837,7 +18837,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterManager
   characterUI: {fileID: 1280533996}
-  EV: 0.7
+  EV: 0
 --- !u!1 &2120153126
 GameObject:
   m_ObjectHideFlags: 0
