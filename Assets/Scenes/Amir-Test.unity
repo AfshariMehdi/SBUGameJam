@@ -1890,7 +1890,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 246198757}
-  whisper: {fileID: 0}
+  whisper: {fileID: 910505841}
 --- !u!114 &246198759
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6826,7 +6826,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &786827622
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10122,7 +10122,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 1093843154}
-  whisper: {fileID: 0}
+  whisper: {fileID: 2065676568}
 --- !u!114 &1093843156
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10420,7 +10420,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 30.74701, y: 45.09558, z: 40.996094, w: 53.29477}
+  m_margin: {x: 30.74701, y: 45.09558, z: 16.252686, w: 53.29477}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -13205,7 +13205,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 1469849559}
-  whisper: {fileID: 0}
+  whisper: {fileID: 808405810}
 --- !u!114 &1469849561
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15322,7 +15322,7 @@ RectTransform:
   m_Father: {fileID: 850286763}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: -13.279083, y: -1.8995008}
   m_SizeDelta: {x: -26.5583, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -16492,7 +16492,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.075
+  typeCharTime: 0.0001
 --- !u!114 &1889392627
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17583,8 +17583,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -15}
-  m_SizeDelta: {x: -100, y: -170}
+  m_AnchoredPosition: {x: -5.9997864, y: 13.780914}
+  m_SizeDelta: {x: -350.3907, y: -324.361}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2018148599
 GameObject:
@@ -17726,8 +17726,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -15}
-  m_SizeDelta: {x: -100, y: -170}
+  m_AnchoredPosition: {x: 1.6523, y: -15}
+  m_SizeDelta: {x: -182.6113, y: -170}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2022446968
 GameObject:
