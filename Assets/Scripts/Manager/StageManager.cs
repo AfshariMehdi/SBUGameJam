@@ -20,7 +20,10 @@ public class StageManager : MonoBehaviour
         selectedStages.Clear();
         selectedStages.Add(0);
         selectedStages.Add(1);
-        // selectedStages.Add(Random.Range(0, 4));
+        selectedStages.Add(2);
+        selectedStages.Add(3);
+        selectedStages.Add(4);
+        // seselectedStages.Add(Random.Range(0, 4));
         // selectedStages.Add(Random.Range(4, 7));
         // selectedStages.Add(Random.Range(7, 10));
         StartGame();
