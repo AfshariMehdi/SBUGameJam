@@ -10,7 +10,7 @@ public class MetisAIClient : BaseAIMemory
 
     protected override string GetApiUrl()
     {
-        return "https://api.tapsage.com/openai/v1/chat/completions";
+        return "https://api.metisai.ir/openai/v1/chat/completions";
     }
 
     protected override string GetJsonPayload(string promptWithContext)

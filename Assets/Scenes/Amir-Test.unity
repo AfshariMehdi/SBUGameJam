@@ -6580,7 +6580,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 768335733}
-  whisper: {fileID: 2124661676}
+  whisper: {fileID: 2124661677}
 --- !u!114 &768335735
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14328,14 +14328,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageManager
   stages:
-  - stageRoot: {fileID: 564102133}
-    typewriterPanel: {fileID: 1398324731}
-    introVideo: {fileID: 946609791}
-    gameCanvas: {fileID: 1455580165}
   - stageRoot: {fileID: 935434812}
     typewriterPanel: {fileID: 489639599}
     introVideo: {fileID: 1736482419}
     gameCanvas: {fileID: 1158956779}
+  - stageRoot: {fileID: 564102133}
+    typewriterPanel: {fileID: 1398324731}
+    introVideo: {fileID: 946609791}
+    gameCanvas: {fileID: 1455580165}
   - stageRoot: {fileID: 137998354}
     typewriterPanel: {fileID: 2111429337}
     introVideo: {fileID: 808799264}
@@ -17726,7 +17726,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 1.6523, y: -15}
+  m_AnchoredPosition: {x: 1.6523132, y: -15}
   m_SizeDelta: {x: -182.6113, y: -170}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2022446968
@@ -19181,6 +19181,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2052107518}
     m_Modifications:
+    - target: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: provider
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: metisSttModelName
+      value: whisper-1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2744137510843480802, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: micButton
       value: 
@@ -19253,7 +19265,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2744137510843480802, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -19274,9 +19287,9 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
   m_PrefabInstance: {fileID: 2124661673}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2124661676 stripped
+--- !u!114 &2124661677 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2744137510843480802, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+  m_CorrespondingSourceObject: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
   m_PrefabInstance: {fileID: 2124661673}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
