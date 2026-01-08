@@ -2551,7 +2551,7 @@ RectTransform:
   m_Father: {fileID: 1660929605}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: -13.279083, y: -1.8995008}
   m_SizeDelta: {x: -26.5583, y: -3.799}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -3164,6 +3164,7 @@ MonoBehaviour:
     typewriterPanel: {fileID: 1780189862}
     introVideo: {fileID: 1453511091}
     gameCanvas: {fileID: 437067738}
+  fadeController: {fileID: 1788996886}
 --- !u!1 &381014364
 GameObject:
   m_ObjectHideFlags: 0
@@ -3751,17 +3752,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
---- !u!114 &431561732 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-  m_PrefabInstance: {fileID: 431561731}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
 --- !u!4 &431561733 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
@@ -3892,7 +3882,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &437067739
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5613,7 +5603,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 431561732}
+      - m_Target: {fileID: 1706013779}
         m_TargetAssemblyTypeName: MetisAIClient, Assembly-CSharp
         m_MethodName: OnSendButtonClick
         m_Mode: 1
@@ -6418,11 +6408,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2387170839fb5534d91c8fbedd8cf6a1, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -14511,6 +14501,17 @@ RectTransform:
   m_AnchoredPosition: {x: 13.267, y: 1.6056976}
   m_SizeDelta: {x: -26.535, y: -26.9256}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1706013779 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+  m_PrefabInstance: {fileID: 431561731}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
 --- !u!1 &1711832880
 GameObject:
   m_ObjectHideFlags: 0
@@ -15208,7 +15209,7 @@ CanvasGroup:
   m_Enabled: 1
   m_Alpha: 0
   m_Interactable: 1
-  m_BlocksRaycasts: 1
+  m_BlocksRaycasts: 0
   m_IgnoreParentGroups: 1
 --- !u!1 &1791466933
 GameObject:

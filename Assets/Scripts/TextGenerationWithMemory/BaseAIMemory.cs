@@ -7,8 +7,10 @@ using TMPro;
 
 public abstract class BaseAIMemory : MonoBehaviour
 {
+    protected string apiKey = MetisConfig.APIKey;
+    
+    
     [Header("Base Settings")]
-    public string apiKey = "PASTE_KEY_HERE";
     [TextArea(5, 15)] public string systemPersona = "You are Firooz..."; // پرسونا را اینجا کپی کن
     
     // --- تغییر ۱: جایگزینی GameState با CharacterState ---
@@ -20,6 +22,8 @@ public abstract class BaseAIMemory : MonoBehaviour
     public RTLTypewriter outputText; // نمایش دیالوگ کاراکتر
     public Button sendButton;
     public TMP_Text buttonText;
+
+    public FadeController fadeController;
         
     // --- تغییر جدید: دکمه میکروفون ---
     public GameObject micButton; // این دکمه را در اینسپکتور وصل کن
@@ -236,6 +240,8 @@ private void UpdateInputMode(bool isVoiceMode)
         Debug.Log("Loading Next Stage...");
         if (_sm != null)
         {
+            yield return StartCoroutine(fadeController.FadeOut());
+            
             _sm.NextStage();
         }
     }

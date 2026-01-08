@@ -66,7 +66,7 @@ public class MetisAIClient : BaseAIMemory
     protected override void SetupHeaders(UnityWebRequest req)
     {
         req.SetRequestHeader("Content-Type", "application/json");
-        req.SetRequestHeader("Authorization", "Bearer " + apiKey.Trim());
+             req.SetRequestHeader("Authorization", "Bearer " + apiKey.Trim());
     }
 
     // --- کلاس‌های کمکی ---

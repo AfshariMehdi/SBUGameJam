@@ -86,8 +86,8 @@ public class WhisperManager : MonoBehaviour
     //  مطابق داک: base_url = https://api.metisai.ir/openai/v1
     //  endpoint: POST /audio/transcriptions
     // =========================================================
-    [Header("Metis OpenAI Proxy (STT)")]
-    [SerializeField] private string metisApiKey = "YOUR_METIS_TOKEN";
+    
+    private string metisApiKey = MetisConfig.APIKey;
 
     [Tooltip("داخل ایران: https://api.metisai.ir/openai/v1 | خارج/تحریم: https://api.tapsage.com/openai/v1")]
     [SerializeField] private string metisOpenAIBaseUrl = "https://api.metisai.ir/openai/v1";

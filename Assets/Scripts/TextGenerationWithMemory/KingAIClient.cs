@@ -8,8 +8,9 @@ using System.Text.RegularExpressions; // برای حذف تگ‌های HTML
 
 public class KingBossController : MonoBehaviour
 {
+    private string apiKey = MetisConfig.APIKey;
+    
     [Header("--- API Settings ---")]
-    public string apiKey = "PASTE_KEY_HERE";
     public string modelName = "gpt-4o-mini";
 
     [Header("--- King Persona ---")]

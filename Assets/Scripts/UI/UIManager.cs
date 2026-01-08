@@ -11,9 +11,13 @@ public class UIManager : MonoBehaviour
     [Header("Panels")]
     public RectTransform panel1;
     public RectTransform panel2;
+    public RectTransform panel3;
+
+    public RectTransform blackBackground;
     
     private bool panel1Active = false;
     private bool panel2Active = false;
+    private bool panel3Active = false;
 
     void Start()
     {
@@ -27,24 +31,41 @@ public class UIManager : MonoBehaviour
         Deactive();
         panel1Active = true;
         UIAnimationManager.Instance.ShowWindow(panel1, 0.5f);
+        blackBackground.gameObject.SetActive(true);
     }
     public void OpenPanel2()
     {
         Deactive();
         panel2Active = true;
         UIAnimationManager.Instance.ShowWindow(panel2, 0.5f);
+        blackBackground.gameObject.SetActive(true);
+    }
+    
+    public void OpenPanel3()
+    {
+        Deactive();
+        panel3Active = true;
+        UIAnimationManager.Instance.ShowWindow(panel3, 0.5f);
+        blackBackground.gameObject.SetActive(true);
     }
     public void DeactivateAllPanels()
     {
         if (panel1Active)
         {
             UIAnimationManager.Instance.HideWindow(panel1, 0.5f);
+            blackBackground.gameObject.SetActive(false);
             panel1Active = false;
         }
         else if (panel2Active)
         {
             UIAnimationManager.Instance.HideWindow(panel2, 0.5f);
+            blackBackground.gameObject.SetActive(false);
             panel2Active = false;
+        } else if (panel3Active)
+        {
+            UIAnimationManager.Instance.HideWindow(panel3, 0.5f);
+            blackBackground.gameObject.SetActive(false);
+            panel3Active = false;
         }
     }
 
@@ -52,6 +73,7 @@ public class UIManager : MonoBehaviour
     {
         UIAnimationManager.Instance.HideWindow(panel2, 0.5f);
         UIAnimationManager.Instance.HideWindow(panel1, 0.5f);
+        blackBackground.gameObject.SetActive(false);
     }
     public void ExitGame()
     {
@@ -61,6 +83,6 @@ public class UIManager : MonoBehaviour
 
     public void StartGame()
     {
-        SceneManager.LoadScene("Amir");
+        SceneManager.LoadScene("Amir-Test");
     }
 }
