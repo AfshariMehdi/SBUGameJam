@@ -1,0 +1,2844 @@
+fileFormatVersion: 2
+guid: dd1bc89ae70989745b4293ce77632911
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2962234582581139036
+    second: firoozHint3_0
+  - first:
+      213: -2742746507399893503
+    second: firoozHint3_1
+  - first:
+      213: -2060624553517716290
+    second: firoozHint3_2
+  - first:
+      213: -5466613911150605383
+    second: firoozHint3_3
+  - first:
+      213: 6286129705032459560
+    second: firoozHint3_4
+  - first:
+      213: -2268720319726458295
+    second: firoozHint3_5
+  - first:
+      213: -3321295278805198443
+    second: firoozHint3_6
+  - first:
+      213: 2551774763608221133
+    second: firoozHint3_7
+  - first:
+      213: -6102989911134288209
+    second: firoozHint3_8
+  - first:
+      213: 1676987722889948754
+    second: firoozHint3_9
+  - first:
+      213: 4781758197778679610
+    second: firoozHint3_10
+  - first:
+      213: -2062457438714788437
+    second: firoozHint3_11
+  - first:
+      213: -5022954529933692823
+    second: firoozHint3_12
+  - first:
+      213: 2998941906905709242
+    second: firoozHint3_13
+  - first:
+      213: 3669727236852374183
+    second: firoozHint3_14
+  - first:
+      213: -6139660964372586492
+    second: firoozHint3_15
+  - first:
+      213: 5476091995251897401
+    second: firoozHint3_16
+  - first:
+      213: -5979017264905246099
+    second: firoozHint3_17
+  - first:
+      213: 3586837407105344519
+    second: firoozHint3_18
+  - first:
+      213: 8479124206200376894
+    second: firoozHint3_19
+  - first:
+      213: 1710562622727824366
+    second: firoozHint3_20
+  - first:
+      213: 5702469608373826973
+    second: firoozHint3_21
+  - first:
+      213: -1663527332939943285
+    second: firoozHint3_22
+  - first:
+      213: 2078433587380072843
+    second: firoozHint3_23
+  - first:
+      213: 5333526518853342382
+    second: firoozHint3_24
+  - first:
+      213: -6555997129769910728
+    second: firoozHint3_25
+  - first:
+      213: -2871681930157279851
+    second: firoozHint3_26
+  - first:
+      213: -4537976211044735918
+    second: firoozHint3_27
+  - first:
+      213: -5956442266613912482
+    second: firoozHint3_28
+  - first:
+      213: 7359825536768059668
+    second: firoozHint3_29
+  - first:
+      213: 4329994293289182327
+    second: firoozHint3_30
+  - first:
+      213: 5020433729416829774
+    second: firoozHint3_31
+  - first:
+      213: 3582165141987455743
+    second: firoozHint3_32
+  - first:
+      213: 8284283019025785118
+    second: firoozHint3_33
+  - first:
+      213: 8717694762999193105
+    second: firoozHint3_34
+  - first:
+      213: -6966733886466281076
+    second: firoozHint3_35
+  - first:
+      213: 8316846568518033010
+    second: firoozHint3_36
+  - first:
+      213: -4395060941797202628
+    second: firoozHint3_37
+  - first:
+      213: 8828601660995803304
+    second: firoozHint3_38
+  - first:
+      213: -5695735798111843447
+    second: firoozHint3_39
+  - first:
+      213: -7035638711575316250
+    second: firoozHint3_40
+  - first:
+      213: -6581861847286655608
+    second: firoozHint3_41
+  - first:
+      213: 2266467029677707560
+    second: firoozHint3_42
+  - first:
+      213: 3129274595844511922
+    second: firoozHint3_43
+  - first:
+      213: 6055346784747034144
+    second: firoozHint3_44
+  - first:
+      213: -8823259105512670544
+    second: firoozHint3_45
+  - first:
+      213: 2009324631864863253
+    second: firoozHint3_46
+  - first:
+      213: -310007260447456874
+    second: firoozHint3_47
+  - first:
+      213: -8738192041830318667
+    second: firoozHint3_48
+  - first:
+      213: 4943262979845404844
+    second: firoozHint3_49
+  - first:
+      213: 3174311748494397387
+    second: firoozHint3_50
+  - first:
+      213: 7991069886329403499
+    second: firoozHint3_51
+  - first:
+      213: 4175252172853685225
+    second: firoozHint3_52
+  - first:
+      213: 6939358312391511187
+    second: firoozHint3_53
+  - first:
+      213: -2893959809474383619
+    second: firoozHint3_54
+  - first:
+      213: -5046146014467829758
+    second: firoozHint3_55
+  - first:
+      213: 5468552597875672560
+    second: firoozHint3_56
+  - first:
+      213: 5867613829755624118
+    second: firoozHint3_57
+  - first:
+      213: -35842570838118407
+    second: firoozHint3_58
+  - first:
+      213: -3309986354652037886
+    second: firoozHint3_59
+  - first:
+      213: 4348006188935111078
+    second: firoozHint3_60
+  - first:
+      213: 1718197072843277076
+    second: firoozHint3_61
+  - first:
+      213: -5682201000864737789
+    second: firoozHint3_62
+  - first:
+      213: -6537322742683298714
+    second: firoozHint3_63
+  - first:
+      213: 6258572781747944064
+    second: firoozHint3_64
+  - first:
+      213: 7132426206640494881
+    second: firoozHint3_65
+  - first:
+      213: -942844622048255878
+    second: firoozHint3_66
+  - first:
+      213: -32523772180951026
+    second: firoozHint3_67
+  - first:
+      213: 8067318288616617182
+    second: firoozHint3_68
+  - first:
+      213: 8145499612384723098
+    second: firoozHint3_69
+  - first:
+      213: 8772276388680346178
+    second: firoozHint3_70
+  - first:
+      213: -771085443749379692
+    second: firoozHint3_71
+  - first:
+      213: -2607377500710488467
+    second: firoozHint3_72
+  - first:
+      213: -5303043775757274907
+    second: firoozHint3_73
+  - first:
+      213: 8861438974870008728
+    second: firoozHint3_74
+  - first:
+      213: 3684172816686254003
+    second: firoozHint3_75
+  - first:
+      213: 5199851469509159677
+    second: firoozHint3_76
+  - first:
+      213: -7806911200790999118
+    second: firoozHint3_77
+  - first:
+      213: -4827084322434666779
+    second: firoozHint3_78
+  - first:
+      213: -88620354491797697
+    second: firoozHint3_79
+  - first:
+      213: -2256967841400013887
+    second: firoozHint3_80
+  - first:
+      213: -553397123428434225
+    second: firoozHint3_81
+  - first:
+      213: 4299909352125188212
+    second: firoozHint3_82
+  - first:
+      213: 3880587896661997923
+    second: firoozHint3_83
+  - first:
+      213: 9216267997923115914
+    second: firoozHint3_84
+  - first:
+      213: -5241268833879793345
+    second: firoozHint3_85
+  - first:
+      213: -1180960909746677715
+    second: firoozHint3_86
+  - first:
+      213: 4740145831195746350
+    second: firoozHint3_87
+  - first:
+      213: 5200663885209452551
+    second: firoozHint3_88
+  - first:
+      213: 5234393861815004482
+    second: firoozHint3_89
+  - first:
+      213: -5103779403573635948
+    second: firoozHint3_90
+  - first:
+      213: -3192988496663738373
+    second: firoozHint3_91
+  - first:
+      213: 3764642549291703036
+    second: firoozHint3_92
+  - first:
+      213: 2289886903613009084
+    second: firoozHint3_93
+  - first:
+      213: 2320697047721087450
+    second: firoozHint3_94
+  - first:
+      213: -2960195825759792583
+    second: firoozHint3_95
+  - first:
+      213: 1361342197784465521
+    second: firoozHint3_96
+  - first:
+      213: -1185284272733270839
+    second: firoozHint3_97
+  - first:
+      213: -4613892891794817166
+    second: firoozHint3_98
+  - first:
+      213: -6423274164349974912
+    second: firoozHint3_99
+  - first:
+      213: -9214144278673424425
+    second: firoozHint3_100
+  - first:
+      213: 5181455019441218984
+    second: firoozHint3_101
+  - first:
+      213: -1949179863597415075
+    second: firoozHint3_102
+  - first:
+      213: 2349687650922152586
+    second: firoozHint3_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: firoozHint3_0
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 392
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9afdb775704e6d0800000000000000
+      internalID: -2962234582581139036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_1
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 380
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e6c7d459ecfe9d0800000000000000
+      internalID: -2742746507399893503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_2
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 380
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebce020e2e03763e0800000000000000
+      internalID: -2060624553517716290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_3
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 394
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbc8a57c9fa224b0800000000000000
+      internalID: -5466613911150605383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_4
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 374
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825ad7059a1dc3750800000000000000
+      internalID: 6286129705032459560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_5
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 380
+        width: 60
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a6effa3e2e380e0800000000000000
+      internalID: -2268720319726458295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_6
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 380
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59952a87a8368e1d0800000000000000
+      internalID: -3321295278805198443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_7
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 394
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5acaba0a9b96320800000000000000
+      internalID: 2551774763608221133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_8
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 374
+        width: 52
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa64c07c203dd4ba0800000000000000
+      internalID: -6102989911134288209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_9
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 398
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25eeb8be27bd54710800000000000000
+      internalID: 1676987722889948754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_10
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 380
+        width: 51
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37096cfeb73c5240800000000000000
+      internalID: 4781758197778679610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_11
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 373
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba50b0903eda063e0800000000000000
+      internalID: -2062457438714788437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_12
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 372
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960fc50c771ea4ab0800000000000000
+      internalID: -5022954529933692823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_13
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 374
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abab52776c16e9920800000000000000
+      internalID: 2998941906905709242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_14
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 374
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa59279a7d7de230800000000000000
+      internalID: 3669727236852374183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_15
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 372
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4006d39d1ea8bcaa0800000000000000
+      internalID: -6139660964372586492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_16
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 338
+        width: 51
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9347956f7acfefb40800000000000000
+      internalID: 5476091995251897401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_17
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 350
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a256bc973460da0800000000000000
+      internalID: -5979017264905246099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_18
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 352
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704e89d2e9107c130800000000000000
+      internalID: 3586837407105344519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_19
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 338
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e4dfc8a86eba570800000000000000
+      internalID: 8479124206200376894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_20
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 338
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3a0c574a32db710800000000000000
+      internalID: 1710562622727824366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_21
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 349
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95359555ed332f40800000000000000
+      internalID: 5702469608373826973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_22
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 338
+        width: 46
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8236f554b6f9e8e0800000000000000
+      internalID: -1663527332939943285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_23
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 350
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81b701f55418dc10800000000000000
+      internalID: 2078433587380072843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_24
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 332
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea411645c1e740a40800000000000000
+      internalID: 5333526518853342382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_25
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 349
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e759b785b6405a0800000000000000
+      internalID: -6555997129769910728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_26
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 331
+        width: 54
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5953115df7cb528d0800000000000000
+      internalID: -2871681930157279851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_27
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 352
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2546185edaed501c0800000000000000
+      internalID: -4537976211044735918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_28
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 337
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cea5d2157765da0800000000000000
+      internalID: -5956442266613912482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_29
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 338
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419a8e7e45a532660800000000000000
+      internalID: 7359825536768059668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_30
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 291
+        width: 51
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77468f25eda371c30800000000000000
+      internalID: 4329994293289182327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_31
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 290
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b9744a0e92ca540800000000000000
+      internalID: 5020433729416829774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_32
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 295
+        width: 50
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2f2fea73866b130800000000000000
+      internalID: 3582165141987455743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_33
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 291
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1125d7838fa7f270800000000000000
+      internalID: 8284283019025785118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_34
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 311
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e99d8d2397bf870800000000000000
+      internalID: 8717694762999193105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_35
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 297
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81308c0170315f90800000000000000
+      internalID: -6966733886466281076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_36
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 292
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e91f7b3ef5b6370800000000000000
+      internalID: 8316846568518033010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_37
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 289
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35ebf50c5b9103c0800000000000000
+      internalID: -4395060941797202628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_38
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 311
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8141b4f6e758a70800000000000000
+      internalID: 8828601660995803304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_39
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 297
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b411b087ea4f0b0800000000000000
+      internalID: -5695735798111843447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_40
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 291
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8f0944ed36c5e90800000000000000
+      internalID: -7035638711575316250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_41
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 297
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88558c7a58788a4a0800000000000000
+      internalID: -6581861847286655608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_42
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 289
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821131751cb147f10800000000000000
+      internalID: 2266467029677707560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_43
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 266
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b857f15aaa6d6b20800000000000000
+      internalID: 3129274595844511922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_44
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 248
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02696a071d9e80450800000000000000
+      internalID: 6055346784747034144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_45
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 255
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0babfa6579c7d8580800000000000000
+      internalID: -8823259105512670544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_46
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 249
+        width: 47
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a6fb85b1e82eb10800000000000000
+      internalID: 2009324631864863253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_47
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 270
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691cc330a02a2bbf0800000000000000
+      internalID: -310007260447456874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_48
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 255
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdfe8782a4bbb680800000000000000
+      internalID: -8738192041830318667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_49
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 248
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca836095d7ff99440800000000000000
+      internalID: 4943262979845404844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_50
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 266
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf8b5f87bb6d0c20800000000000000
+      internalID: 3174311748494397387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_51
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 266
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b683cfd19bbf5ee60800000000000000
+      internalID: 7991069886329403499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_52
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 250
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb2f92dab971f930800000000000000
+      internalID: 4175252172853685225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_53
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 248
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c004b6e9d8d4060800000000000000
+      internalID: 6939358312391511187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_54
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 255
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0b50ad2e696d7d0800000000000000
+      internalID: -2893959809474383619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_55
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 266
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20054ea7fec78f9b0800000000000000
+      internalID: -5046146014467829758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_56
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 266
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f54be73d9334eb40800000000000000
+      internalID: 5468552597875672560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_57
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 255
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bad0c1b0b3fd6150800000000000000
+      internalID: 5867613829755624118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_58
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 267
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff6b592f59a08ff0800000000000000
+      internalID: -35842570838118407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_59
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 249
+        width: 45
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d339f82f09012d0800000000000000
+      internalID: -3309986354652037886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_60
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a16da49798375c30800000000000000
+      internalID: 4348006188935111078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_61
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 266
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41380f4622348d710800000000000000
+      internalID: 1718197072843277076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_62
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 253
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30696199b44c421b0800000000000000
+      internalID: -5682201000864737789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_63
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 253
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664974c0a93c645a0800000000000000
+      internalID: -6537322742683298714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_64
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 247
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ab30129caead650800000000000000
+      internalID: 6258572781747944064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_65
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 213
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1295e7188d77bf260800000000000000
+      internalID: 7132426206640494881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_66
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 231
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a702d68cfc75ae2f0800000000000000
+      internalID: -942844622048255878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_67
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 213
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0016603dc37c8ff0800000000000000
+      internalID: -32523772180951026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_68
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 227
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed47103bd3fd4ff60800000000000000
+      internalID: 8067318288616617182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_69
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 207
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a900642adb0aa0170800000000000000
+      internalID: 8145499612384723098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_70
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 225
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24aa6d2e5e26db970800000000000000
+      internalID: 8772276388680346178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_71
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 207
+        width: 60
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49108d1dfdd8c45f0800000000000000
+      internalID: -771085443749379692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_72
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 208
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d663ec24afbb0dbd0800000000000000
+      internalID: -2607377500710488467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_73
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 213
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e034ad58cdc766b0800000000000000
+      internalID: -5303043775757274907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_74
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 213
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893bde73cc72afa70800000000000000
+      internalID: 8861438974870008728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_75
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 213
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b70cbd38afc02330800000000000000
+      internalID: 3684172816686254003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_76
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 213
+        width: 59
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfae2ec8c55992840800000000000000
+      internalID: 5199851469509159677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_77
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 229
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf85db20a748a390800000000000000
+      internalID: -7806911200790999118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_78
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 213
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeac6c3260c20db0800000000000000
+      internalID: -4827084322434666779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_79
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 203
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fa5a2d14825cef0800000000000000
+      internalID: -88620354491797697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_80
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 206
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb3fd7c4b3ada0e0800000000000000
+      internalID: -2256967841400013887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_81
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 207
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce335e8f30f158f0800000000000000
+      internalID: -553397123428434225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_82
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 213
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4784dcb16c85cab30800000000000000
+      internalID: 4299909352125188212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_83
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 172
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369f73cb12e9ad530800000000000000
+      internalID: 3880587896661997923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_84
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 165
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83020b0ae2c6ef70800000000000000
+      internalID: 9216267997923115914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_85
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 186
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31e448d3c54347b0800000000000000
+      internalID: -5241268833879793345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_86
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 165
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d285de04f426c9fe0800000000000000
+      internalID: -1180960909746677715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_87
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 172
+        width: 54
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20a8f3e48168c140800000000000000
+      internalID: 4740145831195746350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_88
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 167
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700cc12df387c2840800000000000000
+      internalID: 5200663885209452551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_89
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 185
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24de7fbfb7d44a840800000000000000
+      internalID: 5234393861815004482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_90
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 172
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494d9066cabbb29b0800000000000000
+      internalID: -5103779403573635948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_91
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 170
+        width: 56
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7037421e930b3d0800000000000000
+      internalID: -3192988496663738373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_92
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 172
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa5ad0e372be3430800000000000000
+      internalID: 3764642549291703036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_93
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 172
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc2ca9a10057cf10800000000000000
+      internalID: 2289886903613009084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_94
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 166
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad196b85ba5c43020800000000000000
+      internalID: 2320697047721087450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_95
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 165
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9325efb84954be6d0800000000000000
+      internalID: -2960195825759792583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_96
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 188
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17051b4248574e210800000000000000
+      internalID: 1361342197784465521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_97
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 172
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc40eddb360d8fe0800000000000000
+      internalID: -1185284272733270839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_98
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 166
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fbed04cd828ffb0800000000000000
+      internalID: -4613892891794817166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_99
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 172
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086c9f2fd22fbd6a0800000000000000
+      internalID: -6423274164349974912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_100
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 164
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dff870e898c02080800000000000000
+      internalID: -9214144278673424425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_101
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 166
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5657d33e938e740800000000000000
+      internalID: 5181455019441218984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_102
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 171
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d558ee2cd3f13f4e0800000000000000
+      internalID: -1949179863597415075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_103
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 164
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8246562874cb9020800000000000000
+      internalID: 2349687650922152586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firoozHint3_104
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 89
+        width: 516
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e68f9c6f63a5044b83e490b8b044f31
+      internalID: 1651126684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5d78c79d8948a634eb307d289f4219fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      firoozHint3_0: -2962234582581139036
+      firoozHint3_1: -2742746507399893503
+      firoozHint3_10: 4781758197778679610
+      firoozHint3_100: -9214144278673424425
+      firoozHint3_101: 5181455019441218984
+      firoozHint3_102: -1949179863597415075
+      firoozHint3_103: 2349687650922152586
+      firoozHint3_104: 1651126684
+      firoozHint3_11: -2062457438714788437
+      firoozHint3_12: -5022954529933692823
+      firoozHint3_13: 2998941906905709242
+      firoozHint3_14: 3669727236852374183
+      firoozHint3_15: -6139660964372586492
+      firoozHint3_16: 5476091995251897401
+      firoozHint3_17: -5979017264905246099
+      firoozHint3_18: 3586837407105344519
+      firoozHint3_19: 8479124206200376894
+      firoozHint3_2: -2060624553517716290
+      firoozHint3_20: 1710562622727824366
+      firoozHint3_21: 5702469608373826973
+      firoozHint3_22: -1663527332939943285
+      firoozHint3_23: 2078433587380072843
+      firoozHint3_24: 5333526518853342382
+      firoozHint3_25: -6555997129769910728
+      firoozHint3_26: -2871681930157279851
+      firoozHint3_27: -4537976211044735918
+      firoozHint3_28: -5956442266613912482
+      firoozHint3_29: 7359825536768059668
+      firoozHint3_3: -5466613911150605383
+      firoozHint3_30: 4329994293289182327
+      firoozHint3_31: 5020433729416829774
+      firoozHint3_32: 3582165141987455743
+      firoozHint3_33: 8284283019025785118
+      firoozHint3_34: 8717694762999193105
+      firoozHint3_35: -6966733886466281076
+      firoozHint3_36: 8316846568518033010
+      firoozHint3_37: -4395060941797202628
+      firoozHint3_38: 8828601660995803304
+      firoozHint3_39: -5695735798111843447
+      firoozHint3_4: 6286129705032459560
+      firoozHint3_40: -7035638711575316250
+      firoozHint3_41: -6581861847286655608
+      firoozHint3_42: 2266467029677707560
+      firoozHint3_43: 3129274595844511922
+      firoozHint3_44: 6055346784747034144
+      firoozHint3_45: -8823259105512670544
+      firoozHint3_46: 2009324631864863253
+      firoozHint3_47: -310007260447456874
+      firoozHint3_48: -8738192041830318667
+      firoozHint3_49: 4943262979845404844
+      firoozHint3_5: -2268720319726458295
+      firoozHint3_50: 3174311748494397387
+      firoozHint3_51: 7991069886329403499
+      firoozHint3_52: 4175252172853685225
+      firoozHint3_53: 6939358312391511187
+      firoozHint3_54: -2893959809474383619
+      firoozHint3_55: -5046146014467829758
+      firoozHint3_56: 5468552597875672560
+      firoozHint3_57: 5867613829755624118
+      firoozHint3_58: -35842570838118407
+      firoozHint3_59: -3309986354652037886
+      firoozHint3_6: -3321295278805198443
+      firoozHint3_60: 4348006188935111078
+      firoozHint3_61: 1718197072843277076
+      firoozHint3_62: -5682201000864737789
+      firoozHint3_63: -6537322742683298714
+      firoozHint3_64: 6258572781747944064
+      firoozHint3_65: 7132426206640494881
+      firoozHint3_66: -942844622048255878
+      firoozHint3_67: -32523772180951026
+      firoozHint3_68: 8067318288616617182
+      firoozHint3_69: 8145499612384723098
+      firoozHint3_7: 2551774763608221133
+      firoozHint3_70: 8772276388680346178
+      firoozHint3_71: -771085443749379692
+      firoozHint3_72: -2607377500710488467
+      firoozHint3_73: -5303043775757274907
+      firoozHint3_74: 8861438974870008728
+      firoozHint3_75: 3684172816686254003
+      firoozHint3_76: 5199851469509159677
+      firoozHint3_77: -7806911200790999118
+      firoozHint3_78: -4827084322434666779
+      firoozHint3_79: -88620354491797697
+      firoozHint3_8: -6102989911134288209
+      firoozHint3_80: -2256967841400013887
+      firoozHint3_81: -553397123428434225
+      firoozHint3_82: 4299909352125188212
+      firoozHint3_83: 3880587896661997923
+      firoozHint3_84: 9216267997923115914
+      firoozHint3_85: -5241268833879793345
+      firoozHint3_86: -1180960909746677715
+      firoozHint3_87: 4740145831195746350
+      firoozHint3_88: 5200663885209452551
+      firoozHint3_89: 5234393861815004482
+      firoozHint3_9: 1676987722889948754
+      firoozHint3_90: -5103779403573635948
+      firoozHint3_91: -3192988496663738373
+      firoozHint3_92: 3764642549291703036
+      firoozHint3_93: 2289886903613009084
+      firoozHint3_94: 2320697047721087450
+      firoozHint3_95: -2960195825759792583
+      firoozHint3_96: 1361342197784465521
+      firoozHint3_97: -1185284272733270839
+      firoozHint3_98: -4613892891794817166
+      firoozHint3_99: -6423274164349974912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

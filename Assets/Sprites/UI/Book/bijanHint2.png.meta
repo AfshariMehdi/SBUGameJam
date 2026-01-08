@@ -1,0 +1,5854 @@
+fileFormatVersion: 2
+guid: 021b64d2d9175ed43b0cb7409029cacb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8727621955657660181
+    second: bijanHint2_0
+  - first:
+      213: -2174139542353547906
+    second: bijanHint2_1
+  - first:
+      213: -7581699908939426830
+    second: bijanHint2_2
+  - first:
+      213: -4787496911368307102
+    second: bijanHint2_3
+  - first:
+      213: 6187132524476120727
+    second: bijanHint2_4
+  - first:
+      213: -6762595929675173958
+    second: bijanHint2_5
+  - first:
+      213: -5246587059139426030
+    second: bijanHint2_6
+  - first:
+      213: -5224897818071791709
+    second: bijanHint2_7
+  - first:
+      213: 5227249294512460207
+    second: bijanHint2_8
+  - first:
+      213: -5752523455588939434
+    second: bijanHint2_9
+  - first:
+      213: 4135018403719979411
+    second: bijanHint2_10
+  - first:
+      213: -6558650754972692363
+    second: bijanHint2_11
+  - first:
+      213: 6435365755765164354
+    second: bijanHint2_12
+  - first:
+      213: -383224912430769541
+    second: bijanHint2_13
+  - first:
+      213: 2414803784312634489
+    second: bijanHint2_14
+  - first:
+      213: 6797789876000128809
+    second: bijanHint2_15
+  - first:
+      213: -5455133297740692735
+    second: bijanHint2_16
+  - first:
+      213: 7622438130263399652
+    second: bijanHint2_17
+  - first:
+      213: -8187358045097428925
+    second: bijanHint2_18
+  - first:
+      213: -1020071659258874979
+    second: bijanHint2_19
+  - first:
+      213: -2094129062037504297
+    second: bijanHint2_20
+  - first:
+      213: -4516590827842185964
+    second: bijanHint2_21
+  - first:
+      213: 8513094742359300421
+    second: bijanHint2_22
+  - first:
+      213: 7891899699563610258
+    second: bijanHint2_23
+  - first:
+      213: -194967002659516050
+    second: bijanHint2_24
+  - first:
+      213: 2881439959084252328
+    second: bijanHint2_25
+  - first:
+      213: -5542718457739573955
+    second: bijanHint2_26
+  - first:
+      213: 7685307350183686659
+    second: bijanHint2_27
+  - first:
+      213: -2855301129037064735
+    second: bijanHint2_28
+  - first:
+      213: 7506719312353503346
+    second: bijanHint2_29
+  - first:
+      213: -7584036456451984605
+    second: bijanHint2_30
+  - first:
+      213: -5896084658926429363
+    second: bijanHint2_31
+  - first:
+      213: -6855238224390005340
+    second: bijanHint2_32
+  - first:
+      213: 4512848223808837569
+    second: bijanHint2_33
+  - first:
+      213: 3738602007513782280
+    second: bijanHint2_34
+  - first:
+      213: -1079036016862705463
+    second: bijanHint2_35
+  - first:
+      213: 1693726981338971192
+    second: bijanHint2_36
+  - first:
+      213: 948397529162299551
+    second: bijanHint2_37
+  - first:
+      213: 5390954081769442087
+    second: bijanHint2_38
+  - first:
+      213: 4241379828058805291
+    second: bijanHint2_39
+  - first:
+      213: 525452504626108440
+    second: bijanHint2_40
+  - first:
+      213: -146487085237813683
+    second: bijanHint2_41
+  - first:
+      213: -2430776778387495449
+    second: bijanHint2_42
+  - first:
+      213: 6787703429409870891
+    second: bijanHint2_43
+  - first:
+      213: -4617150670352299881
+    second: bijanHint2_44
+  - first:
+      213: -6530607530969855022
+    second: bijanHint2_45
+  - first:
+      213: 7177367259452796154
+    second: bijanHint2_46
+  - first:
+      213: -3684892925952890513
+    second: bijanHint2_47
+  - first:
+      213: -7910219969052121568
+    second: bijanHint2_48
+  - first:
+      213: -194400300626974006
+    second: bijanHint2_49
+  - first:
+      213: 9065909749556414936
+    second: bijanHint2_50
+  - first:
+      213: -8955388050447010084
+    second: bijanHint2_51
+  - first:
+      213: -2450421015285833066
+    second: bijanHint2_52
+  - first:
+      213: 6738062468582375583
+    second: bijanHint2_53
+  - first:
+      213: 3068892000823029496
+    second: bijanHint2_54
+  - first:
+      213: 7712158387222999744
+    second: bijanHint2_55
+  - first:
+      213: -8336402878148070964
+    second: bijanHint2_56
+  - first:
+      213: -8178201117829135715
+    second: bijanHint2_57
+  - first:
+      213: -1276523037060607232
+    second: bijanHint2_58
+  - first:
+      213: -5752188804488559380
+    second: bijanHint2_59
+  - first:
+      213: -5426488635353933447
+    second: bijanHint2_60
+  - first:
+      213: -1990606781407015101
+    second: bijanHint2_61
+  - first:
+      213: -163013555308871033
+    second: bijanHint2_62
+  - first:
+      213: -7423962516097421111
+    second: bijanHint2_63
+  - first:
+      213: -3984125717279079363
+    second: bijanHint2_64
+  - first:
+      213: 5074969942990781872
+    second: bijanHint2_65
+  - first:
+      213: -8702727523793687423
+    second: bijanHint2_66
+  - first:
+      213: 7413449077320050599
+    second: bijanHint2_67
+  - first:
+      213: 5822797943308327856
+    second: bijanHint2_68
+  - first:
+      213: 3963573356394561517
+    second: bijanHint2_69
+  - first:
+      213: 1312657521007499420
+    second: bijanHint2_70
+  - first:
+      213: 2441539282622908525
+    second: bijanHint2_71
+  - first:
+      213: -6774725323640098122
+    second: bijanHint2_72
+  - first:
+      213: -4135922514578564971
+    second: bijanHint2_73
+  - first:
+      213: 662660133876153670
+    second: bijanHint2_74
+  - first:
+      213: 7787293540620257733
+    second: bijanHint2_75
+  - first:
+      213: -2209543383210848810
+    second: bijanHint2_76
+  - first:
+      213: 420817579002912976
+    second: bijanHint2_77
+  - first:
+      213: -1662124430208459420
+    second: bijanHint2_78
+  - first:
+      213: -5526779226456099186
+    second: bijanHint2_79
+  - first:
+      213: 2974418487127380956
+    second: bijanHint2_80
+  - first:
+      213: 3349094724085567266
+    second: bijanHint2_81
+  - first:
+      213: -2366972123425108100
+    second: bijanHint2_82
+  - first:
+      213: 5065317219375736970
+    second: bijanHint2_83
+  - first:
+      213: -6860652242159494891
+    second: bijanHint2_84
+  - first:
+      213: 1236691820590993635
+    second: bijanHint2_85
+  - first:
+      213: -2339749683197882930
+    second: bijanHint2_86
+  - first:
+      213: -6429956934620326414
+    second: bijanHint2_87
+  - first:
+      213: 5776749584831296131
+    second: bijanHint2_88
+  - first:
+      213: 1625593465596827962
+    second: bijanHint2_89
+  - first:
+      213: 8658999105564096157
+    second: bijanHint2_90
+  - first:
+      213: 5748281975835122241
+    second: bijanHint2_91
+  - first:
+      213: -2995554810106301979
+    second: bijanHint2_92
+  - first:
+      213: 8995857165187955882
+    second: bijanHint2_93
+  - first:
+      213: -2011426407129568277
+    second: bijanHint2_94
+  - first:
+      213: 8320357045028265283
+    second: bijanHint2_95
+  - first:
+      213: -5240321668290705008
+    second: bijanHint2_96
+  - first:
+      213: -6608958380379748756
+    second: bijanHint2_97
+  - first:
+      213: -3918922325866911510
+    second: bijanHint2_98
+  - first:
+      213: -6672072338166971748
+    second: bijanHint2_99
+  - first:
+      213: -7345625024795926989
+    second: bijanHint2_100
+  - first:
+      213: 3389649044163093058
+    second: bijanHint2_101
+  - first:
+      213: -8049693545598065863
+    second: bijanHint2_102
+  - first:
+      213: 6465539540940271457
+    second: bijanHint2_103
+  - first:
+      213: -8500832121059439406
+    second: bijanHint2_104
+  - first:
+      213: -257440799603454302
+    second: bijanHint2_105
+  - first:
+      213: 49972975378609438
+    second: bijanHint2_106
+  - first:
+      213: 4792412105234885659
+    second: bijanHint2_107
+  - first:
+      213: -4968232301881685556
+    second: bijanHint2_108
+  - first:
+      213: -7666976646395654992
+    second: bijanHint2_109
+  - first:
+      213: 6023257024841471905
+    second: bijanHint2_110
+  - first:
+      213: 7531278330830776854
+    second: bijanHint2_111
+  - first:
+      213: 6294995830895060121
+    second: bijanHint2_112
+  - first:
+      213: -4563550811373778483
+    second: bijanHint2_113
+  - first:
+      213: -6236423484689985839
+    second: bijanHint2_114
+  - first:
+      213: 834476170472954755
+    second: bijanHint2_115
+  - first:
+      213: -3452215633475275261
+    second: bijanHint2_116
+  - first:
+      213: 1742655939949578567
+    second: bijanHint2_117
+  - first:
+      213: 1806711611186911968
+    second: bijanHint2_118
+  - first:
+      213: -1069615951141857187
+    second: bijanHint2_119
+  - first:
+      213: 3161494594461876865
+    second: bijanHint2_120
+  - first:
+      213: -4111635460293682630
+    second: bijanHint2_121
+  - first:
+      213: -68667885882032381
+    second: bijanHint2_122
+  - first:
+      213: -6389431561267904144
+    second: bijanHint2_123
+  - first:
+      213: 3899622075518097339
+    second: bijanHint2_124
+  - first:
+      213: 6327910680858717312
+    second: bijanHint2_125
+  - first:
+      213: -8749096301950461335
+    second: bijanHint2_126
+  - first:
+      213: -5146786834581450807
+    second: bijanHint2_127
+  - first:
+      213: 7055285137697569702
+    second: bijanHint2_128
+  - first:
+      213: -4306171970022709800
+    second: bijanHint2_129
+  - first:
+      213: -2137605107032207844
+    second: bijanHint2_130
+  - first:
+      213: 1273299062380862274
+    second: bijanHint2_131
+  - first:
+      213: 8888157740269495661
+    second: bijanHint2_132
+  - first:
+      213: -1847041564722931460
+    second: bijanHint2_133
+  - first:
+      213: 1089223506612792377
+    second: bijanHint2_134
+  - first:
+      213: 3902274586727987569
+    second: bijanHint2_135
+  - first:
+      213: 3024340127889100432
+    second: bijanHint2_136
+  - first:
+      213: -179236684108649759
+    second: bijanHint2_137
+  - first:
+      213: 7296433197592813533
+    second: bijanHint2_138
+  - first:
+      213: -5677577389955400427
+    second: bijanHint2_139
+  - first:
+      213: 2189730501845139700
+    second: bijanHint2_140
+  - first:
+      213: -7459665582149972394
+    second: bijanHint2_141
+  - first:
+      213: -7477537350174736370
+    second: bijanHint2_142
+  - first:
+      213: 1828063164905668470
+    second: bijanHint2_143
+  - first:
+      213: 5621814390535426415
+    second: bijanHint2_144
+  - first:
+      213: -781055684294560073
+    second: bijanHint2_145
+  - first:
+      213: 4451651529598491309
+    second: bijanHint2_146
+  - first:
+      213: 3806292198591742982
+    second: bijanHint2_147
+  - first:
+      213: 4792410286385438313
+    second: bijanHint2_148
+  - first:
+      213: 4472128778069624753
+    second: bijanHint2_149
+  - first:
+      213: 7501325854133000345
+    second: bijanHint2_150
+  - first:
+      213: 3430181785319808032
+    second: bijanHint2_151
+  - first:
+      213: -2980817935659294213
+    second: bijanHint2_152
+  - first:
+      213: -2517384583762200513
+    second: bijanHint2_153
+  - first:
+      213: 6770851874559591746
+    second: bijanHint2_154
+  - first:
+      213: -3021805242546285336
+    second: bijanHint2_155
+  - first:
+      213: 3730096651626101508
+    second: bijanHint2_156
+  - first:
+      213: -797823621247042769
+    second: bijanHint2_157
+  - first:
+      213: 3121754330452367507
+    second: bijanHint2_158
+  - first:
+      213: -8838554400885108236
+    second: bijanHint2_159
+  - first:
+      213: 6140184454936082787
+    second: bijanHint2_160
+  - first:
+      213: 666862614643544565
+    second: bijanHint2_161
+  - first:
+      213: -6087179495912224900
+    second: bijanHint2_162
+  - first:
+      213: 7060262194383726842
+    second: bijanHint2_163
+  - first:
+      213: 4251526281505452978
+    second: bijanHint2_164
+  - first:
+      213: 5666563871420514745
+    second: bijanHint2_165
+  - first:
+      213: -444175125479135745
+    second: bijanHint2_166
+  - first:
+      213: -771738528933623281
+    second: bijanHint2_167
+  - first:
+      213: 1404310158045260653
+    second: bijanHint2_168
+  - first:
+      213: -4584420868157036135
+    second: bijanHint2_169
+  - first:
+      213: -7359337799767959694
+    second: bijanHint2_170
+  - first:
+      213: 1129205416899728266
+    second: bijanHint2_171
+  - first:
+      213: 8266730439494697123
+    second: bijanHint2_172
+  - first:
+      213: -3785038186962637875
+    second: bijanHint2_173
+  - first:
+      213: -3543786391040309602
+    second: bijanHint2_174
+  - first:
+      213: -6553193498787765385
+    second: bijanHint2_175
+  - first:
+      213: 5805554163007112371
+    second: bijanHint2_176
+  - first:
+      213: -4415574265997512338
+    second: bijanHint2_177
+  - first:
+      213: -8564282247203115154
+    second: bijanHint2_178
+  - first:
+      213: -5323953515871981981
+    second: bijanHint2_179
+  - first:
+      213: 5590050054876864379
+    second: bijanHint2_180
+  - first:
+      213: -6056291174101804033
+    second: bijanHint2_181
+  - first:
+      213: 2428846857398056625
+    second: bijanHint2_182
+  - first:
+      213: 3150667523938156482
+    second: bijanHint2_183
+  - first:
+      213: 677623716984619024
+    second: bijanHint2_184
+  - first:
+      213: -7546116514017939620
+    second: bijanHint2_185
+  - first:
+      213: 816621971749738354
+    second: bijanHint2_186
+  - first:
+      213: 8299307670818743200
+    second: bijanHint2_187
+  - first:
+      213: -1965541198806866386
+    second: bijanHint2_188
+  - first:
+      213: 4033201072861037265
+    second: bijanHint2_189
+  - first:
+      213: -3097472715358646983
+    second: bijanHint2_190
+  - first:
+      213: 8700497717415643382
+    second: bijanHint2_191
+  - first:
+      213: -5435028396765529705
+    second: bijanHint2_192
+  - first:
+      213: 1807233442779074388
+    second: bijanHint2_193
+  - first:
+      213: -1906175288785703698
+    second: bijanHint2_194
+  - first:
+      213: 2242263629029288008
+    second: bijanHint2_195
+  - first:
+      213: -4636191962320208587
+    second: bijanHint2_196
+  - first:
+      213: -7515641368807906305
+    second: bijanHint2_197
+  - first:
+      213: 8965773392682490035
+    second: bijanHint2_198
+  - first:
+      213: 3137397789595614429
+    second: bijanHint2_199
+  - first:
+      213: 8224982976134490530
+    second: bijanHint2_200
+  - first:
+      213: -2045631553425632861
+    second: bijanHint2_201
+  - first:
+      213: 3188624029217248821
+    second: bijanHint2_202
+  - first:
+      213: -5433955569942106006
+    second: bijanHint2_203
+  - first:
+      213: -238988369728438566
+    second: bijanHint2_204
+  - first:
+      213: -1907471611241503495
+    second: bijanHint2_205
+  - first:
+      213: 2232361078148285326
+    second: bijanHint2_206
+  - first:
+      213: 7191633530710846609
+    second: bijanHint2_207
+  - first:
+      213: -3527398269227244699
+    second: bijanHint2_208
+  - first:
+      213: -8288583827255926799
+    second: bijanHint2_209
+  - first:
+      213: 1389406224399347581
+    second: bijanHint2_210
+  - first:
+      213: 6197226114799025213
+    second: bijanHint2_211
+  - first:
+      213: 6806491783774995674
+    second: bijanHint2_212
+  - first:
+      213: 1757594267508464296
+    second: bijanHint2_213
+  - first:
+      213: 5878833401987706841
+    second: bijanHint2_214
+  - first:
+      213: 1356387493581675829
+    second: bijanHint2_215
+  - first:
+      213: -2658845923359265312
+    second: bijanHint2_216
+  - first:
+      213: -2723765943964749935
+    second: bijanHint2_217
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bijanHint2_0
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 424
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517ffd08dedbe1970800000000000000
+      internalID: 8727621955657660181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_1
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 425
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7de2e5fa97e3d1e0800000000000000
+      internalID: -2174139542353547906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_2
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 430
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3dd063a1468c690800000000000000
+      internalID: -7581699908939426830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_3
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 430
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ebc92ace46f8db0800000000000000
+      internalID: -4787496911368307102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_4
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 430
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e3aab004c1dd550800000000000000
+      internalID: 6187132524476120727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_5
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 446
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf653ce4de6622a0800000000000000
+      internalID: -6762595929675173958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_6
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 424
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21945d80ed06037b0800000000000000
+      internalID: -5246587059139426030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_7
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 444
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a70e1efd1f6d77b0800000000000000
+      internalID: -5224897818071791709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_8
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 430
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa193d7c98bea8840800000000000000
+      internalID: 5227249294512460207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_9
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 430
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659c483356eea20b0800000000000000
+      internalID: -5752523455588939434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_10
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 430
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391ae657459826930800000000000000
+      internalID: 4135018403719979411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_11
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 430
+        width: 59
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570510833edfaf4a0800000000000000
+      internalID: -6558650754972692363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_12
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 446
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24988101f030f4950800000000000000
+      internalID: 6435365755765164354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_13
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 430
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7adb79f8f28eaaf0800000000000000
+      internalID: -383224912430769541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_14
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 422
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c39366f3b138120800000000000000
+      internalID: 2414803784312634489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 399
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ffbb040e9965e50800000000000000
+      internalID: 6797789876000128809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_16
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 388
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103c2c11b297b44b0800000000000000
+      internalID: -5455133297740692735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_17
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 388
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec1eb4181758c960800000000000000
+      internalID: 7622438130263399652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_18
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 399
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348f7098c39a06e80800000000000000
+      internalID: -8187358045097428925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_19
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 388
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d937e600b3af7d1f0800000000000000
+      internalID: -1020071659258874979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_20
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 399
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7debe6796b820f2e0800000000000000
+      internalID: -2094129062037504297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_21
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 400
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415ddae6298d151c0800000000000000
+      internalID: -4516590827842185964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_22
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 388
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54952995096942670800000000000000
+      internalID: 8513094742359300421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_23
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 380
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2904083b6f8a58d60800000000000000
+      internalID: 7891899699563610258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_24
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 406
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e619e874b865b4df0800000000000000
+      internalID: -194967002659516050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_25
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 399
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac35d2506eecf720800000000000000
+      internalID: 2881439959084252328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_26
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 382
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d358e64edee4413b0800000000000000
+      internalID: -5542718457739573955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_27
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 388
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302b5650152b7aa60800000000000000
+      internalID: 7685307350183686659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_28
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 380
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e559fc40ceef58d0800000000000000
+      internalID: -2855301129037064735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_29
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 382
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278256931793d2860800000000000000
+      internalID: 7506719312353503346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_30
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 380
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3233199560710c690800000000000000
+      internalID: -7584036456451984605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_31
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 383
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b5f03dd36ec2ea0800000000000000
+      internalID: -5896084658926429363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_32
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 347
+        width: 69
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4addd80d72d4dd0a0800000000000000
+      internalID: -6855238224390005340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_33
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 362
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7d069ac8bd0ae30800000000000000
+      internalID: 4512848223808837569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_34
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 359
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808db66c7be22e330800000000000000
+      internalID: 3738602007513782280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_35
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 347
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8cb0ba57e7601f0800000000000000
+      internalID: -1079036016862705463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_36
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 347
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c343d37b3518710800000000000000
+      internalID: 1693726981338971192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_37
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 342
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98b3972782692d00800000000000000
+      internalID: 948397529162299551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_38
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 347
+        width: 67
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b4f44cc2480da40800000000000000
+      internalID: 5390954081769442087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_39
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 361
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24d3f85b786cda30800000000000000
+      internalID: 4241379828058805291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_40
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 347
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818149cd448ca4700800000000000000
+      internalID: 525452504626108440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_41
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 365
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4eb738a5c297fdf0800000000000000
+      internalID: -146487085237813683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_42
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 342
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5e1fb1665244ed0800000000000000
+      internalID: -2430776778387495449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_43
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 347
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b241da66e44c23e50800000000000000
+      internalID: 6787703429409870891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_44
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 341
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798c1339de59cefb0800000000000000
+      internalID: -4617150670352299881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_45
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 339
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db0d0d1d0f9e55a0800000000000000
+      internalID: -6530607530969855022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_46
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 334
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afce332ce712b9360800000000000000
+      internalID: 7177367259452796154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_47
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 341
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f696a314861acdcc0800000000000000
+      internalID: -3684892925952890513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_48
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 341
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026627929d0493290800000000000000
+      internalID: -7910219969052121568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_49
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 284
+        width: 51
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca66e0e4f95d4df0800000000000000
+      internalID: -194400300626974006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_50
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 296
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d98f0c42e490dd70800000000000000
+      internalID: 9065909749556414936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_51
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 284
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6f35b040218b380800000000000000
+      internalID: -8955388050447010084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_52
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 284
+        width: 75
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6926cb9c11b5efdd0800000000000000
+      internalID: -2450421015285833066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_53
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 300
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f908e3a8d18628d50800000000000000
+      internalID: 6738062468582375583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_54
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 298
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe281bd305e69a20800000000000000
+      internalID: 3068892000823029496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_55
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 278
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2f9f14137170b60800000000000000
+      internalID: 7712158387222999744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_56
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 276
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1b07f10c52f4c80800000000000000
+      internalID: -8336402878148070964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_57
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 276
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92871ec961318e80800000000000000
+      internalID: -8178201117829135715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_58
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 255
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0035664af01e84ee0800000000000000
+      internalID: -1276523037060607232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_59
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 235
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce40b7b32ce1c20b0800000000000000
+      internalID: -5752188804488559380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_60
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 242
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979d800465d31b4b0800000000000000
+      internalID: -5426488635353933447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_61
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 242
+        width: 50
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f40c2dda1ff54e0800000000000000
+      internalID: -1990606781407015101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_62
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 242
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782cd3ef80cdcbdf0800000000000000
+      internalID: -163013555308871033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_63
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 256
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0b23aec69c8f890800000000000000
+      internalID: -7423962516097421111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_64
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 242
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d340519d4ca85b8c0800000000000000
+      internalID: -3984125717279079363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_65
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 241
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdffb9564aed6640800000000000000
+      internalID: 5074969942990781872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_66
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 258
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c23471d63b93780800000000000000
+      internalID: -8702727523793687423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_67
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 246
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7eb1e58acd1e660800000000000000
+      internalID: 7413449077320050599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_68
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 240
+        width: 74
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb94c101ebbec050800000000000000
+      internalID: 5822797943308327856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_69
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 262
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defb91db7f0710730800000000000000
+      internalID: 3963573356394561517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_70
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 260
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9895638f0f773210800000000000000
+      internalID: 1312657521007499420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_71
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 260
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6886edaa0712e120800000000000000
+      internalID: 2441539282622908525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_72
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2b69156375bf1a0800000000000000
+      internalID: -6774725323640098122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_73
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 240
+        width: 52
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5981104d2604a96c0800000000000000
+      internalID: -4135922514578564971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_74
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 264
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d308e71ed323900800000000000000
+      internalID: 662660133876153670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_75
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c94d526736021c60800000000000000
+      internalID: 7787293540620257733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_76
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 246
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd07e7efff1651e0800000000000000
+      internalID: -2209543383210848810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_77
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 240
+        width: 53
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d065b7cb5b07d500800000000000000
+      internalID: 420817579002912976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_78
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 253
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d1de413a2fee8e0800000000000000
+      internalID: -1662124430208459420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_79
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 237
+        width: 52
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86731f539fec43b0800000000000000
+      internalID: -5526779226456099186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_80
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 253
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3159adad1474920800000000000000
+      internalID: 2974418487127380956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_81
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 235
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f414448ef5a7e20800000000000000
+      internalID: 3349094724085567266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_82
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 237
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f8efdf463d62fd0800000000000000
+      internalID: -2366972123425108100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_83
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 253
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a886f8f7c2f9b4640800000000000000
+      internalID: 5065317219375736970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_84
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 235
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519989292211ac0a0800000000000000
+      internalID: -6860652242159494891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_85
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 242
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e015f698ac992110800000000000000
+      internalID: 1236691820590993635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_86
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 236
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd48a54f0a878fd0800000000000000
+      internalID: -2339749683197882930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_87
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 253
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f555ee3c3434c6a0800000000000000
+      internalID: -6429956934620326414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_88
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 246
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382314014232b2050800000000000000
+      internalID: 5776749584831296131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_89
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 246
+        width: 51
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39581ae4a44f8610800000000000000
+      internalID: 1625593465596827962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_90
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 240
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96b2952fc1fa2870800000000000000
+      internalID: 8658999105564096157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_91
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 240
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ade66500006cf40800000000000000
+      internalID: 5748281975835122241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_92
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 234
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1b66675c6ad66d0800000000000000
+      internalID: -2995554810106301979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_93
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 238
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac3e2dfd64b7dc70800000000000000
+      internalID: 8995857165187955882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_94
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 238
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beba337f65af514e0800000000000000
+      internalID: -2011426407129568277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_95
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 238
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d145936a8d77370800000000000000
+      internalID: 8320357045028265283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_96
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 193
+        width: 52
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09900c40533a647b0800000000000000
+      internalID: -5240321668290705008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_97
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 196
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66cf1a6e534844a0800000000000000
+      internalID: -6608958380379748756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_98
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 215
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8ea5078e03d99c0800000000000000
+      internalID: -3918922325866911510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_99
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 201
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9209dffe890863a0800000000000000
+      internalID: -6672072338166971748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_100
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 195
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e91df65f81f0a90800000000000000
+      internalID: -7345625024795926989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_101
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 201
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2426596b8d37a0f20800000000000000
+      internalID: 3389649044163093058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_102
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 201
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9336fdf8e5eb94090800000000000000
+      internalID: -8049693545598065863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_103
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 204
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16facf2e4f53ab950800000000000000
+      internalID: 6465539540940271457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_104
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 215
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc8509a93af60a80800000000000000
+      internalID: -8500832121059439406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_105
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 204
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae81fce4f26d6cf0800000000000000
+      internalID: -257440799603454302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_106
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 218
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15bfc5082a81b000800000000000000
+      internalID: 49972975378609438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_107
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 198
+        width: 52
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1caecd1b61128240800000000000000
+      internalID: 4792412105234885659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_108
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 222
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc988b45b0b4d0bb0800000000000000
+      internalID: -4968232301881685556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_109
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 199
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc0f5a8c5d699590800000000000000
+      internalID: -7666976646395654992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_110
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 218
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a75d8cf958e69350800000000000000
+      internalID: 6023257024841471905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_111
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 204
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ae3cd4db9748860800000000000000
+      internalID: 7531278330830776854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_112
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 198
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994a01b1b515c5750800000000000000
+      internalID: 6294995830895060121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_113
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 191
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9ce9d37b20ba0c0800000000000000
+      internalID: -4563550811373778483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_114
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 201
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de4626f1e5c379a0800000000000000
+      internalID: -6236423484689985839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_115
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 195
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b9192e7a7a49b00800000000000000
+      internalID: 834476170472954755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_116
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 212
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306f7a60c244710d0800000000000000
+      internalID: -3452215633475275261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_117
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 201
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7494b6a28582f2810800000000000000
+      internalID: 1742655939949578567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_118
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 193
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea9e5453aab21910800000000000000
+      internalID: 1806711611186911968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_119
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 201
+        width: 50
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d581912a5f5f721f0800000000000000
+      internalID: -1069615951141857187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_120
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 213
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182c7365592efdb20800000000000000
+      internalID: 3161494594461876865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_121
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 198
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a9b4f455980f6c0800000000000000
+      internalID: -4111635460293682630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_122
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 198
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f368eebea0c0ff0800000000000000
+      internalID: -68667885882032381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_123
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 198
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07105f109dd2457a0800000000000000
+      internalID: -6389431561267904144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_124
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 198
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb71789dd9d3e1630800000000000000
+      internalID: 3899622075518097339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_125
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 196
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cebfecc3141d750800000000000000
+      internalID: 6327910680858717312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_126
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 193
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a1f80a447f49680800000000000000
+      internalID: -8749096301950461335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_127
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 201
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf8d1e84a0f298b0800000000000000
+      internalID: -5146786834581450807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_128
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 191
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab7e85c37869e160800000000000000
+      internalID: 7055285137697569702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_129
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 196
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d56d0988676d34c0800000000000000
+      internalID: -4306171970022709800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_130
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 196
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ec84d0b73b552e0800000000000000
+      internalID: -2137605107032207844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_131
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b9c0240caaba110800000000000000
+      internalID: 1273299062380862274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_132
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 159
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65e6609f54195b70800000000000000
+      internalID: 8888157740269495661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_133
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8de41ab7dfd56e0800000000000000
+      internalID: -1847041564722931460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_134
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 159
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c29a02203bd1f00800000000000000
+      internalID: 1089223506612792377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_135
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 173
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179b4fdbf0aa72630800000000000000
+      internalID: 3902274586727987569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_136
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 159
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e0aca925d98f920800000000000000
+      internalID: 3024340127889100432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_137
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 177
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea2cf87f29338df0800000000000000
+      internalID: -179236684108649759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_138
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 159
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf13e5c553224560800000000000000
+      internalID: 7296433197592813533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_139
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d3be6e1713531b0800000000000000
+      internalID: -5677577389955400427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_140
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 176
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0415c2a4c736e10800000000000000
+      internalID: 2189730501845139700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_141
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 163
+        width: 63
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e4eb01da1f97890800000000000000
+      internalID: -7459665582149972394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_142
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 177
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e008e10d5637a3890800000000000000
+      internalID: -7477537350174736370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_143
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 179
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fbd2353c59e5910800000000000000
+      internalID: 1828063164905668470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_144
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 163
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f611b0d0762b40e40800000000000000
+      internalID: 5621814390535426415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_145
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 157
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6b2db4ef12925f0800000000000000
+      internalID: -781055684294560073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_146
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 163
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daada85fa7177cd30800000000000000
+      internalID: 4451651529598491309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_147
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604c668869aa2d430800000000000000
+      internalID: 3806292198591742982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_148
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 163
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e9ee1a3cf028240800000000000000
+      internalID: 4792410286385438313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_149
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b744a6ed61301e30800000000000000
+      internalID: 4472128778069624753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_150
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 163
+        width: 41
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9981d00ee101a1860800000000000000
+      internalID: 7501325854133000345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_151
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 175
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c900de8247a9f20800000000000000
+      internalID: 3430181785319808032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_152
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 181
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf12aec61e102a6d0800000000000000
+      internalID: -2980817935659294213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_153
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 157
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f383fc90f04701dd0800000000000000
+      internalID: -2517384583762200513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_154
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 154
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24589e908e5e6fd50800000000000000
+      internalID: 6770851874559591746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_155
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 159
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e49d9164246016d0800000000000000
+      internalID: -3021805242546285336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_156
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 153
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b3c0a4427f3c330800000000000000
+      internalID: 3730096651626101508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_157
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 159
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b772eb4af8de4f0800000000000000
+      internalID: -797823621247042769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_158
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 152
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39896a61603b25b20800000000000000
+      internalID: 3121754330452367507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_159
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 159
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1174fd995275580800000000000000
+      internalID: -8838554400885108236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_160
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 153
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36937dbca31563550800000000000000
+      internalID: 6140184454936082787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_161
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 159
+        width: 41
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f111dbc30c214900800000000000000
+      internalID: 666862614643544565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_162
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 171
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c774c1eef7ef58ba0800000000000000
+      internalID: -6087179495912224900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_163
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 158
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8ac551f071bf160800000000000000
+      internalID: 7060262194383726842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_164
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 151
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3be52a0a4700b30800000000000000
+      internalID: 4251526281505452978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_165
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 155
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1051d71dda3ae40800000000000000
+      internalID: 5666563871420514745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_166
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 128
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff560c3a319f5d9f0800000000000000
+      internalID: -444175125479135745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_167
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 117
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0acd6395eb3a45f0800000000000000
+      internalID: -771738528933623281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_168
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 132
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ba2ccf5ac1d7310800000000000000
+      internalID: 1404310158045260653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_169
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 111
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999ac9c728dd060c0800000000000000
+      internalID: -4584420868157036135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_170
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 117
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277d9b633416ed990800000000000000
+      internalID: -7359337799767959694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_171
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 117
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8351c8085ebbaf00800000000000000
+      internalID: 1129205416899728266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_172
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 112
+        width: 58
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a08df3298359b270800000000000000
+      internalID: 8266730439494697123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_173
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 129
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbadcca2d7d87bc0800000000000000
+      internalID: -3785038186962637875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_174
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 131
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96cd2a9d01f1dec0800000000000000
+      internalID: -3543786391040309602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_175
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 117
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7732b50bb316e05a0800000000000000
+      internalID: -6553193498787765385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_176
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 117
+        width: 70
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4445a80c8719050800000000000000
+      internalID: 5805554163007112371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_177
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 129
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61bcdb899ab8b2c0800000000000000
+      internalID: -4415574265997512338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_178
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 131
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f2643fbae852980800000000000000
+      internalID: -8564282247203115154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_179
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 116
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e22cd1c748d16b0800000000000000
+      internalID: -5323953515871981981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_180
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 111
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f969558e8d39d40800000000000000
+      internalID: 5590050054876864379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_181
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 131
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb1457c34bb3fba0800000000000000
+      internalID: -6056291174101804033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_182
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 117
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6f805295ff4b120800000000000000
+      internalID: 2428846857398056625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_183
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 115
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf71b98b6b69bb20800000000000000
+      internalID: 3150667523938156482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_184
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 121
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0108f3e2e27676900800000000000000
+      internalID: 677623716984619024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_185
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 119
+        width: 55
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f6044f20fc64790800000000000000
+      internalID: -7546116514017939620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_186
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 121
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2771ced4b59355b00800000000000000
+      internalID: 816621971749738354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_187
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 121
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a363d0ea501d2370800000000000000
+      internalID: 8299307670818743200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_188
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 121
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26a8bd81bef8b4e0800000000000000
+      internalID: -1965541198806866386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_189
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 115
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d24b97c10fc8f730800000000000000
+      internalID: 4033201072861037265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_190
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 113
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d459bf9f09305d0800000000000000
+      internalID: -3097472715358646983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_191
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 113
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f808a7a3906eb870800000000000000
+      internalID: 8700497717415643382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_192
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 119
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79931aa1876e294b0800000000000000
+      internalID: -5435028396765529705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_193
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 113
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f8d07bd35941910800000000000000
+      internalID: 1807233442779074388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_194
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 109
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecec489ca7eb85e0800000000000000
+      internalID: -1906175288785703698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_195
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 109
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848a11df3ee1e1f10800000000000000
+      internalID: 2242263629029288008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_196
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 109
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53df16f49ffe8afb0800000000000000
+      internalID: -4636191962320208587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_197
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 76
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff369f0aef313b790800000000000000
+      internalID: -7515641368807906305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_198
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 69
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b81d7fd563dc6c70800000000000000
+      internalID: 8965773392682490035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_199
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 90
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc31ffbaa64a8b20800000000000000
+      internalID: 3137397789595614429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_200
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 69
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9a1206072052270800000000000000
+      internalID: 8224982976134490530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_201
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 71
+        width: 70
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a11cbcb0f47c93e0800000000000000
+      internalID: -2045631553425632861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_202
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 89
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536d4c719a4404c20800000000000000
+      internalID: 3188624029217248821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_203
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 92
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6078501336b694b0800000000000000
+      internalID: -5433955569942106006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_204
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 90
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adef2ec0851feacf0800000000000000
+      internalID: -238988369728438566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_205
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 76
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4eec00dac4785e0800000000000000
+      internalID: -1907471611241503495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_206
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 70
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83cf61b290fafe10800000000000000
+      internalID: 2232361078148285326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_207
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 79
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ceec0e790ddc360800000000000000
+      internalID: 7191633530710846609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_208
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 72
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563e16d86f92c0fc0800000000000000
+      internalID: -3527398269227244699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_209
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 93
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffdc558ce809fc80800000000000000
+      internalID: -8288583827255926799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_210
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 72
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f2a068999284310800000000000000
+      internalID: 1389406224399347581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_211
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 79
+        width: 54
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cbe5d2158f00650800000000000000
+      internalID: 6197226114799025213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_212
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 76
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4068a0734857e50800000000000000
+      internalID: 6806491783774995674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_213
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 79
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aada169caa346810800000000000000
+      internalID: 1757594267508464296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_214
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 71
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfad2be4dfc59150800000000000000
+      internalID: 5878833401987706841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_215
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 73
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dd7bc2d3bd2d210800000000000000
+      internalID: 1356387493581675829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_216
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 68
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edeca948b1e91bd0800000000000000
+      internalID: -2658845923359265312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_217
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 68
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19facaa1e4d333ad0800000000000000
+      internalID: -2723765943964749935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_218
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 56
+        width: 369
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37588829aeff9ec4482338c7fac621a5
+      internalID: 2055775958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_219
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 336
+        width: 463
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be7d7bca346243b468046e866e98a42c
+      internalID: 396387476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bijanHint2_220
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 48
+        width: 373
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6deb9dbfe5e98f4599c14160b4d397a
+      internalID: -1216546628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cd78a1026a88a5b4e9b8f21caf11cc12
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bijanHint2_0: 8727621955657660181
+      bijanHint2_1: -2174139542353547906
+      bijanHint2_10: 4135018403719979411
+      bijanHint2_100: -7345625024795926989
+      bijanHint2_101: 3389649044163093058
+      bijanHint2_102: -8049693545598065863
+      bijanHint2_103: 6465539540940271457
+      bijanHint2_104: -8500832121059439406
+      bijanHint2_105: -257440799603454302
+      bijanHint2_106: 49972975378609438
+      bijanHint2_107: 4792412105234885659
+      bijanHint2_108: -4968232301881685556
+      bijanHint2_109: -7666976646395654992
+      bijanHint2_11: -6558650754972692363
+      bijanHint2_110: 6023257024841471905
+      bijanHint2_111: 7531278330830776854
+      bijanHint2_112: 6294995830895060121
+      bijanHint2_113: -4563550811373778483
+      bijanHint2_114: -6236423484689985839
+      bijanHint2_115: 834476170472954755
+      bijanHint2_116: -3452215633475275261
+      bijanHint2_117: 1742655939949578567
+      bijanHint2_118: 1806711611186911968
+      bijanHint2_119: -1069615951141857187
+      bijanHint2_12: 6435365755765164354
+      bijanHint2_120: 3161494594461876865
+      bijanHint2_121: -4111635460293682630
+      bijanHint2_122: -68667885882032381
+      bijanHint2_123: -6389431561267904144
+      bijanHint2_124: 3899622075518097339
+      bijanHint2_125: 6327910680858717312
+      bijanHint2_126: -8749096301950461335
+      bijanHint2_127: -5146786834581450807
+      bijanHint2_128: 7055285137697569702
+      bijanHint2_129: -4306171970022709800
+      bijanHint2_13: -383224912430769541
+      bijanHint2_130: -2137605107032207844
+      bijanHint2_131: 1273299062380862274
+      bijanHint2_132: 8888157740269495661
+      bijanHint2_133: -1847041564722931460
+      bijanHint2_134: 1089223506612792377
+      bijanHint2_135: 3902274586727987569
+      bijanHint2_136: 3024340127889100432
+      bijanHint2_137: -179236684108649759
+      bijanHint2_138: 7296433197592813533
+      bijanHint2_139: -5677577389955400427
+      bijanHint2_14: 2414803784312634489
+      bijanHint2_140: 2189730501845139700
+      bijanHint2_141: -7459665582149972394
+      bijanHint2_142: -7477537350174736370
+      bijanHint2_143: 1828063164905668470
+      bijanHint2_144: 5621814390535426415
+      bijanHint2_145: -781055684294560073
+      bijanHint2_146: 4451651529598491309
+      bijanHint2_147: 3806292198591742982
+      bijanHint2_148: 4792410286385438313
+      bijanHint2_149: 4472128778069624753
+      bijanHint2_15: 6797789876000128809
+      bijanHint2_150: 7501325854133000345
+      bijanHint2_151: 3430181785319808032
+      bijanHint2_152: -2980817935659294213
+      bijanHint2_153: -2517384583762200513
+      bijanHint2_154: 6770851874559591746
+      bijanHint2_155: -3021805242546285336
+      bijanHint2_156: 3730096651626101508
+      bijanHint2_157: -797823621247042769
+      bijanHint2_158: 3121754330452367507
+      bijanHint2_159: -8838554400885108236
+      bijanHint2_16: -5455133297740692735
+      bijanHint2_160: 6140184454936082787
+      bijanHint2_161: 666862614643544565
+      bijanHint2_162: -6087179495912224900
+      bijanHint2_163: 7060262194383726842
+      bijanHint2_164: 4251526281505452978
+      bijanHint2_165: 5666563871420514745
+      bijanHint2_166: -444175125479135745
+      bijanHint2_167: -771738528933623281
+      bijanHint2_168: 1404310158045260653
+      bijanHint2_169: -4584420868157036135
+      bijanHint2_17: 7622438130263399652
+      bijanHint2_170: -7359337799767959694
+      bijanHint2_171: 1129205416899728266
+      bijanHint2_172: 8266730439494697123
+      bijanHint2_173: -3785038186962637875
+      bijanHint2_174: -3543786391040309602
+      bijanHint2_175: -6553193498787765385
+      bijanHint2_176: 5805554163007112371
+      bijanHint2_177: -4415574265997512338
+      bijanHint2_178: -8564282247203115154
+      bijanHint2_179: -5323953515871981981
+      bijanHint2_18: -8187358045097428925
+      bijanHint2_180: 5590050054876864379
+      bijanHint2_181: -6056291174101804033
+      bijanHint2_182: 2428846857398056625
+      bijanHint2_183: 3150667523938156482
+      bijanHint2_184: 677623716984619024
+      bijanHint2_185: -7546116514017939620
+      bijanHint2_186: 816621971749738354
+      bijanHint2_187: 8299307670818743200
+      bijanHint2_188: -1965541198806866386
+      bijanHint2_189: 4033201072861037265
+      bijanHint2_19: -1020071659258874979
+      bijanHint2_190: -3097472715358646983
+      bijanHint2_191: 8700497717415643382
+      bijanHint2_192: -5435028396765529705
+      bijanHint2_193: 1807233442779074388
+      bijanHint2_194: -1906175288785703698
+      bijanHint2_195: 2242263629029288008
+      bijanHint2_196: -4636191962320208587
+      bijanHint2_197: -7515641368807906305
+      bijanHint2_198: 8965773392682490035
+      bijanHint2_199: 3137397789595614429
+      bijanHint2_2: -7581699908939426830
+      bijanHint2_20: -2094129062037504297
+      bijanHint2_200: 8224982976134490530
+      bijanHint2_201: -2045631553425632861
+      bijanHint2_202: 3188624029217248821
+      bijanHint2_203: -5433955569942106006
+      bijanHint2_204: -238988369728438566
+      bijanHint2_205: -1907471611241503495
+      bijanHint2_206: 2232361078148285326
+      bijanHint2_207: 7191633530710846609
+      bijanHint2_208: -3527398269227244699
+      bijanHint2_209: -8288583827255926799
+      bijanHint2_21: -4516590827842185964
+      bijanHint2_210: 1389406224399347581
+      bijanHint2_211: 6197226114799025213
+      bijanHint2_212: 6806491783774995674
+      bijanHint2_213: 1757594267508464296
+      bijanHint2_214: 5878833401987706841
+      bijanHint2_215: 1356387493581675829
+      bijanHint2_216: -2658845923359265312
+      bijanHint2_217: -2723765943964749935
+      bijanHint2_218: 2055775958
+      bijanHint2_219: 396387476
+      bijanHint2_22: 8513094742359300421
+      bijanHint2_220: -1216546628
+      bijanHint2_23: 7891899699563610258
+      bijanHint2_24: -194967002659516050
+      bijanHint2_25: 2881439959084252328
+      bijanHint2_26: -5542718457739573955
+      bijanHint2_27: 7685307350183686659
+      bijanHint2_28: -2855301129037064735
+      bijanHint2_29: 7506719312353503346
+      bijanHint2_3: -4787496911368307102
+      bijanHint2_30: -7584036456451984605
+      bijanHint2_31: -5896084658926429363
+      bijanHint2_32: -6855238224390005340
+      bijanHint2_33: 4512848223808837569
+      bijanHint2_34: 3738602007513782280
+      bijanHint2_35: -1079036016862705463
+      bijanHint2_36: 1693726981338971192
+      bijanHint2_37: 948397529162299551
+      bijanHint2_38: 5390954081769442087
+      bijanHint2_39: 4241379828058805291
+      bijanHint2_4: 6187132524476120727
+      bijanHint2_40: 525452504626108440
+      bijanHint2_41: -146487085237813683
+      bijanHint2_42: -2430776778387495449
+      bijanHint2_43: 6787703429409870891
+      bijanHint2_44: -4617150670352299881
+      bijanHint2_45: -6530607530969855022
+      bijanHint2_46: 7177367259452796154
+      bijanHint2_47: -3684892925952890513
+      bijanHint2_48: -7910219969052121568
+      bijanHint2_49: -194400300626974006
+      bijanHint2_5: -6762595929675173958
+      bijanHint2_50: 9065909749556414936
+      bijanHint2_51: -8955388050447010084
+      bijanHint2_52: -2450421015285833066
+      bijanHint2_53: 6738062468582375583
+      bijanHint2_54: 3068892000823029496
+      bijanHint2_55: 7712158387222999744
+      bijanHint2_56: -8336402878148070964
+      bijanHint2_57: -8178201117829135715
+      bijanHint2_58: -1276523037060607232
+      bijanHint2_59: -5752188804488559380
+      bijanHint2_6: -5246587059139426030
+      bijanHint2_60: -5426488635353933447
+      bijanHint2_61: -1990606781407015101
+      bijanHint2_62: -163013555308871033
+      bijanHint2_63: -7423962516097421111
+      bijanHint2_64: -3984125717279079363
+      bijanHint2_65: 5074969942990781872
+      bijanHint2_66: -8702727523793687423
+      bijanHint2_67: 7413449077320050599
+      bijanHint2_68: 5822797943308327856
+      bijanHint2_69: 3963573356394561517
+      bijanHint2_7: -5224897818071791709
+      bijanHint2_70: 1312657521007499420
+      bijanHint2_71: 2441539282622908525
+      bijanHint2_72: -6774725323640098122
+      bijanHint2_73: -4135922514578564971
+      bijanHint2_74: 662660133876153670
+      bijanHint2_75: 7787293540620257733
+      bijanHint2_76: -2209543383210848810
+      bijanHint2_77: 420817579002912976
+      bijanHint2_78: -1662124430208459420
+      bijanHint2_79: -5526779226456099186
+      bijanHint2_8: 5227249294512460207
+      bijanHint2_80: 2974418487127380956
+      bijanHint2_81: 3349094724085567266
+      bijanHint2_82: -2366972123425108100
+      bijanHint2_83: 5065317219375736970
+      bijanHint2_84: -6860652242159494891
+      bijanHint2_85: 1236691820590993635
+      bijanHint2_86: -2339749683197882930
+      bijanHint2_87: -6429956934620326414
+      bijanHint2_88: 5776749584831296131
+      bijanHint2_89: 1625593465596827962
+      bijanHint2_9: -5752523455588939434
+      bijanHint2_90: 8658999105564096157
+      bijanHint2_91: 5748281975835122241
+      bijanHint2_92: -2995554810106301979
+      bijanHint2_93: 8995857165187955882
+      bijanHint2_94: -2011426407129568277
+      bijanHint2_95: 8320357045028265283
+      bijanHint2_96: -5240321668290705008
+      bijanHint2_97: -6608958380379748756
+      bijanHint2_98: -3918922325866911510
+      bijanHint2_99: -6672072338166971748
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
