@@ -1,433 +1,344 @@
 using UnityEngine;
-
 using UnityEngine.Networking;
-
 using UnityEngine.UI;
-
 using System.Collections;
-
 using System.Collections.Generic;
-
 using TMPro;
-
 using System.Text.RegularExpressions; // برای حذف تگ‌های HTML
-
 
 
 public class KingBossController : MonoBehaviour
 
 {
+    private string apiKey = "tpsg-69bSPhQjGp2CURHQgEeJrkdBXxLbMtg";
 
-private string apiKey = "tpsg-69bSPhQjGp2CURHQgEeJrkdBXxLbMtg";
 
+    [Header("--- API Settings ---")] public string modelName = "gpt-4o-mini";
 
-[Header("--- API Settings ---")]
 
-public string modelName = "gpt-4o-mini";
+    [Header("--- King Persona ---")] [Tooltip("متن پرسونای پادشاه را اینجا پیست کنید")] [TextArea(10, 25)]
+    public string systemPersona; // اینجا خالی است تا از اینسپکتور پر شود
 
 
+    [Header("--- Boss Stats ---")] [Range(0, 100)]
+    public int currentEgo = 100;
 
-[Header("--- King Persona ---")]
+    public bool isGameFinished = false;
 
-[Tooltip("متن پرسونای پادشاه را اینجا پیست کنید")]
 
-[TextArea(10, 25)]
+    [Header("--- UI References ---")] public TMP_InputField inputField;
 
-public string systemPersona; // اینجا خالی است تا از اینسپکتور پر شود
+    public TMP_Text outputText;
 
+    public Button sendButton;
 
+    public TMP_Text buttonText;
 
-[Header("--- Boss Stats ---")]
+    public Slider egoSlider;
 
-[Range(0, 100)] public int currentEgo = 100;
+    public GameObject winPanel;
 
-public bool isGameFinished = false;
 
+    [Header("--- Settings ---")] public float cooldownTime = 4f;
 
+    private float currentCooldown = 0f;
 
-[Header("--- UI References ---")]
 
-public TMP_InputField inputField;
+    private void Start()
 
-public TMP_Text outputText;
+    {
+        currentEgo = 100;
 
-public Button sendButton;
+        isGameFinished = false;
 
-public TMP_Text buttonText;
 
-public Slider egoSlider;
+        if (string.IsNullOrEmpty(systemPersona))
+            Debug.LogWarning("WARNING: King Persona is EMPTY! Please paste the prompt in the Inspector.");
 
-public GameObject winPanel;
 
+        if (egoSlider)
 
+        {
+            egoSlider.minValue = 0;
 
-[Header("--- Settings ---")]
+            egoSlider.maxValue = 100;
 
-public float cooldownTime = 4f;
+            egoSlider.value = 100;
 
-private float currentCooldown = 0f;
+            var fill = egoSlider.fillRect.GetComponent<Image>();
 
+            if (fill) fill.color = Color.red;
+        }
 
 
-void Start()
+        if (winPanel) winPanel.SetActive(false);
+    }
 
-{
 
-currentEgo = 100;
+    private void Update()
 
-isGameFinished = false;
+    {
+        if (isGameFinished) return;
 
 
+        if (currentCooldown > 0)
 
-if (string.IsNullOrEmpty(systemPersona))
+        {
+            currentCooldown -= Time.deltaTime;
 
-{
+            if (sendButton) sendButton.interactable = false;
 
-Debug.LogWarning("WARNING: King Persona is EMPTY! Please paste the prompt in the Inspector.");
+            if (buttonText) buttonText.text = $"{Mathf.Ceil(currentCooldown)}";
+        }
 
-}
+        else if (sendButton && !sendButton.interactable)
 
+        {
+            sendButton.interactable = true;
 
+            if (buttonText) buttonText.text = "Attack";
+        }
+    }
 
-if (egoSlider)
 
-{
+    public void OnSendButtonClick()
 
-egoSlider.minValue = 0;
+    {
+        if (string.IsNullOrEmpty(inputField.text) || isGameFinished) return;
 
-egoSlider.maxValue = 100;
+        StartCoroutine(ProcessRequest(inputField.text));
 
-egoSlider.value = 100;
+        inputField.text = "";
+    }
 
-var fill = egoSlider.fillRect.GetComponent<Image>();
 
-if (fill) fill.color = Color.red;
+    private IEnumerator ProcessRequest(string prompt)
 
-}
+    {
+        currentCooldown = cooldownTime;
 
-
-
-if (winPanel) winPanel.SetActive(false);
-
-}
-
-
-
-void Update()
-
-{
-
-if (isGameFinished) return;
-
-
-
-if (currentCooldown > 0)
-
-{
-
-currentCooldown -= Time.deltaTime;
-
-if (sendButton) sendButton.interactable = false;
-
-if (buttonText) buttonText.text = $"{Mathf.Ceil(currentCooldown)}";
-
-}
-
-else if (sendButton && !sendButton.interactable)
-
-{
-
-sendButton.interactable = true;
-
-if (buttonText) buttonText.text = "Attack";
-
-}
-
-}
-
-
-
-public void OnSendButtonClick()
-
-{
-
-if (string.IsNullOrEmpty(inputField.text) || isGameFinished) return;
-
-StartCoroutine(ProcessRequest(inputField.text));
-
-inputField.text = "";
-
-}
-
-
-
-IEnumerator ProcessRequest(string prompt)
-
-{
-
-currentCooldown = cooldownTime;
-
-if (outputText) outputText.text = "...";
-
+        if (outputText) outputText.text = "...";
 
 
 // ارسال پرسونای اینسپکتور + وضعیت فعلی
 
-string promptWithContext = $"[CURRENT_EGO: {currentEgo}]\n\nPlayer Attacks: {prompt}";
+        var promptWithContext = $"[CURRENT_EGO: {currentEgo}]\n\nPlayer Attacks: {prompt}";
 
 
+        var url = "https://api.metisai.ir/openai/v1/chat/completions";
 
-string url = "https://api.metisai.ir/openai/v1/chat/completions";
-
-string jsonPayload = GetJsonPayload(promptWithContext);
-
+        var jsonPayload = GetJsonPayload(promptWithContext);
 
 
-using (UnityWebRequest req = new UnityWebRequest(url, "POST"))
+        using (var req = new UnityWebRequest(url, "POST"))
 
-{
+        {
+            var body = System.Text.Encoding.UTF8.GetBytes(jsonPayload);
 
-byte[] body = System.Text.Encoding.UTF8.GetBytes(jsonPayload);
+            req.uploadHandler = new UploadHandlerRaw(body);
 
-req.uploadHandler = new UploadHandlerRaw(body);
+            req.downloadHandler = new DownloadHandlerBuffer();
 
-req.downloadHandler = new DownloadHandlerBuffer();
-
-req.certificateHandler = new BossBypassCertificateHandler();
-
-
-req.SetRequestHeader("Content-Type", "application/json");
-
-req.SetRequestHeader("Authorization", "Bearer " + apiKey.Trim());
+            req.certificateHandler = new BossBypassCertificateHandler();
 
 
+            req.SetRequestHeader("Content-Type", "application/json");
 
-yield return req.SendWebRequest();
-
-
-
-if (req.result == UnityWebRequest.Result.Success)
-
-{
-
-HandleResponse(req.downloadHandler.text);
-
-}
-
-else
-
-{
-
-Debug.LogError("Network Error: " + req.error);
-
-if (outputText) outputText.text = "Error connecting.";
-
-}
-
-}
-
-}
+            req.SetRequestHeader("Authorization", "Bearer " + apiKey.Trim());
 
 
+            yield return req.SendWebRequest();
 
-private void HandleResponse(string rawJson)
 
-{
+            if (req.result == UnityWebRequest.Result.Success)
 
-try
+            {
+                HandleResponse(req.downloadHandler.text);
+            }
 
-{
+            else
 
+            {
+                Debug.LogError("Network Error: " + req.error);
+
+                if (outputText) outputText.text = "Error connecting.";
+            }
+        }
+    }
+
+
+    private void HandleResponse(string rawJson)
+
+    {
+        try
+
+        {
 // 1. استخراج JSON خالص (حذف متون اضافه قبل و بعد)
 
-string cleanJson = rawJson;
+            var cleanJson = rawJson;
 
-int startIndex = rawJson.IndexOf('{');
+            var startIndex = rawJson.IndexOf('{');
 
-int endIndex = rawJson.LastIndexOf('}');
+            var endIndex = rawJson.LastIndexOf('}');
 
 
-
-if (startIndex != -1 && endIndex != -1)
-
-{
-
-cleanJson = rawJson.Substring(startIndex, endIndex - startIndex + 1);
-
-}
-
+            if (startIndex != -1 && endIndex != -1)
+                cleanJson = rawJson.Substring(startIndex, endIndex - startIndex + 1);
 
 
 // 2. پارس کردن پاسخ سرور
 
-MetisResponse response = JsonUtility.FromJson<MetisResponse>(cleanJson);
+            var response = JsonUtility.FromJson<MetisResponse>(cleanJson);
 
-if (response == null || response.choices == null || response.choices.Length == 0) return;
+            if (response == null || response.choices == null || response.choices.Length == 0) return;
 
 
-
-string content = response.choices[0].message.content;
-
+            var content = response.choices[0].message.content;
 
 
 // 3. تمیزکاری محتوای داخلی (اگر هوش مصنوعی دوباره JSON را داخل متن گذاشته بود)
 
-if (content.Contains("{"))
+            if (content.Contains("{"))
 
-{
+            {
+                var first = content.IndexOf('{');
 
-int first = content.IndexOf('{');
+                var last = content.LastIndexOf('}');
 
-int last = content.LastIndexOf('}');
+                if (first != -1 && last != -1)
 
-if (first != -1 && last != -1)
-
-content = content.Substring(first, last - first + 1);
-
-}
+                    content = content.Substring(first, last - first + 1);
+            }
 
 
-
-BossResponseData data = JsonUtility.FromJson<BossResponseData>(content);
-
+            var data = JsonUtility.FromJson<BossResponseData>(content);
 
 
-if (data == null)
+            if (data == null)
 
-{
+            {
+                Debug.LogError("JSON Data is null via JsonUtility. Raw content: " + content);
 
-Debug.LogError("JSON Data is null via JsonUtility. Raw content: " + content);
-
-return;
-
-}
-
+                return;
+            }
 
 
 // 4. نمایش دیالوگ (حذف تگ‌های رنگی احتمالی با Regex)
 
-string cleanDialogue = Regex.Replace(data.dialogue, "<.*?>", string.Empty);
+            var cleanDialogue = Regex.Replace(data.dialogue, "<.*?>", string.Empty);
 
-if (outputText) outputText.text = cleanDialogue;
-
+            if (outputText) outputText.text = cleanDialogue;
 
 
 // 5. آپدیت وضعیت
 
-currentEgo = data.ego;
+            currentEgo = data.ego;
 
-if (egoSlider) egoSlider.value = currentEgo;
+            if (egoSlider) egoSlider.value = currentEgo;
 
 
-
-Debug.Log($"Logic: {data.reasoning} | Ego: {currentEgo}");
-
+            Debug.Log($"Logic: {data.reasoning} | Ego: {currentEgo}");
 
 
 // 6. شرط پایان
 
-if (data.is_defeated || currentEgo <= 0)
+            if (data.is_defeated || currentEgo <= 0) OnKingDefeated();
+        }
 
-{
+        catch (System.Exception e)
 
-OnKingDefeated();
-
-}
-
-}
-
-catch (System.Exception e)
-
-{
-
-Debug.LogError($"Parse Error: {e.Message}");
-
-}
-
-}
+        {
+            Debug.LogError($"Parse Error: {e.Message}");
+        }
+    }
 
 
+    private void OnKingDefeated()
 
-private void OnKingDefeated()
+    {
+        Debug.Log("VICTORY!");
 
-{
+        isGameFinished = true;
 
-Debug.Log("VICTORY!");
+        if (winPanel) winPanel.SetActive(true);
 
-isGameFinished = true;
+        if (inputField) inputField.interactable = false;
 
-if (winPanel) winPanel.SetActive(true);
-
-if (inputField) inputField.interactable = false;
-
-if (sendButton) sendButton.gameObject.SetActive(false);
-
-}
+        if (sendButton) sendButton.gameObject.SetActive(false);
+    }
 
 
+    private string GetJsonPayload(string userMessage)
 
-private string GetJsonPayload(string userMessage)
+    {
+        var payload = new RequestPayload();
 
-{
+        payload.model = modelName;
 
-RequestPayload payload = new RequestPayload();
+        payload.temperature = 1f;
 
-payload.model = modelName;
+        payload.messages = new List<MessageData>
 
-payload.temperature = 1f;
+        {
+            new() { role = "system", content = systemPersona }, // استفاده از متغیر اینسپکتور
 
-payload.messages = new List<MessageData>
+            new() { role = "user", content = userMessage }
+        };
 
-{
-
-new MessageData { role = "system", content = systemPersona }, // استفاده از متغیر اینسپکتور
-
-new MessageData { role = "user", content = userMessage }
-
-};
-
-return JsonUtility.ToJson(payload);
-
-}
-
+        return JsonUtility.ToJson(payload);
+    }
 
 
 // --- Data Classes ---
 
-[System.Serializable]
+    [System.Serializable]
+    public class BossResponseData
 
-public class BossResponseData
+    {
+        public string reasoning;
 
-{
+        public string dialogue;
 
-public string reasoning;
+        public int ego;
 
-public string dialogue;
+        public bool is_defeated;
+    }
 
-public int ego;
 
-public bool is_defeated;
+    [System.Serializable]
+    private class RequestPayload
+    {
+        public string model;
+        public float temperature;
+        public List<MessageData> messages;
+    }
 
+    [System.Serializable]
+    private class MessageData
+    {
+        public string role;
+        public string content;
+    }
+
+    [System.Serializable]
+    private class MetisResponse
+    {
+        public Choice[] choices;
+    }
+
+    [System.Serializable]
+    private class Choice
+    {
+        public MessageData message;
+    }
 }
-
-
-
-[System.Serializable] class RequestPayload { public string model; public float temperature; public List<MessageData> messages; }
-
-[System.Serializable] class MessageData { public string role; public string content; }
-
-[System.Serializable] class MetisResponse { public Choice[] choices; }
-
-[System.Serializable] class Choice { public MessageData message; }
-
-}
-
 
 
 public class BossBypassCertificateHandler : CertificateHandler
 
 {
-
-protected override bool ValidateCertificate(byte[] certificateData) => true;
-
+    protected override bool ValidateCertificate(byte[] certificateData)
+    {
+        return true;
+    }
 }
