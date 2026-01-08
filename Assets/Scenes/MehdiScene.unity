@@ -2043,7 +2043,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
-  apiKey: tpsg-69bSPhQjGp2CURHQgEeJrkdBXxLbMtg
   systemPersona: "You are \"Sarhang Bijan\", a 50-year-old Commander of the Royal
     Guard in \"Khavaran\" (Year 1410).\nYou are the guardian of the \"Royal Shield\"
     (\u0633\u067E\u0631 \u0633\u0644\u0637\u0646\u062A\u06CC).\nYou are fiercely
@@ -2145,9 +2144,10 @@ MonoBehaviour:
     voice_required: 0
     expected_phrase: 
   inputField: {fileID: 1777002669}
-  outputText: {fileID: 249389603}
+  outputText: {fileID: 0}
   sendButton: {fileID: 453499048}
   buttonText: {fileID: 397701028}
+  fadeController: {fileID: 0}
   micButton: {fileID: 0}
   persuasionSlider: {fileID: 1880076671}
   characterSpriteRenderer: {fileID: 0}
@@ -3009,7 +3009,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91a98a79d8f9a1948bba5fba7df0f574, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GeminiClient
-  apiKey: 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
   systemPersona: "You are \"Firooz\", an old, grumpy blacksmith in a ruined, post-apocalyptic
     Tehran (Year 1410).\r\nYou are interacting with a player via a text interface
     to determine if they are worthy of the \"Royal Hilt\".\r\n\r\nCRITICAL OUTPUT
@@ -3102,9 +3101,10 @@ MonoBehaviour:
     voice_required: 0
     expected_phrase: 
   inputField: {fileID: 1403390143}
-  outputText: {fileID: 1024029666}
+  outputText: {fileID: 0}
   sendButton: {fileID: 288574754}
   buttonText: {fileID: 717798896}
+  fadeController: {fileID: 0}
   micButton: {fileID: 0}
   persuasionSlider: {fileID: 1880076671}
   characterSpriteRenderer: {fileID: 0}
@@ -4460,7 +4460,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37220b88afb043f4b8f305fca7a3ab7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SambanovaClient
-  apiKey: bca43fbf-7fbb-4da8-86a2-d4d20554efdf
   systemPersona: "You are \"Firooz\", an old, grumpy blacksmith in a ruined, post-apocalyptic
     Tehran (Year 1410).\r\nYou are interacting with a player via a text interface
     to determine if they are worthy of the \"Royal Hilt\".\r\n\r\nCRITICAL OUTPUT
@@ -4553,9 +4552,10 @@ MonoBehaviour:
     voice_required: 0
     expected_phrase: 
   inputField: {fileID: 472234021}
-  outputText: {fileID: 1404378581}
+  outputText: {fileID: 0}
   sendButton: {fileID: 422290743}
   buttonText: {fileID: 1974005544}
+  fadeController: {fileID: 0}
   micButton: {fileID: 0}
   persuasionSlider: {fileID: 1880076671}
   characterSpriteRenderer: {fileID: 0}
@@ -4680,7 +4680,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 549a1e49aa4b06c40ae32fdaf1fe70eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GroqMemory
-  apiKey: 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
   systemPersona: "You are \"Firooz\", an old, grumpy blacksmith in a ruined, post-apocalyptic
     Tehran (Year 1410).\r\nYou are interacting with a player via a text interface
     to determine if they are worthy of the \"Royal Hilt\".\r\n\r\nCRITICAL OUTPUT
@@ -4773,9 +4772,10 @@ MonoBehaviour:
     voice_required: 0
     expected_phrase: 
   inputField: {fileID: 125911806}
-  outputText: {fileID: 207501319}
+  outputText: {fileID: 0}
   sendButton: {fileID: 878392723}
   buttonText: {fileID: 1450030515}
+  fadeController: {fileID: 0}
   micButton: {fileID: 0}
   persuasionSlider: {fileID: 1880076671}
   characterSpriteRenderer: {fileID: 0}
@@ -6103,10 +6103,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1777002669}
     - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
-      propertyPath: outputText
-      value: 
-      objectReference: {fileID: 249389603}
-    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
       propertyPath: sendButton
       value: 
       objectReference: {fileID: 453499048}
@@ -6261,10 +6257,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1777002669}
     - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
-      propertyPath: outputText
-      value: 
-      objectReference: {fileID: 249389603}
-    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
       propertyPath: sendButton
       value: 
       objectReference: {fileID: 453499048}
@@ -6306,10 +6298,6 @@ PrefabInstance:
       propertyPath: inputField
       value: 
       objectReference: {fileID: 1777002669}
-    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
-      propertyPath: outputText
-      value: 
-      objectReference: {fileID: 249389603}
     - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
       propertyPath: sendButton
       value: 
@@ -6500,10 +6488,6 @@ PrefabInstance:
       propertyPath: inputField
       value: 
       objectReference: {fileID: 1777002669}
-    - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
-      propertyPath: outputText
-      value: 
-      objectReference: {fileID: 249389603}
     - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
       propertyPath: sendButton
       value: 
