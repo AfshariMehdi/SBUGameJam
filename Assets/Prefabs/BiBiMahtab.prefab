@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4677765424256387672}
   - component: {fileID: 8304940754870101416}
+  - component: {fileID: 9074874230250628054}
   m_Layer: 0
   m_Name: BiBiMahtab
   m_TagString: Untagged
@@ -44,7 +45,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
-  apiKey: tpsg-69bSPhQjGp2CURHQgEeJrkdBXxLbMtg
   systemPersona: "You are \"Bibi Mahtab\", a 60-year-old Blind Mystic in the ruined
     \"Temple of Silence\".\r\nYou guard the \"Insight of Truth\" (\u0628\u06CC\u0646\u0634
     \u062D\u0642\u06CC\u0642\u062A).\r\nYou are Blind, but you see people's \"True
@@ -186,6 +186,7 @@ MonoBehaviour:
   outputText: {fileID: 0}
   sendButton: {fileID: 0}
   buttonText: {fileID: 0}
+  fadeController: {fileID: 0}
   micButton: {fileID: 0}
   persuasionSlider: {fileID: 0}
   characterSpriteRenderer: {fileID: 0}
@@ -193,3 +194,34 @@ MonoBehaviour:
   maxRetries: 3
   cooldownTime: 5
   modelName: gpt-4o-mini
+--- !u!114 &9074874230250628054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3565363188423726803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
+  aiMemory: {fileID: 8304940754870101416}
+  autoSubmitToAI: 1
+  provider: 0
+  lastTranscript: 
+  transcriptText: {fileID: 0}
+  nlpCloudApiKeys:
+  - 9bbaece40050c8d9c7169e9e5f09dc7825403741
+  - 77b5e0fee2120b330943f547935f3ec46b58ba6b
+  - a667933836da993945364d1fb4b5bebf952f27ae
+  - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
+  currentApiKeyIndex: 0
+  inputLanguageCode: fa
+  maxTotalAttempts: 6
+  baseRetryDelaySec: 0.8
+  maxRetryDelaySec: 6
+  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
+  metisSttModelName: gpt-4o-transcribe
+  metisSendLanguage: 1
+  metisSendResponseFormat: 1

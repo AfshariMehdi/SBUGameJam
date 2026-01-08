@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 7050173122918784036}
   - component: {fileID: 5802874587957353378}
   - component: {fileID: 1155520976079736079}
-  - component: {fileID: 2744137510843480802}
   m_Layer: 0
   m_Name: Firooz
   m_TagString: Untagged
@@ -46,7 +45,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
-  apiKey: tpsg-69bSPhQjGp2CURHQgEeJrkdBXxLbMtg
   systemPersona: "You are \"Firooz\", a 70-year-old Master Blacksmith in \"Khavaran\".
     \r\nYou guard the \"Royal Hilt\" (\u0642\u0628\u0636\u0647 \u0633\u0644\u0637\u0646\u062A\u06CC).
     You are Wise, Stoic, and deeply bitter toward the Crown.\r\n\r\nSTRICT INSTRUCTIONS:\r\n1.
@@ -181,6 +179,7 @@ MonoBehaviour:
   outputText: {fileID: 0}
   sendButton: {fileID: 0}
   buttonText: {fileID: 0}
+  fadeController: {fileID: 0}
   micButton: {fileID: 0}
   persuasionSlider: {fileID: 0}
   characterSpriteRenderer: {fileID: 0}
@@ -202,7 +201,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
   aiMemory: {fileID: 5802874587957353378}
   autoSubmitToAI: 1
-  provider: 0
+  provider: 1
   lastTranscript: 
   transcriptText: {fileID: 0}
   nlpCloudApiKeys:
@@ -215,40 +214,7 @@ MonoBehaviour:
   maxTotalAttempts: 6
   baseRetryDelaySec: 0.8
   maxRetryDelaySec: 6
-  metisApiKey: tpsg-ZrmS8ORqIsMIzkiK6arWMT2ug7SkWDQ
   metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
-  metisSttModelName: gpt-4o-transcribe
-  metisSendLanguage: 1
-  metisSendResponseFormat: 1
---- !u!114 &2744137510843480802
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6215621408548532331}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
-  aiMemory: {fileID: 5802874587957353378}
-  autoSubmitToAI: 1
-  provider: 0
-  lastTranscript: 
-  transcriptText: {fileID: 0}
-  nlpCloudApiKeys:
-  - 9bbaece40050c8d9c7169e9e5f09dc7825403741
-  - 77b5e0fee2120b330943f547935f3ec46b58ba6b
-  - a667933836da993945364d1fb4b5bebf952f27ae
-  - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
-  currentApiKeyIndex: 0
-  inputLanguageCode: fa
-  maxTotalAttempts: 6
-  baseRetryDelaySec: 0.8
-  maxRetryDelaySec: 6
-  metisApiKey: tpsg-ZrmS8ORqIsMIzkiK6arWMT2ug7SkWDQ
-  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
-  metisSttModelName: gpt-4o-transcribe
+  metisSttModelName: whisper-1
   metisSendLanguage: 1
   metisSendResponseFormat: 1

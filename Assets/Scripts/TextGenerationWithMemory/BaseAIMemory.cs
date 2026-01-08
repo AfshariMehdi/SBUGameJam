@@ -22,6 +22,8 @@ public abstract class BaseAIMemory : MonoBehaviour
     public RTLTypewriter outputText; // نمایش دیالوگ کاراکتر
     public Button sendButton;
     public TMP_Text buttonText;
+
+    public FadeController fadeController;
         
     // --- تغییر جدید: دکمه میکروفون ---
     public GameObject micButton; // این دکمه را در اینسپکتور وصل کن
@@ -238,6 +240,8 @@ private void UpdateInputMode(bool isVoiceMode)
         Debug.Log("Loading Next Stage...");
         if (_sm != null)
         {
+            yield return StartCoroutine(fadeController.FadeOut());
+            
             _sm.NextStage();
         }
     }

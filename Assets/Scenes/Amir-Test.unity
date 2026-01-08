@@ -4299,6 +4299,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 618557755}
     - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+      propertyPath: fadeController
+      value: 
+      objectReference: {fileID: 1334796838}
+    - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
       propertyPath: CharacterManager
       value: 
       objectReference: {fileID: 1846585726}
@@ -4309,10 +4313,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7289319743780654239, guid: 67183ec4544fd184a8c758e952862206, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 808405810}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 67183ec4544fd184a8c758e952862206, type: 3}
 --- !u!4 &351349949 stripped
 Transform:
@@ -4688,6 +4689,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1069570673}
     - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+      propertyPath: fadeController
+      value: 
+      objectReference: {fileID: 1334796838}
+    - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
       propertyPath: CharacterManager
       value: 
       objectReference: {fileID: 2119806637}
@@ -4738,10 +4743,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2893940277933003173, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2065676568}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
 --- !u!4 &376770370 stripped
 Transform:
@@ -5118,11 +5120,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 406626143}
   m_CullTransparentMesh: 1
---- !u!1 &438778753 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3565363188423726803, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
-  m_PrefabInstance: {fileID: 910505838}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &443188583
 GameObject:
   m_ObjectHideFlags: 0
@@ -9824,49 +9821,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 799181421}
   m_CullTransparentMesh: 1
---- !u!1 &808405809 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7289319743780654239, guid: 67183ec4544fd184a8c758e952862206, type: 3}
+--- !u!114 &808405810 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4790153285401439217, guid: 67183ec4544fd184a8c758e952862206, type: 3}
   m_PrefabInstance: {fileID: 351349948}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &808405810
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 808405809}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
-  aiMemory: {fileID: 808405811}
-  autoSubmitToAI: 1
-  provider: 0
-  lastTranscript: 
-  transcriptText: {fileID: 0}
-  nlpCloudApiKeys:
-  - 9bbaece40050c8d9c7169e9e5f09dc7825403741
-  - 77b5e0fee2120b330943f547935f3ec46b58ba6b
-  - a667933836da993945364d1fb4b5bebf952f27ae
-  - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
-  currentApiKeyIndex: 0
-  inputLanguageCode: fa
-  maxTotalAttempts: 6
-  baseRetryDelaySec: 0.8
-  maxRetryDelaySec: 6
-  metisApiKey: tpsg-ZrmS8ORqIsMIzkiK6arWMT2ug7SkWDQ
-  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
-  metisSttModelName: gpt-4o-transcribe
-  metisSendLanguage: 1
-  metisSendResponseFormat: 1
 --- !u!114 &808405811 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
   m_PrefabInstance: {fileID: 351349948}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 808405809}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
@@ -10892,6 +10863,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1483761132}
     - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
+      propertyPath: fadeController
+      value: 
+      objectReference: {fileID: 1334796838}
+    - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
       propertyPath: CharacterManager
       value: 
       objectReference: {fileID: 702328770}
@@ -10902,17 +10877,14 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3565363188423726803, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 910505841}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
 --- !u!114 &910505839 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
   m_PrefabInstance: {fileID: 910505838}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 438778753}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
@@ -10923,38 +10895,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4677765424256387672, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
   m_PrefabInstance: {fileID: 910505838}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &910505841
+--- !u!114 &910505841 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 9074874230250628054, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
+  m_PrefabInstance: {fileID: 910505838}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 438778753}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
-  aiMemory: {fileID: 910505839}
-  autoSubmitToAI: 1
-  provider: 0
-  lastTranscript: 
-  transcriptText: {fileID: 0}
-  nlpCloudApiKeys:
-  - 9bbaece40050c8d9c7169e9e5f09dc7825403741
-  - 77b5e0fee2120b330943f547935f3ec46b58ba6b
-  - a667933836da993945364d1fb4b5bebf952f27ae
-  - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
-  currentApiKeyIndex: 0
-  inputLanguageCode: fa
-  maxTotalAttempts: 6
-  baseRetryDelaySec: 0.8
-  maxRetryDelaySec: 6
-  metisApiKey: tpsg-ZrmS8ORqIsMIzkiK6arWMT2ug7SkWDQ
-  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
-  metisSttModelName: gpt-4o-transcribe
-  metisSendLanguage: 1
-  metisSendResponseFormat: 1
 --- !u!1 &915143780
 GameObject:
   m_ObjectHideFlags: 0
@@ -17651,6 +17602,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2023673860}
     - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+      propertyPath: fadeController
+      value: 
+      objectReference: {fileID: 1334796838}
+    - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
       propertyPath: CharacterManager
       value: 
       objectReference: {fileID: 1557541685}
@@ -17661,10 +17616,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6670304350075090316, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1740502458}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
 --- !u!4 &1483355630 stripped
 Transform:
@@ -17676,7 +17628,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
   m_PrefabInstance: {fileID: 1483355629}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1740502457}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
@@ -20267,43 +20219,17 @@ VideoPlayer:
   m_WaitForFirstFrame: 1
   m_FrameReadyEventEnabled: 0
   m_VideoShaders: []
---- !u!1 &1740502457 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6670304350075090316, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
+--- !u!114 &1740502458 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2989337847637321511, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
   m_PrefabInstance: {fileID: 1483355629}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1740502458
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1740502457}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
-  aiMemory: {fileID: 1483355631}
-  autoSubmitToAI: 1
-  provider: 0
-  lastTranscript: 
-  transcriptText: {fileID: 0}
-  nlpCloudApiKeys:
-  - 9bbaece40050c8d9c7169e9e5f09dc7825403741
-  - 77b5e0fee2120b330943f547935f3ec46b58ba6b
-  - a667933836da993945364d1fb4b5bebf952f27ae
-  - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
-  currentApiKeyIndex: 0
-  inputLanguageCode: fa
-  maxTotalAttempts: 6
-  baseRetryDelaySec: 0.8
-  maxRetryDelaySec: 6
-  metisApiKey: tpsg-ZrmS8ORqIsMIzkiK6arWMT2ug7SkWDQ
-  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
-  metisSttModelName: gpt-4o-transcribe
-  metisSendLanguage: 1
-  metisSendResponseFormat: 1
 --- !u!1 &1753450153
 GameObject:
   m_ObjectHideFlags: 0
@@ -24366,49 +24292,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2060322057}
   m_CullTransparentMesh: 1
---- !u!1 &2065676567 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2893940277933003173, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
+--- !u!114 &2065676568 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9223091010630723408, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
   m_PrefabInstance: {fileID: 376770369}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2065676568
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2065676567}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4d87e64e0bde4eb4a978858116a7e653, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
-  aiMemory: {fileID: 2065676569}
-  autoSubmitToAI: 1
-  provider: 0
-  lastTranscript: 
-  transcriptText: {fileID: 0}
-  nlpCloudApiKeys:
-  - 9bbaece40050c8d9c7169e9e5f09dc7825403741
-  - 77b5e0fee2120b330943f547935f3ec46b58ba6b
-  - a667933836da993945364d1fb4b5bebf952f27ae
-  - 16e97284e4b9ebafa1abbbdc7a1d76ccc92e1954
-  currentApiKeyIndex: 0
-  inputLanguageCode: fa
-  maxTotalAttempts: 6
-  baseRetryDelaySec: 0.8
-  maxRetryDelaySec: 6
-  metisApiKey: tpsg-ZrmS8ORqIsMIzkiK6arWMT2ug7SkWDQ
-  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
-  metisSttModelName: gpt-4o-transcribe
-  metisSendLanguage: 1
-  metisSendResponseFormat: 1
 --- !u!114 &2065676569 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
   m_PrefabInstance: {fileID: 376770369}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2065676567}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
@@ -25375,18 +25275,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2052107518}
     m_Modifications:
-    - target: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: provider
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: metisSttModelName
-      value: whisper-1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2744137510843480802, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: micButton
       value: 
@@ -25407,6 +25295,10 @@ PrefabInstance:
       propertyPath: sendButton
       value: 
       objectReference: {fileID: 143106014}
+    - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: fadeController
+      value: 
+      objectReference: {fileID: 1334796838}
     - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: CharacterManager
       value: 
@@ -25459,8 +25351,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 2744137510843480802, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -25943,6 +25834,7 @@ SceneRoots:
   m_Roots:
   - {fileID: 2057200116}
   - {fileID: 1961724657}
+  - {fileID: 1334796843}
   - {fileID: 187033648}
   - {fileID: 1162831081}
   - {fileID: 1158956783}
@@ -25959,4 +25851,3 @@ SceneRoots:
   - {fileID: 1346542192}
   - {fileID: 786827625}
   - {fileID: 631728359}
-  - {fileID: 1334796843}
