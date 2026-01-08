@@ -37,12 +37,17 @@ public class StageManager : MonoBehaviour
 
     IEnumerator PlayStage(int stageID)
     {
+        if (stageID != 0)
+        {
+            yield return StartCoroutine(fadeController.FadeIn());
+        }
+       
         DisableAllStages();
 
         StageData stage = stages[stageID];
         stage.stageRoot.SetActive(true);
         stage.typewriterPanel.SetActive(true);
-        yield return StartCoroutine(fadeController.FadeIn());
+
         RTLTypewriter tw = stage.typewriterPanel.GetComponentInChildren<RTLTypewriter>();
     
         if (tw != null)
