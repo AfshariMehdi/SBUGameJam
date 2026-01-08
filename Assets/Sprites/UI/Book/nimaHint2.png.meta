@@ -1,0 +1,6244 @@
+fileFormatVersion: 2
+guid: de8849087e43a23488e17a89d980b95e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5655282787869256063
+    second: nimaHint2_0
+  - first:
+      213: 3205510323994196749
+    second: nimaHint2_1
+  - first:
+      213: -8059596955110120045
+    second: nimaHint2_2
+  - first:
+      213: 3805506799518813201
+    second: nimaHint2_3
+  - first:
+      213: 2015802733815093979
+    second: nimaHint2_4
+  - first:
+      213: 6222471328194723737
+    second: nimaHint2_5
+  - first:
+      213: -7507025111830564305
+    second: nimaHint2_6
+  - first:
+      213: -2856782519334366553
+    second: nimaHint2_7
+  - first:
+      213: -4072575593437222384
+    second: nimaHint2_8
+  - first:
+      213: -7555165765871542599
+    second: nimaHint2_9
+  - first:
+      213: 722273588551558514
+    second: nimaHint2_10
+  - first:
+      213: 4893430018721760334
+    second: nimaHint2_11
+  - first:
+      213: 7199391282026974647
+    second: nimaHint2_12
+  - first:
+      213: 8422829880948304976
+    second: nimaHint2_13
+  - first:
+      213: 5393460647665922564
+    second: nimaHint2_14
+  - first:
+      213: -2116480111863825467
+    second: nimaHint2_15
+  - first:
+      213: 4429159960529037561
+    second: nimaHint2_16
+  - first:
+      213: -344574141674375305
+    second: nimaHint2_17
+  - first:
+      213: 4049199070133749751
+    second: nimaHint2_18
+  - first:
+      213: 8223508448845612216
+    second: nimaHint2_19
+  - first:
+      213: 2170142928756205815
+    second: nimaHint2_20
+  - first:
+      213: 7797659299910719764
+    second: nimaHint2_21
+  - first:
+      213: -6914398221881426623
+    second: nimaHint2_22
+  - first:
+      213: 5978864906552573925
+    second: nimaHint2_23
+  - first:
+      213: -5059969355586621093
+    second: nimaHint2_24
+  - first:
+      213: -5004251701361147402
+    second: nimaHint2_25
+  - first:
+      213: -4892763812587236693
+    second: nimaHint2_26
+  - first:
+      213: 3727114110650700852
+    second: nimaHint2_27
+  - first:
+      213: -6378893964835473356
+    second: nimaHint2_28
+  - first:
+      213: 5779579599203859487
+    second: nimaHint2_29
+  - first:
+      213: -7247501660583855929
+    second: nimaHint2_30
+  - first:
+      213: -3060596288541850275
+    second: nimaHint2_31
+  - first:
+      213: -592330382554712642
+    second: nimaHint2_32
+  - first:
+      213: 8201855344128838712
+    second: nimaHint2_33
+  - first:
+      213: -4304423077616080442
+    second: nimaHint2_34
+  - first:
+      213: 28799449710759862
+    second: nimaHint2_35
+  - first:
+      213: -922508684161006530
+    second: nimaHint2_36
+  - first:
+      213: 8210976459041977354
+    second: nimaHint2_37
+  - first:
+      213: -28132965300470753
+    second: nimaHint2_38
+  - first:
+      213: -8144242474440276292
+    second: nimaHint2_39
+  - first:
+      213: 3936664074171219079
+    second: nimaHint2_40
+  - first:
+      213: 2093827523073613091
+    second: nimaHint2_41
+  - first:
+      213: -410474609902902560
+    second: nimaHint2_42
+  - first:
+      213: 2624681806309714709
+    second: nimaHint2_43
+  - first:
+      213: 1585698042580771397
+    second: nimaHint2_44
+  - first:
+      213: 5458433643620433279
+    second: nimaHint2_45
+  - first:
+      213: 2234865327238061844
+    second: nimaHint2_46
+  - first:
+      213: 2833539058935161032
+    second: nimaHint2_47
+  - first:
+      213: 5058317391592226740
+    second: nimaHint2_48
+  - first:
+      213: 6237518497650339311
+    second: nimaHint2_49
+  - first:
+      213: -595125344908878265
+    second: nimaHint2_50
+  - first:
+      213: 6481974776525843215
+    second: nimaHint2_51
+  - first:
+      213: 2793937592594156278
+    second: nimaHint2_52
+  - first:
+      213: -1735633132444246179
+    second: nimaHint2_53
+  - first:
+      213: 77615260091859848
+    second: nimaHint2_54
+  - first:
+      213: 9080846035544050352
+    second: nimaHint2_55
+  - first:
+      213: -6743899226897778085
+    second: nimaHint2_56
+  - first:
+      213: -6776570471012152986
+    second: nimaHint2_57
+  - first:
+      213: 4534852478961674457
+    second: nimaHint2_58
+  - first:
+      213: 1632406012897666761
+    second: nimaHint2_59
+  - first:
+      213: -2790552577705710093
+    second: nimaHint2_60
+  - first:
+      213: -6581215240777767924
+    second: nimaHint2_61
+  - first:
+      213: -1143418946454720674
+    second: nimaHint2_62
+  - first:
+      213: -6192074523525179725
+    second: nimaHint2_63
+  - first:
+      213: -5925584682978012857
+    second: nimaHint2_64
+  - first:
+      213: 1142399367094673797
+    second: nimaHint2_65
+  - first:
+      213: -7111761577876015435
+    second: nimaHint2_66
+  - first:
+      213: 1154352413666330311
+    second: nimaHint2_67
+  - first:
+      213: -2716591336486730426
+    second: nimaHint2_68
+  - first:
+      213: 4114993053753841170
+    second: nimaHint2_69
+  - first:
+      213: -7612373549974393839
+    second: nimaHint2_70
+  - first:
+      213: -1487892085707873742
+    second: nimaHint2_71
+  - first:
+      213: -5536717881254886078
+    second: nimaHint2_72
+  - first:
+      213: -3994536354588702358
+    second: nimaHint2_73
+  - first:
+      213: -6693570658325253484
+    second: nimaHint2_74
+  - first:
+      213: -6759987014841386442
+    second: nimaHint2_75
+  - first:
+      213: -4734527716753560194
+    second: nimaHint2_76
+  - first:
+      213: -4106327348754583090
+    second: nimaHint2_77
+  - first:
+      213: -4521007946156764280
+    second: nimaHint2_78
+  - first:
+      213: 3324198354702932759
+    second: nimaHint2_79
+  - first:
+      213: 2657923955726483406
+    second: nimaHint2_80
+  - first:
+      213: 6815497578724597625
+    second: nimaHint2_81
+  - first:
+      213: -3203122582226565157
+    second: nimaHint2_82
+  - first:
+      213: -2251923395710981592
+    second: nimaHint2_83
+  - first:
+      213: -5054273183646220807
+    second: nimaHint2_84
+  - first:
+      213: 8712421707697009270
+    second: nimaHint2_85
+  - first:
+      213: -8862289026107379481
+    second: nimaHint2_86
+  - first:
+      213: 7057568254313226772
+    second: nimaHint2_87
+  - first:
+      213: 8318733529528490653
+    second: nimaHint2_88
+  - first:
+      213: 2861545957002220561
+    second: nimaHint2_89
+  - first:
+      213: 6526905919888701554
+    second: nimaHint2_90
+  - first:
+      213: -3770881676103008990
+    second: nimaHint2_91
+  - first:
+      213: 291281251382003254
+    second: nimaHint2_92
+  - first:
+      213: 207892794556232006
+    second: nimaHint2_93
+  - first:
+      213: -5479263203919801082
+    second: nimaHint2_94
+  - first:
+      213: 5573569501177027915
+    second: nimaHint2_95
+  - first:
+      213: 7406517210892567921
+    second: nimaHint2_96
+  - first:
+      213: 2829080857000816977
+    second: nimaHint2_97
+  - first:
+      213: -3019691506221858054
+    second: nimaHint2_98
+  - first:
+      213: -9100839366912505608
+    second: nimaHint2_99
+  - first:
+      213: -8140101647468253495
+    second: nimaHint2_100
+  - first:
+      213: 1580025465077721939
+    second: nimaHint2_101
+  - first:
+      213: 5175762406208752898
+    second: nimaHint2_102
+  - first:
+      213: 9221112671830224218
+    second: nimaHint2_103
+  - first:
+      213: 7122526505815368000
+    second: nimaHint2_104
+  - first:
+      213: -1368203498387580051
+    second: nimaHint2_105
+  - first:
+      213: -8468718118347554721
+    second: nimaHint2_106
+  - first:
+      213: 7442814296131478787
+    second: nimaHint2_107
+  - first:
+      213: -1362074613136640317
+    second: nimaHint2_108
+  - first:
+      213: -457912166732281467
+    second: nimaHint2_109
+  - first:
+      213: -8032220568477902902
+    second: nimaHint2_110
+  - first:
+      213: -5789746481951323793
+    second: nimaHint2_111
+  - first:
+      213: -6272111033567638890
+    second: nimaHint2_112
+  - first:
+      213: -3849140446174980448
+    second: nimaHint2_113
+  - first:
+      213: -6604179758801075897
+    second: nimaHint2_114
+  - first:
+      213: -6688385766486736504
+    second: nimaHint2_115
+  - first:
+      213: -335191200724665482
+    second: nimaHint2_116
+  - first:
+      213: 8141089702658383425
+    second: nimaHint2_117
+  - first:
+      213: 3920748420508257114
+    second: nimaHint2_118
+  - first:
+      213: 1257231165972753918
+    second: nimaHint2_119
+  - first:
+      213: -6587761850278634657
+    second: nimaHint2_120
+  - first:
+      213: 7080560057684634038
+    second: nimaHint2_121
+  - first:
+      213: 5908347393094769614
+    second: nimaHint2_122
+  - first:
+      213: 7249544864730099831
+    second: nimaHint2_123
+  - first:
+      213: 2056162153663748511
+    second: nimaHint2_124
+  - first:
+      213: 4156105894982032309
+    second: nimaHint2_125
+  - first:
+      213: -3853627071419539354
+    second: nimaHint2_126
+  - first:
+      213: 4463124655642945861
+    second: nimaHint2_127
+  - first:
+      213: 3767602638949593049
+    second: nimaHint2_128
+  - first:
+      213: -247070838869689658
+    second: nimaHint2_129
+  - first:
+      213: -329804931210058948
+    second: nimaHint2_130
+  - first:
+      213: 3668598220008408935
+    second: nimaHint2_131
+  - first:
+      213: -1443846204056421054
+    second: nimaHint2_132
+  - first:
+      213: -3849936501987162936
+    second: nimaHint2_133
+  - first:
+      213: -222816627270184125
+    second: nimaHint2_134
+  - first:
+      213: -4631377169436644584
+    second: nimaHint2_135
+  - first:
+      213: -2388234674220230743
+    second: nimaHint2_136
+  - first:
+      213: 7449600617063700797
+    second: nimaHint2_137
+  - first:
+      213: 4009470563848187548
+    second: nimaHint2_138
+  - first:
+      213: 4685344991326726986
+    second: nimaHint2_139
+  - first:
+      213: 5240272889164258985
+    second: nimaHint2_140
+  - first:
+      213: 8825985051575613504
+    second: nimaHint2_141
+  - first:
+      213: -1295554352749183775
+    second: nimaHint2_142
+  - first:
+      213: 3017175357927680233
+    second: nimaHint2_143
+  - first:
+      213: 7911707591042420307
+    second: nimaHint2_144
+  - first:
+      213: 857774757428933851
+    second: nimaHint2_145
+  - first:
+      213: -7172593157609513335
+    second: nimaHint2_146
+  - first:
+      213: 7816872566292247841
+    second: nimaHint2_147
+  - first:
+      213: 3392421580358147099
+    second: nimaHint2_148
+  - first:
+      213: -3533416023720058504
+    second: nimaHint2_149
+  - first:
+      213: 4217261366976008904
+    second: nimaHint2_150
+  - first:
+      213: 7144865609760263888
+    second: nimaHint2_151
+  - first:
+      213: -617481510554258083
+    second: nimaHint2_152
+  - first:
+      213: -3904798767584774971
+    second: nimaHint2_153
+  - first:
+      213: -7884653685237899559
+    second: nimaHint2_154
+  - first:
+      213: -3753417672089428001
+    second: nimaHint2_155
+  - first:
+      213: -3818888612589160031
+    second: nimaHint2_156
+  - first:
+      213: -4372665361558450668
+    second: nimaHint2_157
+  - first:
+      213: -3221086061892040881
+    second: nimaHint2_158
+  - first:
+      213: -6055908927711744727
+    second: nimaHint2_159
+  - first:
+      213: 6844604684623979462
+    second: nimaHint2_160
+  - first:
+      213: 2015302842323739794
+    second: nimaHint2_161
+  - first:
+      213: 5778062889389185091
+    second: nimaHint2_162
+  - first:
+      213: -6783804439104043572
+    second: nimaHint2_163
+  - first:
+      213: -5579453056666271011
+    second: nimaHint2_164
+  - first:
+      213: -1748518044211609009
+    second: nimaHint2_165
+  - first:
+      213: 941410932017189760
+    second: nimaHint2_166
+  - first:
+      213: -2452494374384795530
+    second: nimaHint2_167
+  - first:
+      213: -4319108638005934552
+    second: nimaHint2_168
+  - first:
+      213: -5945680498123401012
+    second: nimaHint2_169
+  - first:
+      213: 2820854001455465488
+    second: nimaHint2_170
+  - first:
+      213: 4789741211558738769
+    second: nimaHint2_171
+  - first:
+      213: -8926171229393092746
+    second: nimaHint2_172
+  - first:
+      213: -296098049430711112
+    second: nimaHint2_173
+  - first:
+      213: -9090561075433012336
+    second: nimaHint2_174
+  - first:
+      213: -8348816918080400889
+    second: nimaHint2_175
+  - first:
+      213: 4006255409111518994
+    second: nimaHint2_176
+  - first:
+      213: -5763276934213660851
+    second: nimaHint2_177
+  - first:
+      213: 3542867017352110482
+    second: nimaHint2_178
+  - first:
+      213: 7235148152943519523
+    second: nimaHint2_179
+  - first:
+      213: -3078544808513546538
+    second: nimaHint2_180
+  - first:
+      213: -6556491964375902995
+    second: nimaHint2_181
+  - first:
+      213: -3774390650888542677
+    second: nimaHint2_182
+  - first:
+      213: 1147047456000925114
+    second: nimaHint2_183
+  - first:
+      213: -5994546556579066892
+    second: nimaHint2_184
+  - first:
+      213: 7209913793103751181
+    second: nimaHint2_185
+  - first:
+      213: -8330961160602934544
+    second: nimaHint2_186
+  - first:
+      213: 3557815609720966631
+    second: nimaHint2_187
+  - first:
+      213: 8446885983797944879
+    second: nimaHint2_188
+  - first:
+      213: 3020331690059265098
+    second: nimaHint2_189
+  - first:
+      213: 6503468602583961197
+    second: nimaHint2_190
+  - first:
+      213: 7282026017824050163
+    second: nimaHint2_191
+  - first:
+      213: -480263039345714503
+    second: nimaHint2_192
+  - first:
+      213: 6639800415114044305
+    second: nimaHint2_193
+  - first:
+      213: 5354170395814522049
+    second: nimaHint2_194
+  - first:
+      213: 1554354018244586911
+    second: nimaHint2_195
+  - first:
+      213: 7218204019068346618
+    second: nimaHint2_196
+  - first:
+      213: 7498935549778398999
+    second: nimaHint2_197
+  - first:
+      213: -4422034792667519423
+    second: nimaHint2_198
+  - first:
+      213: -1667298213040494493
+    second: nimaHint2_199
+  - first:
+      213: -4882675990138711759
+    second: nimaHint2_200
+  - first:
+      213: 3517655540155302596
+    second: nimaHint2_201
+  - first:
+      213: -2478600444931774536
+    second: nimaHint2_202
+  - first:
+      213: -1751573525396937462
+    second: nimaHint2_203
+  - first:
+      213: 8604182933632231165
+    second: nimaHint2_204
+  - first:
+      213: -1540764172886319985
+    second: nimaHint2_205
+  - first:
+      213: 615964945324650114
+    second: nimaHint2_206
+  - first:
+      213: 8273976091646510861
+    second: nimaHint2_207
+  - first:
+      213: -7414005685876713055
+    second: nimaHint2_208
+  - first:
+      213: -7895196425980207569
+    second: nimaHint2_209
+  - first:
+      213: 2371225754176827135
+    second: nimaHint2_210
+  - first:
+      213: 2805999987856620477
+    second: nimaHint2_211
+  - first:
+      213: -4041925060185505619
+    second: nimaHint2_212
+  - first:
+      213: -6941193185048331573
+    second: nimaHint2_213
+  - first:
+      213: -4328364593366511405
+    second: nimaHint2_214
+  - first:
+      213: 1457363782073822700
+    second: nimaHint2_215
+  - first:
+      213: -7664949109198930167
+    second: nimaHint2_216
+  - first:
+      213: -7589329656012987858
+    second: nimaHint2_217
+  - first:
+      213: 8762961641813418980
+    second: nimaHint2_218
+  - first:
+      213: -7469282568646468206
+    second: nimaHint2_219
+  - first:
+      213: -5471117474984973875
+    second: nimaHint2_220
+  - first:
+      213: 8444553960082131915
+    second: nimaHint2_221
+  - first:
+      213: -3847212088757250705
+    second: nimaHint2_222
+  - first:
+      213: 6046189560935987369
+    second: nimaHint2_223
+  - first:
+      213: 3126940239734712934
+    second: nimaHint2_224
+  - first:
+      213: -9029611113895222303
+    second: nimaHint2_225
+  - first:
+      213: -2506501402906583891
+    second: nimaHint2_226
+  - first:
+      213: -634188650282171239
+    second: nimaHint2_227
+  - first:
+      213: -3280167339739365253
+    second: nimaHint2_228
+  - first:
+      213: -8114187877441426036
+    second: nimaHint2_229
+  - first:
+      213: 5877303857675427877
+    second: nimaHint2_230
+  - first:
+      213: -8844997968492560860
+    second: nimaHint2_231
+  - first:
+      213: -4679723373710735396
+    second: nimaHint2_232
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nimaHint2_0
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 467
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79e35b8bb99b7e40800000000000000
+      internalID: 5655282787869256063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_1
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 459
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b7589f7a24c7c20800000000000000
+      internalID: 3205510323994196749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_2
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 451
+        width: 52
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39567d9554f862090800000000000000
+      internalID: -8059596955110120045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_3
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 454
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c07af8540efc430800000000000000
+      internalID: 3805506799518813201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_4
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 451
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda5f4ef7e199fb10800000000000000
+      internalID: 2015802733815093979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_5
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 473
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f791674b8aa5650800000000000000
+      internalID: 6222471328194723737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_6
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 459
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22f6694f60b1d790800000000000000
+      internalID: -7507025111830564305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_7
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 453
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2978e3f6baa58d0800000000000000
+      internalID: -2856782519334366553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_8
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 459
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01aaf30431e4b77c0800000000000000
+      internalID: -4072575593437222384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_9
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 451
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bed802d3c8a62790800000000000000
+      internalID: -7555165765871542599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_10
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 417
+        width: 83
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27523448008060a00800000000000000
+      internalID: 722273588551558514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_11
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 407
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44c42feca4f8e340800000000000000
+      internalID: 4893430018721760334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_12
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 411
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd034c1a3069e360800000000000000
+      internalID: 7199391282026974647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_13
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 417
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c28719627e3e470800000000000000
+      internalID: 8422829880948304976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_14
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 417
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402fc2e12eb69da40800000000000000
+      internalID: 5393460647665922564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_15
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 417
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb7d264d80c0a2e0800000000000000
+      internalID: -2116480111863825467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_16
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 428
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f867b47489877d30800000000000000
+      internalID: 4429159960529037561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_17
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 409
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777b6bec4a3d73bf0800000000000000
+      internalID: -344574141674375305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_18
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 409
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f70a28c915a13830800000000000000
+      internalID: 4049199070133749751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_19
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 409
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4cddc3d55cf1270800000000000000
+      internalID: 8223508448845612216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_20
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 387
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8e65cee75ed1e10800000000000000
+      internalID: 2170142928756205815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_21
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 366
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41913bac1d9d63c60800000000000000
+      internalID: 7797659299910719764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_22
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 376
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d3a25837f1b00a0800000000000000
+      internalID: -6914398221881426623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 376
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef7d1384f139f250800000000000000
+      internalID: 5978864906552573925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_24
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 376
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51b5e11ea067c9b0800000000000000
+      internalID: -5059969355586621093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_25
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 370
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f189bd57935d8ab0800000000000000
+      internalID: -5004251701361147402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_26
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 376
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba21ad44c39691cb0800000000000000
+      internalID: -4892763812587236693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_27
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 376
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4345eaa598e59b330800000000000000
+      internalID: 3727114110650700852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_28
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 366
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438391e5cbd9977a0800000000000000
+      internalID: -6378893964835473356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_29
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 391
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cf3a12601353050800000000000000
+      internalID: 5779579599203859487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_30
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 376
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c878db73a3bb6b90800000000000000
+      internalID: -7247501660583855929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_31
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 369
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55859c24e39685d0800000000000000
+      internalID: -3060596288541850275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_32
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 369
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5b726c7ae97c7f0800000000000000
+      internalID: -592330382554712642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_33
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 371
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c40fdeaf7d2d170800000000000000
+      internalID: 8201855344128838712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_34
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c923b7440e9344c0800000000000000
+      internalID: -4304423077616080442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_35
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 370
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf8cb962f0566000800000000000000
+      internalID: 28799449710759862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_36
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 368
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34ce5a4d379233f0800000000000000
+      internalID: -922508684161006530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_37
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 330
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04ba4cf59f33f170800000000000000
+      internalID: 8210976459041977354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_38
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 332
+        width: 65
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c79c4973d0c9ff0800000000000000
+      internalID: -28132965300470753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_39
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 348
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6c65a9e96d9fe80800000000000000
+      internalID: -8144242474440276292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_40
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 334
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c740d3e17d1a630800000000000000
+      internalID: 3936664074171219079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_41
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 328
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d1db5e905ce0d10800000000000000
+      internalID: 2093827523073613091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_42
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 327
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2ab6f5483bd4af0800000000000000
+      internalID: -410474609902902560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_43
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 352
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b6589523ebc6420800000000000000
+      internalID: 2624681806309714709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_44
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 328
+        width: 47
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5422f05e7f7810610800000000000000
+      internalID: 1585698042580771397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_45
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 350
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d79069a7040cb40800000000000000
+      internalID: 5458433643620433279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_46
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 349
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f9cde9c26d30f10800000000000000
+      internalID: 2234865327238061844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_47
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 330
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c06609e2c0c25720800000000000000
+      internalID: 2833539058935161032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_48
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 332
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bff8071ed0c23640800000000000000
+      internalID: 5058317391592226740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_49
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 329
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed606c960e109650800000000000000
+      internalID: 6237518497650339311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_50
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 326
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74edfd3e6a0bdb7f0800000000000000
+      internalID: -595125344908878265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_51
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 328
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b6ddd57b994f950800000000000000
+      internalID: 6481974776525843215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_52
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 292
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa4f23007f06c620800000000000000
+      internalID: 2793937592594156278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_53
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 285
+        width: 76
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f1340acdac9e7e0800000000000000
+      internalID: -1735633132444246179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_54
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 306
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883cce6faaeb31100800000000000000
+      internalID: 77615260091859848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_55
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 287
+        width: 70
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba0e906b55a50e70800000000000000
+      internalID: 9080846035544050352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_56
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 305
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5af9b3426bd862a0800000000000000
+      internalID: -6743899226897778085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_57
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 308
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6694be77f09c4f1a0800000000000000
+      internalID: -6776570471012152986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_58
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 306
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d86f4d8d480fee30800000000000000
+      internalID: 4534852478961674457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_59
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 292
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c62affae9877a610800000000000000
+      internalID: 1632406012897666761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_60
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 290
+        width: 50
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdecce2737f549d0800000000000000
+      internalID: -2790552577705710093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_61
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 292
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04ed077b93daa4a0800000000000000
+      internalID: -6581215240777767924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_62
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 284
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f6d1bb682c120f0800000000000000
+      internalID: -1143418946454720674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_63
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 235
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b619822705511aa0800000000000000
+      internalID: -6192074523525179725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_64
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 255
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741999c302814cda0800000000000000
+      internalID: -5925584682978012857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_65
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 243
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5812f43fb2e9adf00800000000000000
+      internalID: 1142399367094673797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_66
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 243
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6bd6f4682fd4d90800000000000000
+      internalID: -7111761577876015435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_67
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 257
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6423a7765150010800000000000000
+      internalID: 1154352413666330311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_68
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 243
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6450ec4929abc4ad0800000000000000
+      internalID: -2716591336486730426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_69
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 261
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216923651646b1930800000000000000
+      internalID: 4114993053753841170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_70
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 243
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c6230a69a6b5690800000000000000
+      internalID: -7612373549974393839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_71
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 256
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232644ff702f95be0800000000000000
+      internalID: -1487892085707873742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_72
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 237
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245cf3afb60a923b0800000000000000
+      internalID: -5536717881254886078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_73
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 257
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a694b56795e8098c0800000000000000
+      internalID: -3994536354588702358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_74
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 243
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492bb8743f8ab13a0800000000000000
+      internalID: -6693570658325253484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_75
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 238
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a302e30a3bf22a0800000000000000
+      internalID: -6759987014841386442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_76
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 243
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7da9af40249b4eb0800000000000000
+      internalID: -4734527716753560194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_77
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 235
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1f20658056307c0800000000000000
+      internalID: -4106327348754583090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_78
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 229
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8839b9ee9372241c0800000000000000
+      internalID: -4521007946156764280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_79
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 235
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b910f8acce12e20800000000000000
+      internalID: 3324198354702932759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_80
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 235
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecff31561c7d2e420800000000000000
+      internalID: 2657923955726483406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_81
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 229
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f1a6310f2859e50800000000000000
+      internalID: 6815497578724597625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_82
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 225
+        width: 71
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd78a5a7bf83c83d0800000000000000
+      internalID: -3203122582226565157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_83
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 230
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a61415a9f8fb0e0800000000000000
+      internalID: -2251923395710981592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_84
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 235
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdfbf2715d9bd9b0800000000000000
+      internalID: -5054273183646220807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_85
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 243
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672beacf16db8e870800000000000000
+      internalID: 8712421707697009270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_86
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 243
+        width: 51
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0f60ec513d20580800000000000000
+      internalID: -8862289026107379481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_87
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 237
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412e9684fe481f160800000000000000
+      internalID: 7057568254313226772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_88
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 237
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a5da01214127370800000000000000
+      internalID: 8318733529528490653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_89
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 235
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114929303e046b720800000000000000
+      internalID: 2861545957002220561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_90
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 235
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2783c556a5a349a50800000000000000
+      internalID: 6526905919888701554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_91
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 236
+        width: 51
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22db9d538132babc0800000000000000
+      internalID: -3770881676103008990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_92
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 235
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6360b5e31c6da0400800000000000000
+      internalID: 291281251382003254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_93
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 236
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64133ea256592e200800000000000000
+      internalID: 207892794556232006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_94
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 238
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605dd7b752fb5f3b0800000000000000
+      internalID: -5479263203919801082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_95
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 237
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d9b986eeb495d40800000000000000
+      internalID: 5573569501177027915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_96
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 227
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1758112792c39c660800000000000000
+      internalID: 7406517210892567921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_97
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 193
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1513462ec0ae24720800000000000000
+      internalID: 2829080857000816977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_98
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 195
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2c168f296e716d0800000000000000
+      internalID: -3019691506221858054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_99
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 207
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f80a4960d253b180800000000000000
+      internalID: -9100839366912505608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_100
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 207
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce25130eac880f80800000000000000
+      internalID: -8140101647468253495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_101
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 193
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b67060ac06de510800000000000000
+      internalID: 1580025465077721939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_102
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 192
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dc4ef6c7004d740800000000000000
+      internalID: 5175762406208752898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_103
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 186
+        width: 59
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d2b469e19f7ff70800000000000000
+      internalID: 9221112671830224218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_104
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 193
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041ed6ace1c48d260800000000000000
+      internalID: 7122526505815368000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_105
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 209
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b5922da2a230de0800000000000000
+      internalID: -1368203498387580051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_106
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 201
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50caf49db1197a80800000000000000
+      internalID: -8468718118347554721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_107
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 196
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305ad1a2b203a4760800000000000000
+      internalID: 7442814296131478787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_108
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 193
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6b96e1b50f81de0800000000000000
+      internalID: -1362074613136640317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_109
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 215
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589c79b7f4b25a9f0800000000000000
+      internalID: -457912166732281467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_110
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 201
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7d94213f1d78090800000000000000
+      internalID: -8032220568477902902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_111
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 192
+        width: 51
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6949b30040b6afa0800000000000000
+      internalID: -5789746481951323793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_112
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 193
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a846cfe3cf4f8a0800000000000000
+      internalID: -6272111033567638890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_113
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 204
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6d627682b159ac0800000000000000
+      internalID: -3849140446174980448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_114
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 192
+        width: 59
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74146d3ff7d3954a0800000000000000
+      internalID: -6604179758801075897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_115
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 204
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88187cbf4941e23a0800000000000000
+      internalID: -6688385766486736504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_116
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 201
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b38fcf069295bf0800000000000000
+      internalID: -335191200724665482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_117
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 193
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e1b8383f5faf070800000000000000
+      internalID: 8141089702658383425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_118
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 185
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b811a5aeb496630800000000000000
+      internalID: 3920748420508257114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_119
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 185
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd2b589515927110800000000000000
+      internalID: 1257231165972753918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_120
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 187
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b954920819394a0800000000000000
+      internalID: -6587761850278634657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_121
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 193
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9ac19abd3334260800000000000000
+      internalID: 7080560057684634038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_122
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 166
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbd40776aaaef150800000000000000
+      internalID: 5908347393094769614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_123
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 170
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770be7d05ae8b9460800000000000000
+      internalID: 7249544864730099831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_124
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 146
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99dab1b594f88c10800000000000000
+      internalID: 2056162153663748511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_125
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 160
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb9f4f9a447da930800000000000000
+      internalID: 4156105894982032309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_126
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 178
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660a53f889a258ac0800000000000000
+      internalID: -3853627071419539354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_127
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 160
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549a2e74a3430fd30800000000000000
+      internalID: 4463124655642945861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_128
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 174
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df2a6573a6394430800000000000000
+      internalID: 3767602638949593049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_129
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 174
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca70de816a329cf0800000000000000
+      internalID: -247070838869689658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_130
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 171
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c336d06992c4c6bf0800000000000000
+      internalID: -329804931210058948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_131
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 151
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7674b3fd4aa79e230800000000000000
+      internalID: 3668598220008408935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_132
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 152
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dbbe8f68d66fbe0800000000000000
+      internalID: -1443846204056421054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_133
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 152
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4ce373627429ac0800000000000000
+      internalID: -3849936501987162936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_134
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 147
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3439281457568ecf0800000000000000
+      internalID: -222816627270184125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_135
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 164
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81befd2a00b0abfb0800000000000000
+      internalID: -4631377169436644584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_136
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 152
+        width: 45
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a715da97394bded0800000000000000
+      internalID: -2388234674220230743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_137
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 151
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39dc92aa4c426760800000000000000
+      internalID: 7449600617063700797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_138
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 149
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e6e871c3084a730800000000000000
+      internalID: 4009470563848187548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_139
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 147
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b6f221270b50140800000000000000
+      internalID: 4685344991326726986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_140
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 144
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aedeb4bd6039b840800000000000000
+      internalID: 5240272889164258985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_141
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 166
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048721074a23c7a70800000000000000
+      internalID: 8825985051575613504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_142
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 152
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec7c292e24450ee0800000000000000
+      internalID: -1295554352749183775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_143
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 153
+        width: 51
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8675a90092fd920800000000000000
+      internalID: 3017175357927680233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_144
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 154
+        width: 92
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e48d2d2280ccd60800000000000000
+      internalID: 7911707591042420307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_145
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 144
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd439d1e89d67eb00800000000000000
+      internalID: 857774757428933851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_146
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 152
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e99427684d57c90800000000000000
+      internalID: -7172593157609513335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_147
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 152
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1257858fe2c1b7c60800000000000000
+      internalID: 7816872566292247841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_148
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 104
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cdd99147d441f20800000000000000
+      internalID: 3392421580358147099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_149
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 110
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8712e76e8d8c6fec0800000000000000
+      internalID: -3533416023720058504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_150
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 125
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c255978ed8b68a30800000000000000
+      internalID: 4217261366976008904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_151
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 124
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de4aadba69a72360800000000000000
+      internalID: 7144865609760263888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_152
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 110
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55ba0476d34e67f0800000000000000
+      internalID: -617481510554258083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_153
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 111
+        width: 65
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4f9ba953e5fc9c0800000000000000
+      internalID: -3904798767584774971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_154
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 111
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de9b6a7f35149290800000000000000
+      internalID: -7884653685237899559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_155
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 118
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf9f61838e29ebc0800000000000000
+      internalID: -3753417672089428001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_156
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 113
+        width: 51
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9b6d94a05900bc0800000000000000
+      internalID: -3818888612589160031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_157
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 130
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e47a2650c2153c0800000000000000
+      internalID: -4372665361558450668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_158
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 132
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4786f1fa476c43d0800000000000000
+      internalID: -3221086061892040881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_159
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 118
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92def937ae615fba0800000000000000
+      internalID: -6055908927711744727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_160
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 117
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3acf642bbecfe50800000000000000
+      internalID: 6844604684623979462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_161
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 118
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294aa8fe14bc7fb10800000000000000
+      internalID: 2015302842323739794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_162
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 116
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348d8eb959dcf2050800000000000000
+      internalID: 5778062889389185091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_163
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 133
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc54c750ec51bd1a0800000000000000
+      internalID: -6783804439104043572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_164
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 118
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd28074910dc192b0800000000000000
+      internalID: -5579453056666271011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_165
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 118
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4208635a140cb7e0800000000000000
+      internalID: -1748518044211609009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_166
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 132
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083dd8e3140901d00800000000000000
+      internalID: 941410932017189760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_167
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 105
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67086214c5df6fdd0800000000000000
+      internalID: -2452494374384795530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_168
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 122
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826c55dc3917f04c0800000000000000
+      internalID: -4319108638005934552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_169
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 110
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc81369a613bc7da0800000000000000
+      internalID: -5945680498123401012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_170
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 104
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0140effc4cfa52720800000000000000
+      internalID: 2820854001455465488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_171
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 124
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bf1093144987240800000000000000
+      internalID: 4789741211558738769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_172
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 103
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f76bb4f8edf1480800000000000000
+      internalID: -8926171229393092746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_173
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 105
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b41ff0946c04ebf0800000000000000
+      internalID: -296098049430711112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_174
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 122
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09382d1add6d7d180800000000000000
+      internalID: -9090561075433012336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_175
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 121
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702db073f3b032c80800000000000000
+      internalID: -8348816918080400889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_176
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 102
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f449b8114199730800000000000000
+      internalID: 4006255409111518994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_177
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 110
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f0ef9d92ab400b0800000000000000
+      internalID: -5763276934213660851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_178
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 110
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29168b708caca2130800000000000000
+      internalID: 3542867017352110482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_179
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 82
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327a58169e8686460800000000000000
+      internalID: 7235148152943519523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_180
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 68
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d65d67becfc645d0800000000000000
+      internalID: -3078544808513546538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_181
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 62
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4dba2db49a205a0800000000000000
+      internalID: -6556491964375902995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_182
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 84
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26ab3a53bbae9bc0800000000000000
+      internalID: -3774390650888542677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_183
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 86
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd537b75912bef00800000000000000
+      internalID: 1147047456000925114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_184
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 87
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb4091daa71fcca0800000000000000
+      internalID: -5994546556579066892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_185
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 66
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0863232562ce0460800000000000000
+      internalID: 7209913793103751181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_186
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 68
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2afa8b6fa726c80800000000000000
+      internalID: -8330961160602934544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_187
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 76
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed02c96276ef5130800000000000000
+      internalID: 3557815609720966631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_188
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 76
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22a08a7c0e593570800000000000000
+      internalID: 8446885983797944879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_189
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 70
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4476d17baf5ae920800000000000000
+      internalID: 3020331690059265098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_190
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 90
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e4ce8bc36f04a50800000000000000
+      internalID: 6503468602583961197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_191
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 76
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb0e85d414fe0560800000000000000
+      internalID: 7282026017824050163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_192
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 70
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba9c0d6f43c559f0800000000000000
+      internalID: -480263039345714503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_193
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 76
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1932d526c4f452c50800000000000000
+      internalID: 6639800415114044305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_194
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 76
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccef6d7b95dd4a40800000000000000
+      internalID: 5354170395814522049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_195
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 69
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d6ba88ebc229510800000000000000
+      internalID: 1554354018244586911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_196
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 79
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0add8cf463c2460800000000000000
+      internalID: 7218204019068346618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_197
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 58
+        width: 76
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f0716c622911860800000000000000
+      internalID: 7498935549778398999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_198
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 68
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14662a6f8c6c1a2c0800000000000000
+      internalID: -4422034792667519423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_199
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 68
+        width: 68
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368e315eb119cd8e0800000000000000
+      internalID: -1667298213040494493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_200
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 61
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13114767e004d3cb0800000000000000
+      internalID: -4882675990138711759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_201
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 74
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c24421931931d030800000000000000
+      internalID: 3517655540155302596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_202
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 66
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b767bb070e3a9dd0800000000000000
+      internalID: -2478600444931774536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_203
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 60
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05acbca82921b7e0800000000000000
+      internalID: -1751573525396937462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_204
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 58
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6a0ad8ac2386770800000000000000
+      internalID: 8604182933632231165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_205
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 55
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c5678e52b1e9ae0800000000000000
+      internalID: -1540764172886319985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_206
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 68
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e2b20bad85c8800800000000000000
+      internalID: 615964945324650114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_207
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 60
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d074aaefa6113d270800000000000000
+      internalID: 8273976091646510861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_208
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 27
+        width: 52
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9979a1c192c1990800000000000000
+      internalID: -7414005685876713055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_209
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 41
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e148d5ea0ae6290800000000000000
+      internalID: -7895196425980207569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_210
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 20
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffea7f7924948e020800000000000000
+      internalID: 2371225754176827135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_211
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 22
+        width: 69
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbb1f34f1ae0f620800000000000000
+      internalID: 2805999987856620477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_212
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 40
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0c4e2a29238e7c0800000000000000
+      internalID: -4041925060185505619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_213
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 26
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcaf4dff29debaf90800000000000000
+      internalID: -6941193185048331573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_214
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 27
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0d202c55f8ee3c0800000000000000
+      internalID: -4328364593366511405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_215
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 21
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceda70b63a8993410800000000000000
+      internalID: 1457363782073822700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_216
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 22
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f30c45561a0a590800000000000000
+      internalID: -7664949109198930167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_217
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 27
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22220a43e84da690800000000000000
+      internalID: -7589329656012987858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_218
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 25
+        width: 50
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3a9a06f2b4c9970800000000000000
+      internalID: 8762961641813418980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_219
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 35
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d5fc8e317c75890800000000000000
+      internalID: -7469282568646468206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_220
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 35
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9a61bc4afa214b0800000000000000
+      internalID: -5471117474984973875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_221
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 28
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb4055e515113570800000000000000
+      internalID: 8444553960082131915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_222
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 35
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65190a1df4fb9ac0800000000000000
+      internalID: -3847212088757250705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_223
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 33
+        width: 55
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8b3402f5168e350800000000000000
+      internalID: 6046189560935987369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_224
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 35
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a234fa49f156b20800000000000000
+      internalID: 3126940239734712934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_225
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 35
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e32b58688060b280800000000000000
+      internalID: -9029611113895222303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_226
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 27
+        width: 48
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac1cba014e173dd0800000000000000
+      internalID: -2506501402906583891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_227
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 33
+        width: 49
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994c85b58c8e237f0800000000000000
+      internalID: -634188650282171239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_228
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 27
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b704ffefe218a72d0800000000000000
+      internalID: -3280167339739365253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_229
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 17
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8da254cd1d946f80800000000000000
+      internalID: -8114187877441426036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_230
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 19
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520e6c128b0609150800000000000000
+      internalID: 5877303857675427877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_231
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 19
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ef2f0e531404580800000000000000
+      internalID: -8844997968492560860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_232
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 27
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd701e6c2684e0fb0800000000000000
+      internalID: -4679723373710735396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_233
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 12
+        width: 396
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83392474be4b80944bd7ae98aebc1218
+      internalID: -779011539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_234
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 283
+        width: 383
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 727138c5030f2f145a27a162222512c8
+      internalID: 2079924672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nimaHint2_235
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 8
+        width: 399
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c92e8f6cf1438648977093cd040d55f
+      internalID: -291314551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e7f5a440f168e0c4294523518354ec6a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nimaHint2_0: 5655282787869256063
+      nimaHint2_1: 3205510323994196749
+      nimaHint2_10: 722273588551558514
+      nimaHint2_100: -8140101647468253495
+      nimaHint2_101: 1580025465077721939
+      nimaHint2_102: 5175762406208752898
+      nimaHint2_103: 9221112671830224218
+      nimaHint2_104: 7122526505815368000
+      nimaHint2_105: -1368203498387580051
+      nimaHint2_106: -8468718118347554721
+      nimaHint2_107: 7442814296131478787
+      nimaHint2_108: -1362074613136640317
+      nimaHint2_109: -457912166732281467
+      nimaHint2_11: 4893430018721760334
+      nimaHint2_110: -8032220568477902902
+      nimaHint2_111: -5789746481951323793
+      nimaHint2_112: -6272111033567638890
+      nimaHint2_113: -3849140446174980448
+      nimaHint2_114: -6604179758801075897
+      nimaHint2_115: -6688385766486736504
+      nimaHint2_116: -335191200724665482
+      nimaHint2_117: 8141089702658383425
+      nimaHint2_118: 3920748420508257114
+      nimaHint2_119: 1257231165972753918
+      nimaHint2_12: 7199391282026974647
+      nimaHint2_120: -6587761850278634657
+      nimaHint2_121: 7080560057684634038
+      nimaHint2_122: 5908347393094769614
+      nimaHint2_123: 7249544864730099831
+      nimaHint2_124: 2056162153663748511
+      nimaHint2_125: 4156105894982032309
+      nimaHint2_126: -3853627071419539354
+      nimaHint2_127: 4463124655642945861
+      nimaHint2_128: 3767602638949593049
+      nimaHint2_129: -247070838869689658
+      nimaHint2_13: 8422829880948304976
+      nimaHint2_130: -329804931210058948
+      nimaHint2_131: 3668598220008408935
+      nimaHint2_132: -1443846204056421054
+      nimaHint2_133: -3849936501987162936
+      nimaHint2_134: -222816627270184125
+      nimaHint2_135: -4631377169436644584
+      nimaHint2_136: -2388234674220230743
+      nimaHint2_137: 7449600617063700797
+      nimaHint2_138: 4009470563848187548
+      nimaHint2_139: 4685344991326726986
+      nimaHint2_14: 5393460647665922564
+      nimaHint2_140: 5240272889164258985
+      nimaHint2_141: 8825985051575613504
+      nimaHint2_142: -1295554352749183775
+      nimaHint2_143: 3017175357927680233
+      nimaHint2_144: 7911707591042420307
+      nimaHint2_145: 857774757428933851
+      nimaHint2_146: -7172593157609513335
+      nimaHint2_147: 7816872566292247841
+      nimaHint2_148: 3392421580358147099
+      nimaHint2_149: -3533416023720058504
+      nimaHint2_15: -2116480111863825467
+      nimaHint2_150: 4217261366976008904
+      nimaHint2_151: 7144865609760263888
+      nimaHint2_152: -617481510554258083
+      nimaHint2_153: -3904798767584774971
+      nimaHint2_154: -7884653685237899559
+      nimaHint2_155: -3753417672089428001
+      nimaHint2_156: -3818888612589160031
+      nimaHint2_157: -4372665361558450668
+      nimaHint2_158: -3221086061892040881
+      nimaHint2_159: -6055908927711744727
+      nimaHint2_16: 4429159960529037561
+      nimaHint2_160: 6844604684623979462
+      nimaHint2_161: 2015302842323739794
+      nimaHint2_162: 5778062889389185091
+      nimaHint2_163: -6783804439104043572
+      nimaHint2_164: -5579453056666271011
+      nimaHint2_165: -1748518044211609009
+      nimaHint2_166: 941410932017189760
+      nimaHint2_167: -2452494374384795530
+      nimaHint2_168: -4319108638005934552
+      nimaHint2_169: -5945680498123401012
+      nimaHint2_17: -344574141674375305
+      nimaHint2_170: 2820854001455465488
+      nimaHint2_171: 4789741211558738769
+      nimaHint2_172: -8926171229393092746
+      nimaHint2_173: -296098049430711112
+      nimaHint2_174: -9090561075433012336
+      nimaHint2_175: -8348816918080400889
+      nimaHint2_176: 4006255409111518994
+      nimaHint2_177: -5763276934213660851
+      nimaHint2_178: 3542867017352110482
+      nimaHint2_179: 7235148152943519523
+      nimaHint2_18: 4049199070133749751
+      nimaHint2_180: -3078544808513546538
+      nimaHint2_181: -6556491964375902995
+      nimaHint2_182: -3774390650888542677
+      nimaHint2_183: 1147047456000925114
+      nimaHint2_184: -5994546556579066892
+      nimaHint2_185: 7209913793103751181
+      nimaHint2_186: -8330961160602934544
+      nimaHint2_187: 3557815609720966631
+      nimaHint2_188: 8446885983797944879
+      nimaHint2_189: 3020331690059265098
+      nimaHint2_19: 8223508448845612216
+      nimaHint2_190: 6503468602583961197
+      nimaHint2_191: 7282026017824050163
+      nimaHint2_192: -480263039345714503
+      nimaHint2_193: 6639800415114044305
+      nimaHint2_194: 5354170395814522049
+      nimaHint2_195: 1554354018244586911
+      nimaHint2_196: 7218204019068346618
+      nimaHint2_197: 7498935549778398999
+      nimaHint2_198: -4422034792667519423
+      nimaHint2_199: -1667298213040494493
+      nimaHint2_2: -8059596955110120045
+      nimaHint2_20: 2170142928756205815
+      nimaHint2_200: -4882675990138711759
+      nimaHint2_201: 3517655540155302596
+      nimaHint2_202: -2478600444931774536
+      nimaHint2_203: -1751573525396937462
+      nimaHint2_204: 8604182933632231165
+      nimaHint2_205: -1540764172886319985
+      nimaHint2_206: 615964945324650114
+      nimaHint2_207: 8273976091646510861
+      nimaHint2_208: -7414005685876713055
+      nimaHint2_209: -7895196425980207569
+      nimaHint2_21: 7797659299910719764
+      nimaHint2_210: 2371225754176827135
+      nimaHint2_211: 2805999987856620477
+      nimaHint2_212: -4041925060185505619
+      nimaHint2_213: -6941193185048331573
+      nimaHint2_214: -4328364593366511405
+      nimaHint2_215: 1457363782073822700
+      nimaHint2_216: -7664949109198930167
+      nimaHint2_217: -7589329656012987858
+      nimaHint2_218: 8762961641813418980
+      nimaHint2_219: -7469282568646468206
+      nimaHint2_22: -6914398221881426623
+      nimaHint2_220: -5471117474984973875
+      nimaHint2_221: 8444553960082131915
+      nimaHint2_222: -3847212088757250705
+      nimaHint2_223: 6046189560935987369
+      nimaHint2_224: 3126940239734712934
+      nimaHint2_225: -9029611113895222303
+      nimaHint2_226: -2506501402906583891
+      nimaHint2_227: -634188650282171239
+      nimaHint2_228: -3280167339739365253
+      nimaHint2_229: -8114187877441426036
+      nimaHint2_23: 5978864906552573925
+      nimaHint2_230: 5877303857675427877
+      nimaHint2_231: -8844997968492560860
+      nimaHint2_232: -4679723373710735396
+      nimaHint2_233: -779011539
+      nimaHint2_234: 2079924672
+      nimaHint2_235: -291314551
+      nimaHint2_24: -5059969355586621093
+      nimaHint2_25: -5004251701361147402
+      nimaHint2_26: -4892763812587236693
+      nimaHint2_27: 3727114110650700852
+      nimaHint2_28: -6378893964835473356
+      nimaHint2_29: 5779579599203859487
+      nimaHint2_3: 3805506799518813201
+      nimaHint2_30: -7247501660583855929
+      nimaHint2_31: -3060596288541850275
+      nimaHint2_32: -592330382554712642
+      nimaHint2_33: 8201855344128838712
+      nimaHint2_34: -4304423077616080442
+      nimaHint2_35: 28799449710759862
+      nimaHint2_36: -922508684161006530
+      nimaHint2_37: 8210976459041977354
+      nimaHint2_38: -28132965300470753
+      nimaHint2_39: -8144242474440276292
+      nimaHint2_4: 2015802733815093979
+      nimaHint2_40: 3936664074171219079
+      nimaHint2_41: 2093827523073613091
+      nimaHint2_42: -410474609902902560
+      nimaHint2_43: 2624681806309714709
+      nimaHint2_44: 1585698042580771397
+      nimaHint2_45: 5458433643620433279
+      nimaHint2_46: 2234865327238061844
+      nimaHint2_47: 2833539058935161032
+      nimaHint2_48: 5058317391592226740
+      nimaHint2_49: 6237518497650339311
+      nimaHint2_5: 6222471328194723737
+      nimaHint2_50: -595125344908878265
+      nimaHint2_51: 6481974776525843215
+      nimaHint2_52: 2793937592594156278
+      nimaHint2_53: -1735633132444246179
+      nimaHint2_54: 77615260091859848
+      nimaHint2_55: 9080846035544050352
+      nimaHint2_56: -6743899226897778085
+      nimaHint2_57: -6776570471012152986
+      nimaHint2_58: 4534852478961674457
+      nimaHint2_59: 1632406012897666761
+      nimaHint2_6: -7507025111830564305
+      nimaHint2_60: -2790552577705710093
+      nimaHint2_61: -6581215240777767924
+      nimaHint2_62: -1143418946454720674
+      nimaHint2_63: -6192074523525179725
+      nimaHint2_64: -5925584682978012857
+      nimaHint2_65: 1142399367094673797
+      nimaHint2_66: -7111761577876015435
+      nimaHint2_67: 1154352413666330311
+      nimaHint2_68: -2716591336486730426
+      nimaHint2_69: 4114993053753841170
+      nimaHint2_7: -2856782519334366553
+      nimaHint2_70: -7612373549974393839
+      nimaHint2_71: -1487892085707873742
+      nimaHint2_72: -5536717881254886078
+      nimaHint2_73: -3994536354588702358
+      nimaHint2_74: -6693570658325253484
+      nimaHint2_75: -6759987014841386442
+      nimaHint2_76: -4734527716753560194
+      nimaHint2_77: -4106327348754583090
+      nimaHint2_78: -4521007946156764280
+      nimaHint2_79: 3324198354702932759
+      nimaHint2_8: -4072575593437222384
+      nimaHint2_80: 2657923955726483406
+      nimaHint2_81: 6815497578724597625
+      nimaHint2_82: -3203122582226565157
+      nimaHint2_83: -2251923395710981592
+      nimaHint2_84: -5054273183646220807
+      nimaHint2_85: 8712421707697009270
+      nimaHint2_86: -8862289026107379481
+      nimaHint2_87: 7057568254313226772
+      nimaHint2_88: 8318733529528490653
+      nimaHint2_89: 2861545957002220561
+      nimaHint2_9: -7555165765871542599
+      nimaHint2_90: 6526905919888701554
+      nimaHint2_91: -3770881676103008990
+      nimaHint2_92: 291281251382003254
+      nimaHint2_93: 207892794556232006
+      nimaHint2_94: -5479263203919801082
+      nimaHint2_95: 5573569501177027915
+      nimaHint2_96: 7406517210892567921
+      nimaHint2_97: 2829080857000816977
+      nimaHint2_98: -3019691506221858054
+      nimaHint2_99: -9100839366912505608
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
