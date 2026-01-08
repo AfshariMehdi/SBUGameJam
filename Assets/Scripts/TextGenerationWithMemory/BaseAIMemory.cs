@@ -7,8 +7,10 @@ using TMPro;
 
 public abstract class BaseAIMemory : MonoBehaviour
 {
+    protected string apiKey = MetisConfig.APIKey;
+    
+    
     [Header("Base Settings")]
-    public string apiKey = "PASTE_KEY_HERE";
     [TextArea(5, 15)] public string systemPersona = "You are Firooz..."; // پرسونا را اینجا کپی کن
     
     // --- تغییر ۱: جایگزینی GameState با CharacterState ---
