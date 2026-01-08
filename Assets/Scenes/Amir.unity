@@ -6015,6 +6015,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 434324573}
   whisper: {fileID: 2095910451}
+  micButtonImage: {fileID: 0}
+  idleSprite: {fileID: 0}
+  recordingSprite: {fileID: 0}
+  sendingIndicator: {fileID: 0}
 --- !u!114 &434324575
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9002,6 +9006,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 597616491}
   whisper: {fileID: 203756735}
+  micButtonImage: {fileID: 0}
+  idleSprite: {fileID: 0}
+  recordingSprite: {fileID: 0}
+  sendingIndicator: {fileID: 0}
 --- !u!114 &597616493
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9469,6 +9477,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 616077627}
   whisper: {fileID: 1807761377}
+  micButtonImage: {fileID: 0}
+  idleSprite: {fileID: 0}
+  recordingSprite: {fileID: 0}
+  sendingIndicator: {fileID: 0}
 --- !u!114 &616077629
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13733,6 +13745,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 891787450}
   whisper: {fileID: 1378268291}
+  micButtonImage: {fileID: 0}
+  idleSprite: {fileID: 0}
+  recordingSprite: {fileID: 0}
+  sendingIndicator: {fileID: 0}
 --- !u!114 &891787452
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16135,7 +16151,7 @@ GameObject:
   - component: {fileID: 1011559004}
   - component: {fileID: 1011559003}
   m_Layer: 5
-  m_Name: Stage4
+  m_Name: Stage6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22994,6 +23010,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 1576815148}
   whisper: {fileID: 268577538}
+  micButtonImage: {fileID: 0}
+  idleSprite: {fileID: 0}
+  recordingSprite: {fileID: 0}
+  sendingIndicator: {fileID: 0}
 --- !u!114 &1576815150
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28442,6 +28462,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 1978703465}
   whisper: {fileID: 1639388858}
+  micButtonImage: {fileID: 0}
+  idleSprite: {fileID: 0}
+  recordingSprite: {fileID: 0}
+  sendingIndicator: {fileID: 0}
 --- !u!114 &1978703467
 MonoBehaviour:
   m_ObjectHideFlags: 0
