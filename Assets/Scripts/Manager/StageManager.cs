@@ -9,7 +9,7 @@ public class StageManager : MonoBehaviour
 
     private List<int> selectedStages = new List<int>();
     private int currentStageIndex = 0;
-
+    public FadeController fadeController;
     void Start()
     {
         PrepareStages();
@@ -42,6 +42,7 @@ public class StageManager : MonoBehaviour
         StageData stage = stages[stageID];
         stage.stageRoot.SetActive(true);
         stage.typewriterPanel.SetActive(true);
+        yield return StartCoroutine(fadeController.FadeIn());
         RTLTypewriter tw = stage.typewriterPanel.GetComponentInChildren<RTLTypewriter>();
     
         if (tw != null)
@@ -50,34 +51,35 @@ public class StageManager : MonoBehaviour
             tw.SetText(textToDisplay);
             yield return new WaitUntil(() => tw.IsFinished);
         }
-        yield return new WaitForSeconds(1f);
+        yield return StartCoroutine(fadeController.FadeOut());
         stage.typewriterPanel.SetActive(false);
-
+        
         Debug.Log("Playing video: " + stage.introVideo.clip.name);
         // فعال کردن ویدیو
         stage.introVideo.gameObject.SetActive(true);
         stage.introVideo.Play();
 
+        
+
 // صبر تا ویدیو واقعاً شروع بشه
         yield return new WaitUntil(() => stage.introVideo.isPlaying);
+        yield return StartCoroutine(fadeController.FadeIn());
 
 // صبر تا ویدیو تموم بشه
         yield return new WaitUntil(() => !stage.introVideo.isPlaying);
 
 // خاموش کردن ویدیو
+        yield return StartCoroutine(fadeController.FadeOut());
         stage.introVideo.gameObject.SetActive(false);
 
 // روشن کردن Canvas اصلی
         stage.gameCanvas.SetActive(true);
-
-
-
-        // --- شروع بازی ---
-        stage.gameCanvas.SetActive(true);
+        yield return StartCoroutine(fadeController.FadeIn());
     }
 
     public void NextStage()
     {
+
         currentStageIndex++;
 
         if (currentStageIndex >= selectedStages.Count)
