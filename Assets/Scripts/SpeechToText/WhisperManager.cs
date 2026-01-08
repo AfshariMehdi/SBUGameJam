@@ -8,6 +8,7 @@ using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Networking;
+using UnityEngine.Events;
 
 public class WhisperManager : MonoBehaviour
 {
@@ -31,9 +32,10 @@ public class WhisperManager : MonoBehaviour
     [Header("UI")]
     public TMP_Text transcriptText;   // در Inspector ست کن (می‌تواند RTLTMP هم باشد)
 
-    // =========================================================
-    //  NLP Cloud (همون نسخه خودت - دست نزن)
-    // =========================================================
+    [Header ("Events")]
+    public UnityEvent onSendStarted;
+    public UnityEvent onSendFinished;
+
     [Header("NLP Cloud Settings")]
     [SerializeField] private List<string> nlpCloudApiKeys = new List<string>
     {
@@ -123,6 +125,7 @@ public class WhisperManager : MonoBehaviour
             Debug.LogError("TranscribeAudioClip: wavData is empty");
             yield break;
         }
+        onSendStarted?.Invoke();
 
         switch (provider)
         {
@@ -134,11 +137,9 @@ public class WhisperManager : MonoBehaviour
                 yield return TranscribeWithMetis_OpenAIProxy_STT(wavData);
                 break;
         }
+        onSendFinished?.Invoke();
     }
 
-    // =========================================================
-    //  NLP Cloud (همون منطق خودت)  ✅ دست نخورده
-    // =========================================================
     private IEnumerator TranscribeWithNlpCloud(byte[] wavData)
     {
         var task = TranscribeWithNlpCloud_Robust(wavData);
