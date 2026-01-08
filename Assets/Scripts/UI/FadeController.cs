@@ -6,14 +6,14 @@ public class FadeController : MonoBehaviour
     public CanvasGroup canvasGroup;
     public float fadeDuration = 1f;
 
-    public void FadeIn()
+    public IEnumerator FadeOut()
     {
-        StartCoroutine(Fade(1, 0));
+        yield return Fade(0, 1);
     }
 
-    public void FadeOut()
+    public IEnumerator FadeIn()
     {
-        StartCoroutine(Fade(0, 1));
+        yield return Fade(1, 0);
     }
 
     IEnumerator Fade(float start, float end)

@@ -3164,6 +3164,7 @@ MonoBehaviour:
     typewriterPanel: {fileID: 1780189862}
     introVideo: {fileID: 1453511091}
     gameCanvas: {fileID: 437067738}
+  fadeController: {fileID: 1788996886}
 --- !u!1 &381014364
 GameObject:
   m_ObjectHideFlags: 0
@@ -3751,17 +3752,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
---- !u!114 &431561732 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
-  m_PrefabInstance: {fileID: 431561731}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dea2229a35f971a409295bd7e90489ee, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MetisAIClient
 --- !u!4 &431561733 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
@@ -5613,9 +5603,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 431561732}
-        m_TargetAssemblyTypeName: MetisAIClient, Assembly-CSharp
-        m_MethodName: OnSendButtonClick
+      - m_Target: {fileID: 337504425}
+        m_TargetAssemblyTypeName: StageManager, Assembly-CSharp
+        m_MethodName: NextStage
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -15208,7 +15198,7 @@ CanvasGroup:
   m_Enabled: 1
   m_Alpha: 0
   m_Interactable: 1
-  m_BlocksRaycasts: 1
+  m_BlocksRaycasts: 0
   m_IgnoreParentGroups: 1
 --- !u!1 &1791466933
 GameObject:
