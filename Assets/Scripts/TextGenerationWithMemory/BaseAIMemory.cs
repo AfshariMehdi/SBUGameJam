@@ -17,7 +17,7 @@ public abstract class BaseAIMemory : MonoBehaviour
 
     [Header("UI References")]
     public TMP_InputField inputField;
-    public TMP_Text outputText; // نمایش دیالوگ کاراکتر
+    public RTLTypewriter outputText; // نمایش دیالوگ کاراکتر
     public Button sendButton;
     public TMP_Text buttonText;
         
@@ -69,7 +69,7 @@ public abstract class BaseAIMemory : MonoBehaviour
         Debug.Log("SENDING STATE TO AI: " + stateJson);
 
         while (attempts < maxRetries && !success) {
-            if (outputText) outputText.text = attempts == 0 ? "..." : $"Retrying ({attempts})...";
+            if (outputText) outputText.SetText(attempts == 0 ? "..." : $"Retrying ({attempts})...");
             
             string url = GetApiUrl();
             string jsonPayload = GetJsonPayload(promptWithContext);
@@ -103,12 +103,12 @@ public abstract class BaseAIMemory : MonoBehaviour
                 // >>>>>>>>> پایان تغییرات <<<<<<<<<
                 else {
                     Debug.LogError("API Error: " + req.downloadHandler.text);
-                    if (outputText) outputText.text = "Error: " + req.responseCode;
+                    if (outputText) outputText.SetText("Error: " + req.responseCode);
                     break;
                 }
             }
         }
-        if (!success && outputText) outputText.text = "Failed after multiple attempts.";
+        if (!success && outputText) outputText.SetText("Failed after multiple attempts.");
     }
 
     private void HandleSuccessfulResponse(string rawJson) {
@@ -127,7 +127,7 @@ public abstract class BaseAIMemory : MonoBehaviour
         }
 
         // 3. آپدیت UI (دیالوگ)
-        if (outputText) outputText.text = data.dialogue;
+        if (outputText) outputText.SetText(data.dialogue);
 
         // 4. آپدیت اسلایدر اقناع
         if (persuasionSlider) {
@@ -150,11 +150,11 @@ public abstract class BaseAIMemory : MonoBehaviour
         if (currentCharacterState.item_given) {
             Debug.Log("<color=green>SUCCESS! Item Received.</color>");
             // اینجا کد پایان مرحله را صدا بزنید
-            _sm.NextStage();
+            StartCoroutine(FinishLevelSequence());
         }
             
     } catch (System.Exception e) {
-        if (outputText) outputText.text = "Error parsing JSON.";
+        if (outputText) outputText.SetText("Error parsing JSON.");
         Debug.LogError("JSON Parse Error: " + e.Message);
     }
 }
@@ -214,6 +214,30 @@ private void UpdateInputMode(bool isVoiceMode)
         
         // ارسال متن استخراج شده به هوش مصنوعی (انگار کاربر تایپ کرده)
         StartCoroutine(ProcessRequestWithRetry(transcribedText));
+    }
+    
+    // این متد جدید را به کلاس اضافه کن
+    private IEnumerator FinishLevelSequence()
+    {
+        Debug.Log("Game Won! Waiting for text to finish...");
+
+        // اگر متد WaitUntilFinished را به RTLTypewriter اضافه کردی:
+        if (outputText != null)
+        {
+            // 1.5 ثانیه هم بیشتر صبر میکنه تا کاربر فرصت خوندن داشته باشه
+            yield return outputText.WaitUntilFinished(1.5f); 
+        }
+        else
+        {
+            // محض احتیاط اگر outputText نال بود، 3 ثانیه صبر کن
+            yield return new WaitForSeconds(3f); 
+        }
+
+        Debug.Log("Loading Next Stage...");
+        if (_sm != null)
+        {
+            _sm.NextStage();
+        }
     }
 
     // --- کلاس‌های داده جدید ---

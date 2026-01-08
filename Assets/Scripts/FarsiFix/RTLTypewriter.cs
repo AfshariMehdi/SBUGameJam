@@ -27,6 +27,9 @@ public class RTLTypewriter : MonoBehaviour
         if (_typeRoutine != null) StopCoroutine(_typeRoutine);
     
         _textUI.text = newRawText;
+        
+        // I added this line!
+        _textUI.maxVisibleCharacters = 0;
     
         if (typeWriterEffect)
             _typeRoutine = StartCoroutine(TypeTextCoroutine());
@@ -56,5 +59,16 @@ public class RTLTypewriter : MonoBehaviour
         IsFinished = true; 
         _typeRoutine = null;
         OnTypingFinished?.Invoke();
+    }
+    
+    // این متد را به کلاس RTLTypewriter اضافه کنید
+    public IEnumerator WaitUntilFinished(float offsetTime = 0f)
+    {
+        // این دستور یونیتی صبر می‌کند تا شرط داخلش True شود
+        yield return new WaitUntil(() => IsFinished);
+
+        // اگر زمان اضافه (Offset) خواسته بودید، اینجا صبر می‌کند
+        if (offsetTime > 0)
+            yield return new WaitForSeconds(offsetTime);
     }
 }
