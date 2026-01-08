@@ -8,6 +8,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MainMenu.unity
     guid: f6f0f1cddcc148a4a8bfd980857b0b6f
+  - enabled: 1
+    path: Assets/Scenes/Amir-Test.unity
+    guid: eba78b9ed1d822e44b93dcad32e0c2f3
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

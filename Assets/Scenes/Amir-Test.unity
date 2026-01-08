@@ -18663,14 +18663,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageManager
   stages:
-  - stageRoot: {fileID: 564102133}
-    typewriterPanel: {fileID: 1398324731}
-    introVideo: {fileID: 946609791}
-    gameCanvas: {fileID: 1455580165}
   - stageRoot: {fileID: 935434812}
     typewriterPanel: {fileID: 489639599}
     introVideo: {fileID: 1736482419}
     gameCanvas: {fileID: 1158956779}
+  - stageRoot: {fileID: 564102133}
+    typewriterPanel: {fileID: 1398324731}
+    introVideo: {fileID: 946609791}
+    gameCanvas: {fileID: 1455580165}
   - stageRoot: {fileID: 137998354}
     typewriterPanel: {fileID: 2111429337}
     introVideo: {fileID: 808799264}
@@ -20277,9 +20277,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2387170839fb5534d91c8fbedd8cf6a1, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 0
   Mute: 0
