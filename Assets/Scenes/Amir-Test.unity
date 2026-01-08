@@ -1134,6 +1134,7 @@ GameObject:
   - component: {fileID: 105850557}
   - component: {fileID: 105850556}
   - component: {fileID: 105850555}
+  - component: {fileID: 105850558}
   m_Layer: 0
   m_Name: TextBoxEnemy
   m_TagString: Untagged
@@ -1266,6 +1267,20 @@ RectTransform:
   m_AnchoredPosition: {x: 15, y: 7}
   m_SizeDelta: {x: -226.8334, y: -176.0069}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &105850558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 105850554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4a20c9402e7d81498a7e52e63c14001, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
+  typeWriterEffect: 1
+  typeCharTime: 0.05
 --- !u!1 &113028080
 GameObject:
   m_ObjectHideFlags: 0
@@ -2411,7 +2426,7 @@ PrefabInstance:
     - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
       propertyPath: outputText
       value: 
-      objectReference: {fileID: 1160115309}
+      objectReference: {fileID: 1160115312}
     - target: {fileID: 8631599580197608708, guid: 67183ec4544fd184a8c758e952862206, type: 3}
       propertyPath: sendButton
       value: 
@@ -2646,7 +2661,7 @@ PrefabInstance:
     - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
       propertyPath: outputText
       value: 
-      objectReference: {fileID: 1997300228}
+      objectReference: {fileID: 1997300231}
     - target: {fileID: 6240848569730562234, guid: 2afe9008a1fab2241873b2df2723586b, type: 3}
       propertyPath: sendButton
       value: 
@@ -3869,7 +3884,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -3883,7 +3898,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 1772762145}
   m_HandleRect: {fileID: 0}
@@ -5037,7 +5052,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -5051,7 +5066,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 1464881557}
   m_HandleRect: {fileID: 0}
@@ -5260,7 +5275,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -5274,7 +5289,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 1471365070}
   m_HandleRect: {fileID: 0}
@@ -6580,7 +6595,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoiceController
   mic: {fileID: 768335733}
-  whisper: {fileID: 2124661676}
+  whisper: {fileID: 2124661677}
 --- !u!114 &768335735
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7855,7 +7870,7 @@ PrefabInstance:
     - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
       propertyPath: outputText
       value: 
-      objectReference: {fileID: 105850555}
+      objectReference: {fileID: 105850558}
     - target: {fileID: 8304940754870101416, guid: 2cb564a72587dda4ca4ca41678f5914c, type: 3}
       propertyPath: sendButton
       value: 
@@ -8146,7 +8161,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -8160,7 +8175,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 1321453404}
   m_HandleRect: {fileID: 0}
@@ -10327,6 +10342,7 @@ GameObject:
   - component: {fileID: 1160115311}
   - component: {fileID: 1160115310}
   - component: {fileID: 1160115309}
+  - component: {fileID: 1160115312}
   m_Layer: 0
   m_Name: TextBoxEnemy
   m_TagString: Untagged
@@ -10460,6 +10476,20 @@ RectTransform:
   m_AnchoredPosition: {x: -0.000030517578, y: 0}
   m_SizeDelta: {x: -268.131, y: -170}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1160115312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160115308}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4a20c9402e7d81498a7e52e63c14001, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
+  typeWriterEffect: 1
+  typeCharTime: 0.05
 --- !u!1 &1162831080
 GameObject:
   m_ObjectHideFlags: 0
@@ -13442,7 +13472,7 @@ PrefabInstance:
     - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
       propertyPath: outputText
       value: 
-      objectReference: {fileID: 2018148600}
+      objectReference: {fileID: 2018148603}
     - target: {fileID: 9138003898664314850, guid: 5f3954acc6b66274e8c5c346ab102d21, type: 3}
       propertyPath: sendButton
       value: 
@@ -14235,7 +14265,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -14249,7 +14279,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 0}
   m_FillRect: {fileID: 734794465}
   m_HandleRect: {fileID: 0}
@@ -14328,14 +14358,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageManager
   stages:
-  - stageRoot: {fileID: 564102133}
-    typewriterPanel: {fileID: 1398324731}
-    introVideo: {fileID: 946609791}
-    gameCanvas: {fileID: 1455580165}
   - stageRoot: {fileID: 935434812}
     typewriterPanel: {fileID: 489639599}
     introVideo: {fileID: 1736482419}
     gameCanvas: {fileID: 1158956779}
+  - stageRoot: {fileID: 564102133}
+    typewriterPanel: {fileID: 1398324731}
+    introVideo: {fileID: 946609791}
+    gameCanvas: {fileID: 1455580165}
   - stageRoot: {fileID: 137998354}
     typewriterPanel: {fileID: 2111429337}
     introVideo: {fileID: 808799264}
@@ -17454,6 +17484,7 @@ GameObject:
   - component: {fileID: 1997300230}
   - component: {fileID: 1997300229}
   - component: {fileID: 1997300228}
+  - component: {fileID: 1997300231}
   m_Layer: 0
   m_Name: TextBoxEnemy
   m_TagString: Untagged
@@ -17586,6 +17617,20 @@ RectTransform:
   m_AnchoredPosition: {x: 2, y: 1}
   m_SizeDelta: {x: -350.3907, y: -324.361}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1997300231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1997300227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4a20c9402e7d81498a7e52e63c14001, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
+  typeWriterEffect: 1
+  typeCharTime: 0.05
 --- !u!1 &2018148599
 GameObject:
   m_ObjectHideFlags: 0
@@ -17597,6 +17642,7 @@ GameObject:
   - component: {fileID: 2018148602}
   - component: {fileID: 2018148601}
   - component: {fileID: 2018148600}
+  - component: {fileID: 2018148603}
   m_Layer: 0
   m_Name: TextBoxEnemy
   m_TagString: Untagged
@@ -17729,6 +17775,20 @@ RectTransform:
   m_AnchoredPosition: {x: 1.6523132, y: -15}
   m_SizeDelta: {x: -182.6113, y: -170}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2018148603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018148599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4a20c9402e7d81498a7e52e63c14001, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
+  typeWriterEffect: 1
+  typeCharTime: 0.05
 --- !u!1 &2022446968
 GameObject:
   m_ObjectHideFlags: 0
@@ -19181,6 +19241,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2052107518}
     m_Modifications:
+    - target: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: provider
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: metisSttModelName
+      value: whisper-1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2744137510843480802, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: micButton
       value: 
@@ -19196,7 +19268,7 @@ PrefabInstance:
     - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: outputText
       value: 
-      objectReference: {fileID: 817549851}
+      objectReference: {fileID: 817549854}
     - target: {fileID: 5802874587957353378, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
       propertyPath: sendButton
       value: 
@@ -19253,7 +19325,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2744137510843480802, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -19274,9 +19347,9 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7050173122918784036, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
   m_PrefabInstance: {fileID: 2124661673}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2124661676 stripped
+--- !u!114 &2124661677 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2744137510843480802, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
+  m_CorrespondingSourceObject: {fileID: 1155520976079736079, guid: 94b79279ad42d634ca148c720b23630e, type: 3}
   m_PrefabInstance: {fileID: 2124661673}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}

@@ -88,10 +88,10 @@ public class WhisperManager : MonoBehaviour
     [SerializeField] private string metisApiKey = "YOUR_METIS_TOKEN";
 
     [Tooltip("داخل ایران: https://api.metisai.ir/openai/v1 | خارج/تحریم: https://api.tapsage.com/openai/v1")]
-    [SerializeField] private string metisOpenAIBaseUrl = "https://api.tapsage.com/openai/v1";
+    [SerializeField] private string metisOpenAIBaseUrl = "https://api.metisai.ir/openai/v1";
 
     [Tooltip("طبق داک متیس برای STT: gpt-4o-transcribe (پیشنهادی)")]
-    [SerializeField] private string metisSttModelName = "gpt-4o-transcribe";
+    [SerializeField] private string metisSttModelName = "whisper-1";
 
     [Tooltip("اگر خطا دادی، اینو false کن تا language ارسال نشه")]
     [SerializeField] private bool metisSendLanguage = true;
