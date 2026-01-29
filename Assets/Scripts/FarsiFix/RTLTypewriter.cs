@@ -15,22 +15,24 @@ public class RTLTypewriter : MonoBehaviour
 
     private RTLTextMeshPro _textUI;
     private Coroutine _typeRoutine;
-
+    public FadeController fadeController;
     void Awake()
     {
         _textUI = GetComponent<RTLTextMeshPro>();
     }
 
-    public void SetText(string newRawText)
+    public IEnumerator SetText(string newRawText)
     {
+
         IsFinished = false; // شروع تایپ
         if (_typeRoutine != null) StopCoroutine(_typeRoutine);
     
         _textUI.text = newRawText;
         
-        // I added this line!
         _textUI.maxVisibleCharacters = 0;
-    
+        yield return StartCoroutine(fadeController.FadeIn());
+        // I added this line!
+        
         if (typeWriterEffect)
             _typeRoutine = StartCoroutine(TypeTextCoroutine());
         else
