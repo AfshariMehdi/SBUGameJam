@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using RTLTMPro;
+using UnityEngine.SceneManagement;
 
 public class StageManager : MonoBehaviour
 {
@@ -10,6 +11,7 @@ public class StageManager : MonoBehaviour
     private List<int> selectedStages = new List<int>();
     private int currentStageIndex = 0;
     public FadeController fadeController;
+    public RectTransform MenuButton;
     void Start()
     {
         PrepareStages();
@@ -18,14 +20,36 @@ public class StageManager : MonoBehaviour
     void PrepareStages()
     {
         selectedStages.Clear();
+        selectedStages.Add(6);
+        int StageSelected = Random.Range(0, 4);
+        if (StageSelected == 0)
+        {
+            selectedStages.Add(1);//firoz
+            selectedStages.Add(2);//bizhan
+            selectedStages.Add(3);//roya
+        }
+        else if (StageSelected == 1)
+        {
+            selectedStages.Add(1);//firoz
+            selectedStages.Add(4);//Nima
+            selectedStages.Add(5);//bibiMahtab
+            
+        }
+        else if (StageSelected == 2)
+        {
+            selectedStages.Add(3);//roya
+            selectedStages.Add(4);//Nima
+            selectedStages.Add(5);//bibiMahtab
+        }
+        else if (StageSelected == 3)
+        {
+            selectedStages.Add(2);//bizhan
+            selectedStages.Add(3);//roya
+            selectedStages.Add(5);//bibiMahtab
+        }
         selectedStages.Add(0);
-        selectedStages.Add(1);
-        selectedStages.Add(2);
-        selectedStages.Add(3);
-        selectedStages.Add(4);
-        // seselectedStages.Add(Random.Range(0, 4));
-        // selectedStages.Add(Random.Range(4, 7));
-        // selectedStages.Add(Random.Range(7, 10));
+        selectedStages.Add(7);
+
         StartGame();
     }
 
@@ -37,49 +61,62 @@ public class StageManager : MonoBehaviour
 
     IEnumerator PlayStage(int stageID)
     {
-        if (stageID != 0)
+        Debug.Log(stageID);
+        if (stageID == 6 || stageID == 7 )
         {
+            StageData stage = stages[stageID];
+            stage.stageRoot.SetActive(true);
+            Debug.Log("Playing video: " + stage.introVideo.clip.name);
+            stage.introVideo.gameObject.SetActive(true);
+            stage.introVideo.Play();
+
+            yield return new WaitUntil(() => stage.introVideo.isPlaying);
+            yield return new WaitUntil(() => !stage.introVideo.isPlaying);
+            yield return StartCoroutine(fadeController.FadeOut());
+            stage.introVideo.gameObject.SetActive(false);
+            if (stageID == 6) NextStage();
+            else if (stageID == 7)
+            {
+                UIAnimationManager.Instance.ShowWindow(MenuButton , 0.5f);
+            }
+        }
+        else
+        {
+            DisableAllStages();
+
+            StageData stage = stages[stageID];
+            stage.stageRoot.SetActive(true);
+            stage.typewriterPanel.SetActive(true);
+
+            RTLTypewriter tw = stage.typewriterPanel.GetComponentInChildren<RTLTypewriter>();
+    
+            if (tw != null)
+            {
+
+                string textToDisplay = tw.GetComponent<RTLTextMeshPro>().OriginalText;
+                yield return StartCoroutine(tw.SetText(textToDisplay));
+                yield return new WaitUntil(() => tw.IsFinished);
+            }
+            yield return StartCoroutine(fadeController.FadeOut());
+            stage.typewriterPanel.SetActive(false);
+        
+            Debug.Log("Playing video: " + stage.introVideo.clip.name);
+            stage.introVideo.gameObject.SetActive(true);
+            stage.introVideo.Play();
+
+            yield return new WaitUntil(() => stage.introVideo.isPlaying);
+            yield return StartCoroutine(fadeController.FadeIn());
+
+            yield return new WaitUntil(() => !stage.introVideo.isPlaying);
+
+            yield return StartCoroutine(fadeController.FadeOut());
+            stage.introVideo.gameObject.SetActive(false);
+
+            stage.gameCanvas.SetActive(true);
             yield return StartCoroutine(fadeController.FadeIn());
         }
        
-        DisableAllStages();
-
-        StageData stage = stages[stageID];
-        stage.stageRoot.SetActive(true);
-        stage.typewriterPanel.SetActive(true);
-
-        RTLTypewriter tw = stage.typewriterPanel.GetComponentInChildren<RTLTypewriter>();
-    
-        if (tw != null)
-        {
-            string textToDisplay = tw.GetComponent<RTLTextMeshPro>().OriginalText;
-            tw.SetText(textToDisplay);
-            yield return new WaitUntil(() => tw.IsFinished);
-        }
-        yield return StartCoroutine(fadeController.FadeOut());
-        stage.typewriterPanel.SetActive(false);
-        
-        Debug.Log("Playing video: " + stage.introVideo.clip.name);
-        // فعال کردن ویدیو
-        stage.introVideo.gameObject.SetActive(true);
-        stage.introVideo.Play();
-
-        
-
-// صبر تا ویدیو واقعاً شروع بشه
-        yield return new WaitUntil(() => stage.introVideo.isPlaying);
-        yield return StartCoroutine(fadeController.FadeIn());
-
-// صبر تا ویدیو تموم بشه
-        yield return new WaitUntil(() => !stage.introVideo.isPlaying);
-
-// خاموش کردن ویدیو
-        yield return StartCoroutine(fadeController.FadeOut());
-        stage.introVideo.gameObject.SetActive(false);
-
-// روشن کردن Canvas اصلی
-        stage.gameCanvas.SetActive(true);
-        yield return StartCoroutine(fadeController.FadeIn());
+       
     }
 
     public void NextStage()
@@ -92,7 +129,7 @@ public class StageManager : MonoBehaviour
             Debug.Log("Game Finished");
             return;
         }
-
+        
         StartCoroutine(PlayStage(selectedStages[currentStageIndex]));
     }
     void DisableAllStages()
@@ -100,10 +137,23 @@ public class StageManager : MonoBehaviour
         foreach (var stage in stages)
         {
             stage.stageRoot.SetActive(false);
-            stage.typewriterPanel.SetActive(false);
+            if (stage.typewriterPanel != null)
+            {
+                stage.typewriterPanel.SetActive(false);
+            }
+            
             stage.introVideo.gameObject.SetActive(false);
-            stage.gameCanvas.SetActive(false);
+            if (stage.gameCanvas != null)
+            {
+                stage.gameCanvas.SetActive(false);
+            }
+            
         }
+    }
+
+    public void ReturnToMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
     }
 }
 
