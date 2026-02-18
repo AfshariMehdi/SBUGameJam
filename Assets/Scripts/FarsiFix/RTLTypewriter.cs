@@ -23,16 +23,19 @@ public class RTLTypewriter : MonoBehaviour
 
     public IEnumerator SetText(string newRawText)
     {
+        IsFinished = false;
 
-        IsFinished = false; // شروع تایپ
-        if (_typeRoutine != null) StopCoroutine(_typeRoutine);
-    
-        _textUI.text = newRawText;
-        
+        if (_typeRoutine != null)
+            StopCoroutine(_typeRoutine);
+
+        _textUI.text = newRawText ?? "";
         _textUI.maxVisibleCharacters = 0;
-        yield return StartCoroutine(fadeController.FadeIn());
-        // I added this line!
-        
+
+        if (fadeController != null && fadeController.gameObject.activeInHierarchy)
+        {
+            yield return StartCoroutine(fadeController.FadeIn());
+        }
+
         if (typeWriterEffect)
             _typeRoutine = StartCoroutine(TypeTextCoroutine());
         else
@@ -41,6 +44,7 @@ public class RTLTypewriter : MonoBehaviour
             FinishTyping();
         }
     }
+
 
     private IEnumerator TypeTextCoroutine()
     {
@@ -63,13 +67,10 @@ public class RTLTypewriter : MonoBehaviour
         OnTypingFinished?.Invoke();
     }
     
-    // این متد را به کلاس RTLTypewriter اضافه کنید
     public IEnumerator WaitUntilFinished(float offsetTime = 0f)
     {
-        // این دستور یونیتی صبر می‌کند تا شرط داخلش True شود
         yield return new WaitUntil(() => IsFinished);
 
-        // اگر زمان اضافه (Offset) خواسته بودید، اینجا صبر می‌کند
         if (offsetTime > 0)
             yield return new WaitForSeconds(offsetTime);
     }
