@@ -11,7 +11,7 @@ public abstract class BaseAIMemory : MonoBehaviour
     
     
     [Header("Base Settings")]
-    [TextArea(5, 15)] public string systemPersona = "You are Firooz..."; // پرسونا را اینجا کپی کن
+    [TextArea(5, 15)] public string systemPersona = "";
     
     // --- تغییر ۱: جایگزینی GameState با CharacterState ---
     [Header("NPC Psychology (Memory)")]

@@ -22,21 +22,25 @@ public class KingBossController : MonoBehaviour
 
     [Header("--- Boss Stats ---")] [Range(0, 100)]
     public int currentEgo = 100;
-
+    public CharacterManager characterManager;
+    
     public bool isGameFinished = false;
-
 
     [Header("--- UI References ---")] public TMP_InputField inputField;
 
-    public TMP_Text outputText;
+    public RTLTypewriter outputText;
 
     public Button sendButton;
 
     public TMP_Text buttonText;
+    
+    public FadeController fadeController;
 
     public Slider egoSlider;
 
     public GameObject winPanel;
+        
+    private StageManager _sm;
 
 
     [Header("--- Settings ---")] public float cooldownTime = 4f;
@@ -48,7 +52,10 @@ public class KingBossController : MonoBehaviour
 
     {
         currentEgo = 100;
-
+        
+        if (characterManager != null)
+            characterManager.EV = currentEgo;
+        
         isGameFinished = false;
 
 
@@ -88,7 +95,7 @@ public class KingBossController : MonoBehaviour
 
             if (sendButton) sendButton.interactable = false;
 
-            if (buttonText) buttonText.text = $"{Mathf.Ceil(currentCooldown)}";
+            if (buttonText) buttonText.text =$"صبر کن {Mathf.Ceil(currentCooldown)}s";
         }
 
         else if (sendButton && !sendButton.interactable)
@@ -96,7 +103,7 @@ public class KingBossController : MonoBehaviour
         {
             sendButton.interactable = true;
 
-            if (buttonText) buttonText.text = "Attack";
+            if (buttonText) buttonText.text = "ارسال";
         }
     }
 
@@ -115,15 +122,14 @@ public class KingBossController : MonoBehaviour
     private IEnumerator ProcessRequest(string prompt)
 
     {
+        var promptWithContext = $"[CURRENT_EGO: {currentEgo}]\n\nPlayer Attacks: {prompt}";
+        
         currentCooldown = cooldownTime;
 
-        if (outputText) outputText.text = "...";
+        if (outputText) outputText.SetText("...");
 
 
 // ارسال پرسونای اینسپکتور + وضعیت فعلی
-
-        var promptWithContext = $"[CURRENT_EGO: {currentEgo}]\n\nPlayer Attacks: {prompt}";
-
 
         var url = "https://api.metisai.ir/openai/v1/chat/completions";
 
@@ -161,7 +167,7 @@ public class KingBossController : MonoBehaviour
             {
                 Debug.LogError("Network Error: " + req.error);
 
-                if (outputText) outputText.text = "Error connecting.";
+                if (outputText) outputText.SetText("Error connecting.");
             }
         }
     }
@@ -173,7 +179,6 @@ public class KingBossController : MonoBehaviour
         try
 
         {
-// 1. استخراج JSON خالص (حذف متون اضافه قبل و بعد)
 
             var cleanJson = rawJson;
 
@@ -227,16 +232,19 @@ public class KingBossController : MonoBehaviour
 
             var cleanDialogue = Regex.Replace(data.dialogue, "<.*?>", string.Empty);
 
-            if (outputText) outputText.text = cleanDialogue;
+            if (outputText)
+                StartCoroutine(outputText.SetText(cleanDialogue));
 
 
 // 5. آپدیت وضعیت
 
-            currentEgo = data.ego;
+            currentEgo = Mathf.Clamp(data.ego, 0, 100);
 
             if (egoSlider) egoSlider.value = currentEgo;
-
-
+            
+            if (characterManager != null)
+                characterManager.EV = currentEgo;
+            
             Debug.Log($"Logic: {data.reasoning} | Ego: {currentEgo}");
 
 
@@ -265,6 +273,8 @@ public class KingBossController : MonoBehaviour
         if (inputField) inputField.interactable = false;
 
         if (sendButton) sendButton.gameObject.SetActive(false);
+        
+        StartCoroutine(FinishLevelSequence());
     }
 
 
@@ -287,6 +297,31 @@ public class KingBossController : MonoBehaviour
 
         return JsonUtility.ToJson(payload);
     }
+    
+    private IEnumerator FinishLevelSequence()
+    {
+        Debug.Log("Game Won! Waiting for text to finish...");
+
+        // اگر متد WaitUntilFinished را به RTLTypewriter اضافه کردی:
+        if (outputText != null)
+        {
+            // 1.5 ثانیه هم بیشتر صبر میکنه تا کاربر فرصت خوندن داشته باشه
+            yield return outputText.WaitUntilFinished(1.5f); 
+        }
+        else
+        {
+            // محض احتیاط اگر outputText نال بود، 3 ثانیه صبر کن
+            yield return new WaitForSeconds(3f); 
+        }
+
+        Debug.Log("Loading Next Stage...");
+        if (_sm != null)
+        {
+            yield return StartCoroutine(fadeController.FadeOut());
+            
+            _sm.NextStage();
+        }
+    }
 
 
 // --- Data Classes ---
@@ -300,10 +335,21 @@ public class KingBossController : MonoBehaviour
         public string dialogue;
 
         public int ego;
-
+        
         public bool is_defeated;
     }
-
+    
+    [System.Serializable]
+    public class CharacterState {
+        [Range(0, 100)] public int persuasion = 10; // میزان اقناع
+        [Range(1, 10)] public int mood = 5;         // حال روحی
+        public string current_emotion = "Neutral";  // حس (برای تغییر اسپرایت)
+        public bool item_given = false;             // آیا آیتم را داد؟
+        
+        // >>>>> این دو خط حتماً باید باشند تا کد ویس کار کند <<<<<
+        public bool voice_required = false;   // آیا الان نوبت ویس است؟
+        public string expected_phrase = "";   // جمله‌ای که باید گفته شود
+    }
 
     [System.Serializable]
     private class RequestPayload
