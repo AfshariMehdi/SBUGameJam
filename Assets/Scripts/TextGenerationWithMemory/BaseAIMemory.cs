@@ -27,6 +27,7 @@ public abstract class BaseAIMemory : MonoBehaviour
         
     // --- تغییر جدید: دکمه میکروفون ---
     public GameObject micButton; // این دکمه را در اینسپکتور وصل کن
+    public RectTransform micGuidePanel;
     
     [Header("New Gameplay UI")]
     public Slider persuasionSlider; // اسلایدر برای نشان دادن میزان راضی شدن NPC
@@ -39,6 +40,9 @@ public abstract class BaseAIMemory : MonoBehaviour
     private float currentCooldown = 0f;
 
     private StageManager _sm;
+    
+    private bool wasVoiceModeActive = false;
+    private bool voiceFirstTimeTriggered = false; // ensures one-time call
 
     private void Start()
     {
@@ -49,10 +53,10 @@ public abstract class BaseAIMemory : MonoBehaviour
         if (currentCooldown > 0) {
             currentCooldown -= Time.deltaTime;
             if (sendButton) sendButton.interactable = false;
-            if (buttonText) buttonText.text = $"Wait {Mathf.Ceil(currentCooldown)}s";
+            if (buttonText) buttonText.text = $"صبر کن  {Mathf.Ceil(currentCooldown)}s";
         } else if (sendButton && !sendButton.interactable) {
             sendButton.interactable = true;
-            if (buttonText) buttonText.text = "Send";
+            if (buttonText) buttonText.text = "ارسال";
         }
     }
 
@@ -164,49 +168,58 @@ public abstract class BaseAIMemory : MonoBehaviour
 }
 
 // --- متد جدید برای سوییچ کردن بین کیبورد و میکروفون ---
-private void UpdateInputMode(bool isVoiceMode)
-{
-    if (isVoiceMode)
+    private void UpdateInputMode(bool isVoiceMode)
     {
-        // === حالت چالش صوتی فعال شد ===
-        
-        // 1. غیرفعال کردن تایپ
-        if (inputField) {
-            inputField.text = ""; 
-            inputField.interactable = false;
-            // نمایش متن راهنما داخل فیلد
-            if (inputField.placeholder is TMP_Text placeholder) {
-                placeholder.text = $"بگو: \"{currentCharacterState.expected_phrase}\"";
+        // Detect transition from OFF → ON
+        if (isVoiceMode && !wasVoiceModeActive)
+        {
+            if (!voiceFirstTimeTriggered)
+            {
+                voiceFirstTimeTriggered = true;
+                OnFirstVoiceModeActivated();
             }
         }
 
-        // 2. مخفی کردن دکمه ارسال متنی
-        if (sendButton) sendButton.gameObject.SetActive(false);
+        wasVoiceModeActive = isVoiceMode;
 
-        // 3. نمایش دکمه میکروفون
-        if (micButton) micButton.SetActive(true);
-        
-        Debug.Log($"<color=orange>VOICE MODE ACTIVATED. Waiting for: {currentCharacterState.expected_phrase}</color>");
-    }
-    else
-    {
-        // === برگشت به حالت عادی (تایپ) ===
+        if (isVoiceMode)
+        {
+            // === Voice Mode ===
 
-        // 1. فعال کردن تایپ
-        if (inputField) {
-            inputField.interactable = true;
-            if (inputField.placeholder is TMP_Text placeholder) {
-                placeholder.text = "Type here...";
+            if (inputField) {
+                inputField.text = "";
+                inputField.interactable = false;
+
+                if (inputField.placeholder is TMP_Text placeholder) {
+                    placeholder.text = $"بگو: \"{currentCharacterState.expected_phrase}\"";
+                }
             }
+
+            if (sendButton) sendButton.gameObject.SetActive(false);
+            if (micButton) micButton.SetActive(true);
         }
+        else
+        {
+            // === Normal Mode ===
 
-        // 2. نمایش دکمه ارسال
-        if (sendButton) sendButton.gameObject.SetActive(true);
+            if (inputField) {
+                inputField.interactable = true;
 
-        // 3. مخفی کردن دکمه میکروفون
-        if (micButton) micButton.SetActive(false);
+                if (inputField.placeholder is TMP_Text placeholder) {
+                    placeholder.text = "متن را وارد کنید";
+                }
+            }
+
+            if (sendButton) sendButton.gameObject.SetActive(true);
+            if (micButton) micButton.SetActive(false);
+        }
     }
-}
+    
+    private void OnFirstVoiceModeActivated()
+    {
+        UIAnimationManager.Instance.ShowWindow(micGuidePanel, 0.5f);
+    }
+
     
     // این تابع را از اسکریپت VoiceManager خودت صدا بزن
     // وقتی کاربر ویسش تمام شد و متن تبدیل شد، متن را به این تابع بده
@@ -276,6 +289,32 @@ private void UpdateInputMode(bool isVoiceMode)
     protected virtual void SetupHeaders(UnityWebRequest req) {
         req.SetRequestHeader("Content-Type", "application/json");
         req.SetRequestHeader("Authorization", "Bearer " + apiKey.Trim());
+    }
+    
+    public void ForceVoiceSuccess()
+    {
+        // Only makes sense if we are currently in a voice-required challenge
+        if (currentCharacterState == null || !currentCharacterState.voice_required)
+        {
+            Debug.LogWarning("ForceVoiceSuccess called but voice_required is false. Ignoring.");
+            return;
+        }
+
+        string phrase = currentCharacterState.expected_phrase;
+
+        if (string.IsNullOrWhiteSpace(phrase))
+        {
+            Debug.LogWarning("ForceVoiceSuccess: expected_phrase is empty. Cannot simulate success.");
+            return;
+        }
+
+        Debug.LogWarning($"<color=yellow>VOICE FAIL-LIMIT REACHED -> Simulating success with expected phrase:</color> {phrase}");
+
+        currentCharacterState.voice_required = false;
+        UpdateInputMode(false);
+        
+        // Send to AI exactly like a successful transcription would
+        SubmitVoiceMessage(phrase);
     }
 }
 

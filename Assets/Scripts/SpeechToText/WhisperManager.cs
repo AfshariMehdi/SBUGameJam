@@ -106,6 +106,15 @@ public class WhisperManager : MonoBehaviour
     {
         public string text;
     }
+    
+    [Header("Mission Fail-Safe")]
+    [SerializeField] private int failLimitToAutoComplete = 3;   // after N failed sends
+    [SerializeField] private bool resetFailCountOnSuccess = true;
+    
+    public UnityEvent onFailLimitReached;  // hook this in Inspector to your mission complete
+    public UnityEvent onTranscriptionFailed; // optional: UI feedback
+
+    private int failCount;
 
     // =========================================================
     //  API اصلی که VoiceController صدا می‌زند
@@ -114,33 +123,40 @@ public class WhisperManager : MonoBehaviour
     {
         if (clip == null)
         {
-            Debug.LogError("TranscribeAudioClip: clip is null");
+            RegisterFailure("clip is null");
             yield break;
         }
 
-        // AudioClip → WAV
         byte[] wavData = WavUtility.FromAudioClip(clip);
         if (wavData == null || wavData.Length == 0)
         {
-            Debug.LogError("TranscribeAudioClip: wavData is empty");
+            RegisterFailure("wavData is empty");
             yield break;
         }
+
         onSendStarted?.Invoke();
+
+        bool success = false;
 
         switch (provider)
         {
             case STTProvider.NLPCloud:
-                yield return TranscribeWithNlpCloud(wavData);
+                yield return TranscribeWithNlpCloud(wavData, s => success = s);
                 break;
 
             case STTProvider.Metis_OpenAIProxy_STT:
-                yield return TranscribeWithMetis_OpenAIProxy_STT(wavData);
+                yield return TranscribeWithMetis_OpenAIProxy_STT(wavData, s => success = s);
                 break;
         }
+
+        if (!success)
+            RegisterFailure("provider returned no transcript");
+
         onSendFinished?.Invoke();
     }
 
-    private IEnumerator TranscribeWithNlpCloud(byte[] wavData)
+
+    private IEnumerator TranscribeWithNlpCloud(byte[] wavData, Action<bool> done)
     {
         var task = TranscribeWithNlpCloud_Robust(wavData);
 
@@ -149,29 +165,34 @@ public class WhisperManager : MonoBehaviour
 
         if (task.IsFaulted)
         {
-            Debug.LogError("[NLP Cloud] Exception: " + task.Exception?.GetBaseException().Message);
+            RegisterFailure("[NLP Cloud] " + task.Exception?.GetBaseException().Message);
+            done?.Invoke(false);
             yield break;
         }
 
         var rawJson = task.Result;
-        Debug.Log("[NLP Cloud] Raw body:\n" + rawJson);
 
         NlpAsrResponse result = null;
-        try
-        {
-            result = JsonUtility.FromJson<NlpAsrResponse>(rawJson);
-        }
+        try { result = JsonUtility.FromJson<NlpAsrResponse>(rawJson); }
         catch (Exception e)
         {
-            Debug.LogError("[NLP Cloud] JSON parse failed: " + e.Message);
+            RegisterFailure("[NLP Cloud] JSON parse failed: " + e.Message);
+            done?.Invoke(false);
             yield break;
         }
 
         if (!string.IsNullOrWhiteSpace(result?.text))
+        {
             SetTranscript(result.text);
+            done?.Invoke(true);
+        }
         else
-            Debug.LogError("[NLP Cloud] transcript empty. JSON:\n" + rawJson);
+        {
+            RegisterFailure("[NLP Cloud] transcript empty");
+            done?.Invoke(false);
+        }
     }
+
 
     private async Task<string> TranscribeWithNlpCloud_Robust(byte[] wavData)
     {
@@ -301,101 +322,109 @@ public class WhisperManager : MonoBehaviour
     // =========================================================
     //  Metis OpenAI Proxy STT (فقط STT ساده، بدون generate/storage/polling)
     // =========================================================
-    private IEnumerator TranscribeWithMetis_OpenAIProxy_STT(byte[] wavData)
+    private IEnumerator TranscribeWithMetis_OpenAIProxy_STT(byte[] wavData, Action<bool> done)
+{
+    if (wavData == null || wavData.Length == 0)
     {
-
-        if (wavData == null || wavData.Length == 0)
-        {
-            Debug.LogError("[MetisSTT] wavData is empty.");
-            yield break;
-        }
-
-        string token = (metisApiKey ?? "").Replace("\r", "").Replace("\n", "").Trim();
-        if (string.IsNullOrWhiteSpace(token))
-        {
-            Debug.LogError("[MetisSTT] API key is empty.");
-            yield break;
-        }
-
-        string baseUrl = (metisOpenAIBaseUrl ?? "").TrimEnd('/');
-        if (string.IsNullOrWhiteSpace(baseUrl))
-        {
-            Debug.LogError("[MetisSTT] metisOpenAIBaseUrl is empty.");
-            yield break;
-        }
-
-        string url = baseUrl + "/audio/transcriptions";
-
-        WWWForm form = new WWWForm();
-        form.AddBinaryData("file", wavData, "audio.wav", "audio/wav");
-        form.AddField("model", string.IsNullOrWhiteSpace(metisSttModelName) ? "gpt-4o-transcribe" : metisSttModelName.Trim());
-
-        // اختیاری‌ها
-        if (metisSendResponseFormat)
-            form.AddField("response_format", "json");
-
-        if (metisSendLanguage && !string.IsNullOrWhiteSpace(inputLanguageCode))
-            form.AddField("language", inputLanguageCode.Trim());
-
-        Debug.Log($"[MetisSTT] POST {url} | model={metisSttModelName} | lang={(metisSendLanguage ? inputLanguageCode : "(disabled)")}");
-        Debug.Log($"wav bytes = {wavData.Length}");
-        Debug.Log($"header = {(char)wavData[0]}{(char)wavData[1]}{(char)wavData[2]}{(char)wavData[3]}"); // باید RIFF باشه
-
-        using (UnityWebRequest req = UnityWebRequest.Post(url, form))
-        {
-            req.SetRequestHeader("Authorization", "Bearer " + token);
-
-            // مثل کد چت‌ات
-            req.chunkedTransfer = false;
-            req.useHttpContinue = false;
-
-            yield return req.SendWebRequest();
-
-            string body = req.downloadHandler != null ? req.downloadHandler.text : "";
-
-            Debug.Log($"[MetisSTT] HTTP {req.responseCode} | {req.result}");
-            Debug.Log("[MetisSTT] Body: " + body);
-
-            if (req.result != UnityWebRequest.Result.Success)
-            {
-                Debug.LogError("[MetisSTT] Request failed: " + req.error);
-                yield break;
-            }
-
-            OpenAITranscriptionResponse parsed = null;
-            try
-            {
-                parsed = JsonUtility.FromJson<OpenAITranscriptionResponse>(body);
-            }
-            catch (Exception e)
-            {
-                Debug.LogError("[MetisSTT] JSON parse failed: " + e.Message);
-                yield break;
-            }
-
-            if (parsed == null || string.IsNullOrWhiteSpace(parsed.text))
-            {
-                Debug.LogError("[MetisSTT] Empty transcript or unexpected response. Raw: " + body);
-                yield break;
-            }
-
-            SetTranscript(parsed.text);
-        }
+        RegisterFailure("[MetisSTT] wavData is empty");
+        done?.Invoke(false);
+        yield break;
     }
+
+    string token = (metisApiKey ?? "").Replace("\r", "").Replace("\n", "").Trim();
+    if (string.IsNullOrWhiteSpace(token))
+    {
+        RegisterFailure("[MetisSTT] API key is empty");
+        done?.Invoke(false);
+        yield break;
+    }
+
+    string baseUrl = (metisOpenAIBaseUrl ?? "").TrimEnd('/');
+    if (string.IsNullOrWhiteSpace(baseUrl))
+    {
+        RegisterFailure("[MetisSTT] metisOpenAIBaseUrl is empty");
+        done?.Invoke(false);
+        yield break;
+    }
+
+    string url = baseUrl + "/audio/transcriptions";
+
+    WWWForm form = new WWWForm();
+    form.AddBinaryData("file", wavData, "audio.wav", "audio/wav");
+    form.AddField("model", string.IsNullOrWhiteSpace(metisSttModelName) ? "gpt-4o-transcribe" : metisSttModelName.Trim());
+
+    if (metisSendResponseFormat) form.AddField("response_format", "json");
+    if (metisSendLanguage && !string.IsNullOrWhiteSpace(inputLanguageCode)) form.AddField("language", inputLanguageCode.Trim());
+
+    using (UnityWebRequest req = UnityWebRequest.Post(url, form))
+    {
+        req.SetRequestHeader("Authorization", "Bearer " + token);
+        req.chunkedTransfer = false;
+        req.useHttpContinue = false;
+
+        yield return req.SendWebRequest();
+
+        string body = req.downloadHandler != null ? req.downloadHandler.text : "";
+
+        if (req.result != UnityWebRequest.Result.Success)
+        {
+            RegisterFailure("[MetisSTT] Request failed: " + req.error);
+            done?.Invoke(false);
+            yield break;
+        }
+
+        OpenAITranscriptionResponse parsed = null;
+        try { parsed = JsonUtility.FromJson<OpenAITranscriptionResponse>(body); }
+        catch (Exception e)
+        {
+            RegisterFailure("[MetisSTT] JSON parse failed: " + e.Message);
+            done?.Invoke(false);
+            yield break;
+        }
+
+        if (parsed == null || string.IsNullOrWhiteSpace(parsed.text))
+        {
+            RegisterFailure("[MetisSTT] Empty transcript");
+            done?.Invoke(false);
+            yield break;
+        }
+
+        SetTranscript(parsed.text);
+        done?.Invoke(true);
+    }
+}
 
     // =========================================================
     //  Update UI / Bridge
     // =========================================================
     private void SetTranscript(string text)
     {
+        RegisterSuccess();
+        
         lastTranscript = text;
-
-        // اگر UI می‌خوای:
-        // if (transcriptText != null) transcriptText.text = text;
-
         Debug.Log("Transcript: " + text);
 
         if (autoSubmitToAI && aiMemory != null)
             aiMemory.SubmitVoiceMessage(text);
+    }
+
+    private void RegisterFailure(string reason)
+    {
+        failCount++;
+        Debug.LogWarning($"[WhisperManager] Transcription failed ({failCount}/{failLimitToAutoComplete}). Reason: {reason}");
+
+        onTranscriptionFailed?.Invoke();
+
+        if (failLimitToAutoComplete > 0 && failCount >= failLimitToAutoComplete)
+        {
+            Debug.LogWarning("[WhisperManager] Fail limit reached -> auto completing mission.");
+            onFailLimitReached?.Invoke();
+        }
+    }
+
+    private void RegisterSuccess()
+    {
+        if (resetFailCountOnSuccess)
+            failCount = 0;
     }
 }
