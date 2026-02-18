@@ -2758,17 +2758,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 166754241}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 63716764}
-  m_Father: {fileID: 626574883}
+  m_Father: {fileID: 1314793859}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000030518, y: 0}
+  m_AnchoredPosition: {x: -0.00015258831, y: 0}
   m_SizeDelta: {x: 1092.9087, y: 205.0255}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &166754243
@@ -9681,7 +9681,6 @@ RectTransform:
   m_Children:
   - {fileID: 1885592088}
   - {fileID: 1673622275}
-  - {fileID: 166754242}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -12603,7 +12602,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0001
+  typeCharTime: 0.0075
   fadeController: {fileID: 1334796838}
 --- !u!114 &850679919
 MonoBehaviour:
@@ -13140,7 +13139,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0001
+  typeCharTime: 0.0075
   fadeController: {fileID: 1334796838}
 --- !u!114 &894588194
 MonoBehaviour:
@@ -19557,6 +19556,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 166754242}
   - {fileID: 909960376}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -27245,7 +27245,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0001
+  typeCharTime: 0.0075
   fadeController: {fileID: 1334796838}
 --- !u!114 &1889392627
 MonoBehaviour:
@@ -27551,7 +27551,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0001
+  typeCharTime: 0.0075
   fadeController: {fileID: 1334796838}
 --- !u!114 &1904098639
 MonoBehaviour:
@@ -31189,7 +31189,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0001
+  typeCharTime: 0.0075
   fadeController: {fileID: 1334796838}
 --- !u!114 &2116706837
 MonoBehaviour:
@@ -32092,7 +32092,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0001
+  typeCharTime: 0.0075
   fadeController: {fileID: 1334796838}
 --- !u!114 &2140245312
 MonoBehaviour:
