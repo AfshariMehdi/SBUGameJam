@@ -135,7 +135,7 @@ public abstract class BaseAIMemory : MonoBehaviour
         }
 
         // 3. آپدیت UI (دیالوگ)
-        if (outputText) outputText.SetText(data.dialogue);
+        if (outputText) StartCoroutine(outputText.SetText(data.dialogue));
 
         // 4. آپدیت اسلایدر اقناع
         if (persuasionSlider) {
