@@ -14,12 +14,15 @@ public class AuthManager : MonoBehaviour
     public TextMeshProUGUI statusText;
     public string gameSceneName = "GameScene"; // اسم صحنه بازی
 
+    [Header("Google AI Studio Config")]
+    public string modelName = MetisConfig.DefaultModelName;
+
     private void Start()
     {
-        // اگر قبلاً کلیدی ذخیره شده، لود کن
-        if (PlayerPrefs.HasKey("SavedMetisKey"))
+        // اگر قبلاً کلید گوگل ذخیره شده، لود کن
+        if (PlayerPrefs.HasKey(MetisConfig.ApiKeyPlayerPrefsKey))
         {
-            keyInputField.text = PlayerPrefs.GetString("SavedMetisKey");
+            keyInputField.text = PlayerPrefs.GetString(MetisConfig.ApiKeyPlayerPrefsKey);
         }
 
         confirmButton.onClick.AddListener(OnConfirmClicked);
@@ -44,60 +47,59 @@ public class AuthManager : MonoBehaviour
         statusText.text = "در حال بررسی اعتبار کلید...";
         statusText.color = Color.white;
 
-        // ارسال یک درخواست بسیار سبک (۱ توکن) برای تست
-        string url = "https://api.metisai.ir/openai/v1/chat/completions";
-        string jsonPayload = "{\"model\": \"gpt-4o-mini\", \"messages\": [{\"role\": \"user\", \"content\": \"hi\"}], \"max_tokens\": 1}";
+        // اعتبارسنجی کلید از طریق لیست مدل‌های Google AI Studio (بدون نیاز به بار پردازشی مدل و بدون خطای 503 شلوغی مدل)
+        string url = MetisConfig.GeminiBaseUrl;
+        const int maxAttempts = 2;
 
-        using (UnityWebRequest req = new UnityWebRequest(url, "POST"))
+        for (int attempt = 0; attempt < maxAttempts; attempt++)
         {
-            byte[] body = Encoding.UTF8.GetBytes(jsonPayload);
-            req.uploadHandler = new UploadHandlerRaw(body);
-            req.downloadHandler = new DownloadHandlerBuffer();
-            req.SetRequestHeader("Content-Type", "application/json");
-            req.SetRequestHeader("Authorization", "Bearer " + apiKey);
-
-            yield return req.SendWebRequest();
-
-            if (req.result == UnityWebRequest.Result.Success)
+            using (UnityWebRequest req = UnityWebRequest.Get(url))
             {
-                // === موفقیت ===
-                statusText.text = "تایید شد! ورود به بازی...";
-                statusText.color = Color.green;
+                req.downloadHandler = new DownloadHandlerBuffer();
+                req.certificateHandler = new BypassCertificateHandler();
+                MetisConfig.ApplyGoogleAuthHeaders(req, apiKey);
 
-                // 1. ذخیره در حافظه موقت (برای استفاده در بازی)
-                MetisConfig.APIKey = apiKey;
+                yield return req.SendWebRequest();
 
-                // 2. ذخیره دائمی (برای دفعه بعد)
-                PlayerPrefs.SetString("SavedMetisKey", apiKey);
-                PlayerPrefs.Save();
+                string responseBody = req.downloadHandler != null ? req.downloadHandler.text : string.Empty;
 
-                yield return new WaitForSeconds(1f);
-                SceneManager.LoadScene(gameSceneName);
-            }
-            else
-            {
+                if (req.result == UnityWebRequest.Result.Success && GeminiApiUtility.HasValidModelsList(responseBody))
+                {
+                    // === موفقیت ===
+                    statusText.text = "تایید شد! ورود به بازی...";
+                    statusText.color = Color.green;
+
+                    // ذخیره در حافظه موقت و PlayerPrefs
+                    MetisConfig.SetApiKey(apiKey, persist: true);
+
+                    yield return new WaitForSeconds(1f);
+                    SceneManager.LoadScene(gameSceneName);
+                    yield break;
+                }
+
+                bool canRetry = attempt + 1 < maxAttempts && MetisConfig.IsTransientHttpError(req.responseCode, req.result);
+                if (canRetry)
+                {
+                    yield return new WaitForSeconds(1f);
+                    continue;
+                }
+
                 // === شکست ===
                 confirmButton.interactable = true;
                 long code = req.responseCode;
 
-                if (code == 401)
+                if (req.result == UnityWebRequest.Result.Success)
                 {
-                    statusText.text = "خطا: کلید نامعتبر است (401).";
-                }
-                else if (code == 429)
-                {
-                    statusText.text = "خطا: اعتبار (شارژ) کلید تمام شده است (429).";
-                }
-                else if (code == 0)
-                {
-                    statusText.text = "خطا: اینترنت قطع است.";
+                    statusText.text = "خطا: پاسخ نامعتبر از سرور دریافت شد (احتمال اختلال شبکه یا پروکسی).";
                 }
                 else
                 {
-                    statusText.text = $"خطای ناشناخته: {code}";
+                    statusText.text = GeminiApiUtility.FormatFriendlyError(code, responseBody);
                 }
+
                 statusText.color = Color.red;
-                Debug.LogError(req.error + " | " + req.downloadHandler.text);
+                Debug.LogError(req.error + " | " + responseBody);
+                yield break;
             }
         }
     }

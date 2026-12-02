@@ -1,63 +1,47 @@
 using UnityEngine;
 using UnityEngine.Networking;
-using System.Collections.Generic;
 
 public class MetisAIClient : BaseAIMemory
 {
-    [Header("MetisAI Config")]
-    // نام مدل (چک کنید که در اینسپکتور درست باشد)
-    public string modelName = "gpt-4o-mini"; 
+    [Header("Google Gemini Config")]
+    // نام مدل چت‌بات (پیش‌فرض: gemini-3.5-flash-lite)
+    public string modelName = MetisConfig.DefaultModelName;
 
     protected override string GetApiUrl()
     {
-        return "https://api.metisai.ir/openai/v1/chat/completions";
+        return MetisConfig.GetGenerateContentUrl(modelName);
+    }
+
+    protected override string GetApiUrlForAttempt(int attemptIndex, long lastResponseCode)
+    {
+        string resolvedModel = MetisConfig.ResolveModelForAttempt(modelName, attemptIndex, lastResponseCode);
+        return MetisConfig.GetGenerateContentUrl(resolvedModel);
     }
 
     protected override string GetJsonPayload(string promptWithContext)
     {
-        RequestPayload payload = new RequestPayload();
-        payload.model = modelName;
-        payload.temperature = 1f; // دمای متعادل
-        
-        List<MessageData> messagesList = new List<MessageData>();
-        
-        // 1. پیام سیستم (خواندن مستقیم از Inspector)
-        messagesList.Add(new MessageData { 
-            role = "system", 
-            content = systemPersona 
-        });
-
-        // 2. پیام کاربر + وضعیت بازی
-        messagesList.Add(new MessageData { 
-            role = "user", 
-            content = promptWithContext 
-        });
-
-        payload.messages = messagesList;
-
-        return JsonUtility.ToJson(payload);
+        return GeminiApiUtility.BuildTextRequestJson(
+            systemPersona,
+            promptWithContext,
+            temperature: 1f,
+            jsonResponse: true
+        );
     }
 
     protected override string ParseResponse(string jsonResponse)
     {
-        try {
-            var response = JsonUtility.FromJson<MetisResponse>(jsonResponse);
-            
-            if (response.choices != null && response.choices.Length > 0)
+        try
+        {
+            if (GeminiApiUtility.ExtractTextFromGeminiResponse(jsonResponse, out string content))
             {
-                string content = response.choices[0].message.content;
-
-                // تمیزکاری خروجی (حذف تگ‌های مارک‌داون)
-                if (content.Contains("```"))
-                {
-                    content = content.Replace("```json", "")
-                                     .Replace("```", "")
-                                     .Trim();
-                }
-                return content;
+                return GeminiApiUtility.CleanJsonContent(content);
             }
-        } catch (System.Exception e) {
-            Debug.LogError("MetisAI Parse Error: " + e.Message);
+
+            Debug.LogWarning("Google Gemini returned no text candidates. Raw JSON: " + jsonResponse);
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogError("Gemini Parse Error: " + e.Message);
             Debug.LogWarning("Raw JSON: " + jsonResponse);
         }
         return "{}";
@@ -65,30 +49,10 @@ public class MetisAIClient : BaseAIMemory
 
     protected override void SetupHeaders(UnityWebRequest req)
     {
-        req.SetRequestHeader("Content-Type", "application/json");
-             req.SetRequestHeader("Authorization", "Bearer " + apiKey.Trim());
+        MetisConfig.ApplyGoogleAuthHeaders(req, apiKey);
     }
 
-    // --- کلاس‌های کمکی ---
-    [System.Serializable]
-    private class RequestPayload
-    {
-        public string model;
-        public float temperature;
-        public List<MessageData> messages;
-    }
-
-    [System.Serializable]
-    private class MessageData
-    {
-        public string role;
-        public string content;
-    }
-
-    [System.Serializable] private class MetisResponse { public Choice[] choices; }
-    [System.Serializable] private class Choice { public MessageData message; }
-
-    // --- منوی راست کلیک برای دریافت مدل‌ها ---
+    // --- منوی راست کلیک برای دریافت مدل‌های گوگل جمنای ---
     [ContextMenu("Print Available Models")]
     public void PrintMetisModels()
     {
@@ -97,31 +61,33 @@ public class MetisAIClient : BaseAIMemory
 
     private System.Collections.IEnumerator FetchModelList()
     {
-        string url = "[https://api.tapsage.com/openai/v1/models](https://api.tapsage.com/openai/v1/models)";
-        Debug.Log("Fetching models from: " + url);
+        string url = MetisConfig.GeminiBaseUrl;
+        Debug.Log("Fetching Google Gemini models from: " + url);
 
         using (UnityWebRequest req = UnityWebRequest.Get(url))
         {
-            req.SetRequestHeader("Authorization", "Bearer " + apiKey.Trim());
+            req.certificateHandler = new BypassCertificateHandler();
+            req.SetRequestHeader("x-goog-api-key", apiKey);
             yield return req.SendWebRequest();
 
             if (req.result == UnityWebRequest.Result.Success)
             {
-                Debug.Log("<color=green>--- METIS AI MODELS ---</color>");
+                Debug.Log("<color=green>--- GOOGLE GEMINI MODELS ---</color>");
                 string json = req.downloadHandler.text;
                 ModelListWrapper list = JsonUtility.FromJson<ModelListWrapper>(json);
-                if (list != null && list.data != null)
+                if (list != null && list.models != null)
                 {
-                    foreach (var model in list.data)
-                        Debug.Log($"Model ID: <color=yellow><b>{model.id}</b></color>");
+                    foreach (var model in list.models)
+                        Debug.Log($"Model ID: <color=yellow><b>{model.name}</b></color> ({model.displayName})");
                 }
             }
             else
             {
-                Debug.LogError("Error fetching models: " + req.error);
+                Debug.LogError("Error fetching models: " + req.error + " | " + req.downloadHandler?.text);
             }
         }
     }
-    [System.Serializable] private class ModelListWrapper { public ModelInfo[] data; }
-    [System.Serializable] private class ModelInfo { public string id; }
+
+    [System.Serializable] private class ModelListWrapper { public ModelInfo[] models; }
+    [System.Serializable] private class ModelInfo { public string name; public string displayName; }
 }

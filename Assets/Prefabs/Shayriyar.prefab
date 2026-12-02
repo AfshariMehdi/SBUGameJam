@@ -44,8 +44,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d9e6f660b73b1f948ad2f9b170032771, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KingAIClient
-  apiKey: 'tpsg-69bSPhQjGp2CURHQgEeJrkdBXxLbMtg '
-  modelName: gpt-5-mini
+  modelName: gemini-3.5-flash-lite
   systemPersona: "You are \"Shahryar\", the Dictator King of Khavaran (Final Boss).\r\nYou
     represent Order, Tyranny, and Absolute Ego.\r\nYou speak in MODERN, SHARP, AUTHORITATIVE
     PERSIAN (No archaic words, No poetry).\r\n\r\n*** CRITICAL RULES ***\r\n1. STARTING
