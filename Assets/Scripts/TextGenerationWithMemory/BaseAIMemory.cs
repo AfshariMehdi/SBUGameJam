@@ -7,7 +7,7 @@ using TMPro;
 
 public abstract class BaseAIMemory : MonoBehaviour
 {
-    protected string apiKey = MetisConfig.APIKey;
+    protected string apiKey => MetisConfig.GetApiKey();
     
     
     [Header("Base Settings")]
@@ -67,8 +67,17 @@ public abstract class BaseAIMemory : MonoBehaviour
     }
 
     IEnumerator ProcessRequestWithRetry(string prompt) {
+        if (string.IsNullOrWhiteSpace(apiKey)) {
+            Debug.LogError("Google AI Studio API Key is empty! Please enter your API key in the Main Menu.");
+            if (outputText) StartCoroutine(outputText.SetText("کلید API وارد نشده است."));
+            currentCooldown = 0f;
+            yield break;
+        }
+
         int attempts = 0;
         bool success = false;
+        bool nonRetryableError = false;
+        long lastResponseCode = 0;
         currentCooldown = cooldownTime;
 
         // --- تغییر ۲: ارسال وضعیت روانی NPC به هوش مصنوعی ---
@@ -77,9 +86,9 @@ public abstract class BaseAIMemory : MonoBehaviour
         Debug.Log("SENDING STATE TO AI: " + stateJson);
 
         while (attempts < maxRetries && !success) {
-            if (outputText) outputText.SetText(attempts == 0 ? "..." : $"Retrying ({attempts})...");
+            if (outputText) StartCoroutine(outputText.SetText(attempts == 0 ? "..." : $"Retrying ({attempts})..."));
             
-            string url = GetApiUrl();
+            string url = GetApiUrlForAttempt(attempts, lastResponseCode);
             string jsonPayload = GetJsonPayload(promptWithContext);
 
             using (UnityWebRequest req = new UnityWebRequest(url, "POST")) {
@@ -99,24 +108,21 @@ public abstract class BaseAIMemory : MonoBehaviour
                     HandleSuccessfulResponse(req.downloadHandler.text);
                     success = true;
                 } 
-                // >>>>>>>>> تغییرات را اینجا اعمال کن <<<<<<<<<
-                else if (req.responseCode == 0 || req.result == UnityWebRequest.Result.ConnectionError) {
+                else if (MetisConfig.IsTransientHttpError(req.responseCode, req.result)) {
+                    lastResponseCode = req.responseCode;
                     attempts++;
-                    
-                    // این خط جدید را جایگزین خط قبلی کن:
-                    Debug.LogError($"FAILED (Attempt {attempts}): {req.error} \nURL: {url} \nDetails: {req.downloadHandler?.text}");
-                    
-                    yield return new WaitForSeconds(1f);
+                    Debug.LogError($"FAILED (Attempt {attempts}, HTTP {req.responseCode}): {req.error} \nURL: {url} \nDetails: {req.downloadHandler?.text}");
+                    yield return new WaitForSeconds(req.responseCode == 429 || req.responseCode == 503 ? 1.5f : 1f);
                 } 
-                // >>>>>>>>> پایان تغییرات <<<<<<<<<
                 else {
-                    Debug.LogError("API Error: " + req.downloadHandler.text);
-                    if (outputText) outputText.SetText("Error: " + req.responseCode);
+                    nonRetryableError = true;
+                    Debug.LogError($"API Error (HTTP {req.responseCode}): {req.downloadHandler?.text}");
+                    if (outputText) StartCoroutine(outputText.SetText($"Error: {req.responseCode}"));
                     break;
                 }
             }
         }
-        if (!success && outputText) outputText.SetText("Failed after multiple attempts.");
+        if (!success && !nonRetryableError && outputText) StartCoroutine(outputText.SetText("Failed after multiple attempts."));
     }
 
     private void HandleSuccessfulResponse(string rawJson) {
@@ -124,6 +130,12 @@ public abstract class BaseAIMemory : MonoBehaviour
         string innerJson = ParseResponse(rawJson);
         AIResponseData data = JsonUtility.FromJson<AIResponseData>(innerJson);
         
+        if (data == null) {
+            if (outputText) StartCoroutine(outputText.SetText("Error parsing JSON."));
+            Debug.LogError("AIResponseData was null. Inner JSON: " + innerJson);
+            return;
+        }
+
         // 1. نمایش منطق در کنسول
         Debug.Log($"<color=cyan>AI Logic:</color> {data.reasoning}");
         
@@ -140,7 +152,7 @@ public abstract class BaseAIMemory : MonoBehaviour
         // 4. آپدیت اسلایدر اقناع
         if (persuasionSlider) {
             persuasionSlider.value = currentCharacterState.persuasion;
-            CharacterManager.EV = currentCharacterState.persuasion;
+            if (CharacterManager != null) CharacterManager.EV = currentCharacterState.persuasion;
         }
 
         // 5. بررسی Voice Line (اگر سیستم صوتی دارید)
@@ -162,7 +174,7 @@ public abstract class BaseAIMemory : MonoBehaviour
         }
             
     } catch (System.Exception e) {
-        if (outputText) outputText.SetText("Error parsing JSON.");
+        if (outputText) StartCoroutine(outputText.SetText("Error parsing JSON."));
         Debug.LogError("JSON Parse Error: " + e.Message);
     }
 }
@@ -217,7 +229,8 @@ public abstract class BaseAIMemory : MonoBehaviour
     
     private void OnFirstVoiceModeActivated()
     {
-        UIAnimationManager.Instance.ShowWindow(micGuidePanel, 0.5f);
+        if (UIAnimationManager.Instance != null && micGuidePanel != null)
+            UIAnimationManager.Instance.ShowWindow(micGuidePanel, 0.5f);
     }
 
     
@@ -253,7 +266,8 @@ public abstract class BaseAIMemory : MonoBehaviour
         Debug.Log("Loading Next Stage...");
         if (_sm != null)
         {
-            yield return StartCoroutine(fadeController.FadeOut());
+            if (fadeController != null)
+                yield return StartCoroutine(fadeController.FadeOut());
             
             _sm.NextStage();
         }
@@ -283,6 +297,7 @@ public abstract class BaseAIMemory : MonoBehaviour
 
     // --- متدهای انتزاعی ---
     protected abstract string GetApiUrl();
+    protected virtual string GetApiUrlForAttempt(int attemptIndex, long lastResponseCode) => GetApiUrl();
     protected abstract string GetJsonPayload(string userMessage);
     protected abstract string ParseResponse(string jsonResponse);
 

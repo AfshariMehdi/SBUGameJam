@@ -199,7 +199,7 @@ MonoBehaviour:
   CharacterManager: {fileID: 0}
   maxRetries: 3
   cooldownTime: 5
-  modelName: gpt-4o-mini
+  modelName: gemini-3.5-flash-lite
 --- !u!114 &2989337847637321511
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -227,7 +227,4 @@ MonoBehaviour:
   maxTotalAttempts: 6
   baseRetryDelaySec: 0.8
   maxRetryDelaySec: 6
-  metisOpenAIBaseUrl: https://api.metisai.ir/openai/v1
-  metisSttModelName: gpt-4o-transcribe
-  metisSendLanguage: 1
-  metisSendResponseFormat: 1
+  geminiSttModelName: gemini-3.5-flash-lite

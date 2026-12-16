@@ -16,6 +16,7 @@ public class WhisperManager : MonoBehaviour
     public enum STTProvider
     {
         NLPCloud,
+        [InspectorName("Google Gemini STT")]
         Metis_OpenAIProxy_STT
     }
 
@@ -82,30 +83,10 @@ public class WhisperManager : MonoBehaviour
     [SerializeField] private float maxRetryDelaySec = 6f;       // سقف مکث
 
     // =========================================================
-    //  Metis OpenAI Proxy (Speech-to-Text ساده)
-    //  مطابق داک: base_url = https://api.metisai.ir/openai/v1
-    //  endpoint: POST /audio/transcriptions
+    //  Google Gemini STT (Multimodal Audio Transcription)
     // =========================================================
-    
-    private string metisApiKey = MetisConfig.APIKey;
-
-    [Tooltip("داخل ایران: https://api.metisai.ir/openai/v1 | خارج/تحریم: https://api.tapsage.com/openai/v1")]
-    [SerializeField] private string metisOpenAIBaseUrl = "https://api.metisai.ir/openai/v1";
-
-    [Tooltip("طبق داک متیس برای STT: gpt-4o-transcribe (پیشنهادی)")]
-    [SerializeField] private string metisSttModelName = "whisper-1";
-
-    [Tooltip("اگر خطا دادی، اینو false کن تا language ارسال نشه")]
-    [SerializeField] private bool metisSendLanguage = true;
-
-    [Tooltip("اگر خطا دادی، اینو false کن تا response_format ارسال نشه")]
-    [SerializeField] private bool metisSendResponseFormat = true;
-
-    [Serializable]
-    private class OpenAITranscriptionResponse
-    {
-        public string text;
-    }
+    [Header("Google Gemini STT")]
+    [SerializeField] private string geminiSttModelName = MetisConfig.DefaultModelName;
     
     [Header("Mission Fail-Safe")]
     [SerializeField] private int failLimitToAutoComplete = 3;   // after N failed sends
@@ -145,7 +126,7 @@ public class WhisperManager : MonoBehaviour
                 break;
 
             case STTProvider.Metis_OpenAIProxy_STT:
-                yield return TranscribeWithMetis_OpenAIProxy_STT(wavData, s => success = s);
+                yield return TranscribeWithGoogleGemini_STT(wavData, s => success = s);
                 break;
         }
 
@@ -320,79 +301,92 @@ public class WhisperManager : MonoBehaviour
     }
 
     // =========================================================
-    //  Metis OpenAI Proxy STT (فقط STT ساده، بدون generate/storage/polling)
+    //  Google Gemini STT (Audio Transcription via generateContent)
     // =========================================================
-    private IEnumerator TranscribeWithMetis_OpenAIProxy_STT(byte[] wavData, Action<bool> done)
-{
-    if (wavData == null || wavData.Length == 0)
+    private IEnumerator TranscribeWithGoogleGemini_STT(byte[] wavData, Action<bool> done)
     {
-        RegisterFailure("[MetisSTT] wavData is empty");
-        done?.Invoke(false);
-        yield break;
-    }
-
-    string token = (metisApiKey ?? "").Replace("\r", "").Replace("\n", "").Trim();
-    if (string.IsNullOrWhiteSpace(token))
-    {
-        RegisterFailure("[MetisSTT] API key is empty");
-        done?.Invoke(false);
-        yield break;
-    }
-
-    string baseUrl = (metisOpenAIBaseUrl ?? "").TrimEnd('/');
-    if (string.IsNullOrWhiteSpace(baseUrl))
-    {
-        RegisterFailure("[MetisSTT] metisOpenAIBaseUrl is empty");
-        done?.Invoke(false);
-        yield break;
-    }
-
-    string url = baseUrl + "/audio/transcriptions";
-
-    WWWForm form = new WWWForm();
-    form.AddBinaryData("file", wavData, "audio.wav", "audio/wav");
-    form.AddField("model", string.IsNullOrWhiteSpace(metisSttModelName) ? "gpt-4o-transcribe" : metisSttModelName.Trim());
-
-    if (metisSendResponseFormat) form.AddField("response_format", "json");
-    if (metisSendLanguage && !string.IsNullOrWhiteSpace(inputLanguageCode)) form.AddField("language", inputLanguageCode.Trim());
-
-    using (UnityWebRequest req = UnityWebRequest.Post(url, form))
-    {
-        req.SetRequestHeader("Authorization", "Bearer " + token);
-        req.chunkedTransfer = false;
-        req.useHttpContinue = false;
-
-        yield return req.SendWebRequest();
-
-        string body = req.downloadHandler != null ? req.downloadHandler.text : "";
-
-        if (req.result != UnityWebRequest.Result.Success)
+        if (wavData == null || wavData.Length == 0)
         {
-            RegisterFailure("[MetisSTT] Request failed: " + req.error);
+            RegisterFailure("[GeminiSTT] wavData is empty");
             done?.Invoke(false);
             yield break;
         }
 
-        OpenAITranscriptionResponse parsed = null;
-        try { parsed = JsonUtility.FromJson<OpenAITranscriptionResponse>(body); }
-        catch (Exception e)
+        string token = MetisConfig.GetApiKey();
+        if (string.IsNullOrWhiteSpace(token))
         {
-            RegisterFailure("[MetisSTT] JSON parse failed: " + e.Message);
+            RegisterFailure("[GeminiSTT] Google AI Studio API key is empty");
             done?.Invoke(false);
             yield break;
         }
 
-        if (parsed == null || string.IsNullOrWhiteSpace(parsed.text))
-        {
-            RegisterFailure("[MetisSTT] Empty transcript");
-            done?.Invoke(false);
-            yield break;
-        }
+        string lang = string.IsNullOrWhiteSpace(inputLanguageCode) ? "fa" : inputLanguageCode.Trim();
+        string prompt = $"Transcribe the exact spoken words in this audio (language code: {lang}). Return ONLY the spoken words as plain text with no extra explanation or quotes.";
+        string jsonPayload = GeminiApiUtility.BuildAudioTranscriptionRequestJson(prompt, wavData, "audio/wav", 0f);
 
-        SetTranscript(parsed.text);
-        done?.Invoke(true);
+        const int maxSttAttempts = 3;
+        long lastResponseCode = 0;
+
+        for (int attempt = 0; attempt < maxSttAttempts; attempt++)
+        {
+            string attemptModel = MetisConfig.ResolveModelForAttempt(geminiSttModelName, attempt, lastResponseCode);
+            string url = MetisConfig.GetGenerateContentUrl(attemptModel);
+
+            using (UnityWebRequest req = new UnityWebRequest(url, "POST"))
+            {
+                byte[] bodyRaw = Encoding.UTF8.GetBytes(jsonPayload);
+                req.uploadHandler = new UploadHandlerRaw(bodyRaw);
+                req.downloadHandler = new DownloadHandlerBuffer();
+                req.certificateHandler = new BypassCertificateHandler();
+                MetisConfig.ApplyGoogleAuthHeaders(req, token);
+
+                yield return req.SendWebRequest();
+
+                string body = req.downloadHandler != null ? req.downloadHandler.text : string.Empty;
+
+                if (req.result != UnityWebRequest.Result.Success)
+                {
+                    lastResponseCode = req.responseCode;
+                    bool canRetry = attempt + 1 < maxSttAttempts && MetisConfig.IsTransientHttpError(req.responseCode, req.result);
+                    if (canRetry)
+                    {
+                        Debug.LogWarning($"[GeminiSTT] Transient HTTP {req.responseCode} on attempt {attempt + 1}; retrying...");
+                        yield return new WaitForSeconds(req.responseCode == 429 || req.responseCode == 503 ? 1.5f : 1f);
+                        continue;
+                    }
+
+                    RegisterFailure($"[GeminiSTT] Request failed (HTTP {req.responseCode}): {req.error} | {Truncate(body, 220)}");
+                    done?.Invoke(false);
+                    yield break;
+                }
+
+                string transcript = string.Empty;
+                try
+                {
+                    if (!GeminiApiUtility.ExtractTextFromGeminiResponse(body, out transcript))
+                        transcript = string.Empty;
+                }
+                catch (Exception e)
+                {
+                    RegisterFailure("[GeminiSTT] JSON parse failed: " + e.Message);
+                    done?.Invoke(false);
+                    yield break;
+                }
+
+                transcript = (transcript ?? string.Empty).Trim().Trim('"', '«', '»');
+                if (string.IsNullOrWhiteSpace(transcript))
+                {
+                    RegisterFailure("[GeminiSTT] Empty transcript");
+                    done?.Invoke(false);
+                    yield break;
+                }
+
+                SetTranscript(transcript);
+                done?.Invoke(true);
+                yield break;
+            }
+        }
     }
-}
 
     // =========================================================
     //  Update UI / Bridge

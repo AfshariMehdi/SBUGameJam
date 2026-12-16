@@ -1454,11 +1454,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2387170839fb5534d91c8fbedd8cf6a1, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -4558,11 +4558,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2387170839fb5534d91c8fbedd8cf6a1, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -11496,11 +11496,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2387170839fb5534d91c8fbedd8cf6a1, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -13174,7 +13174,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0075
+  typeCharTime: 0.03
   fadeController: {fileID: 1334796838}
 --- !u!114 &850679919
 MonoBehaviour:
@@ -13801,7 +13801,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0075
+  typeCharTime: 0.03
   fadeController: {fileID: 1334796838}
 --- !u!114 &894588194
 MonoBehaviour:
@@ -14003,7 +14003,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -735, y: 423}
+  m_AnchoredPosition: {x: -1743, y: 1009}
   m_SizeDelta: {x: 341.1191, y: 120.8285}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &909960377
@@ -14075,7 +14075,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -14909,8 +14909,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uFEAD\uFED3\uFE98\uFEE6 \uFE91\uFEEA \uFEE3\uFEAE\uFEA3\uFEE0\uFEEA \uFE91\uFECC\uFEAA"
-  m_isRightToLeft: 1
+  m_text: 
+  m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d5878947a39338f44933de196de8b731, type: 2}
   m_sharedMaterial: {fileID: -4651305957293621940, guid: d5878947a39338f44933de196de8b731, type: 2}
   m_fontSharedMaterials: []
@@ -14936,7 +14936,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 46.3
+  m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -14983,8 +14983,7 @@ MonoBehaviour:
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
   preserveNumbers: 0
   farsi: 1
-  originalText: "\u0631\u0641\u062A\u0646 \u0628\u0647 \u0645\u0631\u062D\u0644\u0647
-    \u0628\u0639\u062F"
+  originalText: 
   fixTags: 1
   forceFix: 0
 --- !u!222 &936434922
@@ -15108,7 +15107,7 @@ VideoPlayer:
   m_TargetAudioSources:
   - {fileID: 0}
   m_DirectAudioVolumes:
-  - 1
+  - 0
   m_Url: 
   m_EnabledAudioTracks: 01
   m_DirectAudioMutes: 00
@@ -18763,11 +18762,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2387170839fb5534d91c8fbedd8cf6a1, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -24127,11 +24126,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2387170839fb5534d91c8fbedd8cf6a1, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -29066,7 +29065,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0075
+  typeCharTime: 0.03
   fadeController: {fileID: 1334796838}
 --- !u!114 &1889392627
 MonoBehaviour:
@@ -29372,7 +29371,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0075
+  typeCharTime: 0.03
   fadeController: {fileID: 1334796838}
 --- !u!114 &1904098639
 MonoBehaviour:
@@ -33308,7 +33307,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0075
+  typeCharTime: 0.03
   fadeController: {fileID: 1334796838}
 --- !u!114 &2116706837
 MonoBehaviour:
@@ -34608,7 +34607,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RTLTypewriter
   typeWriterEffect: 1
-  typeCharTime: 0.0075
+  typeCharTime: 0.03
   fadeController: {fileID: 1334796838}
 --- !u!114 &2140245312
 MonoBehaviour:
