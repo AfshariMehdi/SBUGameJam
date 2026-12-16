@@ -24964,6 +24964,12 @@ MonoBehaviour:
     gameCanvas: {fileID: 0}
   fadeController: {fileID: 1334796838}
   MenuButton: {fileID: 166754242}
+  typewriterAudioSource: {fileID: 0}
+  typewriterClips:
+  - {fileID: 8300000, guid: 3c199d6f6da86eb458c811903fdf8a87, type: 3}
+  - {fileID: 8300000, guid: ec2595b6a56ee864bbeb23b5169e4786, type: 3}
+  - {fileID: 8300000, guid: 09641c2e10c576f4aa17eda6c0222b11, type: 3}
+  typewriterVolume: 0.8
 --- !u!1 &1586220897
 GameObject:
   m_ObjectHideFlags: 0

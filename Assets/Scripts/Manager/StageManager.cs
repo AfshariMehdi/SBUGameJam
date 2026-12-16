@@ -12,6 +12,11 @@ public class StageManager : MonoBehaviour
     private int currentStageIndex = 0;
     public FadeController fadeController;
     public RectTransform MenuButton;
+
+    [Header("Typewriter Audio")]
+    public AudioSource typewriterAudioSource;
+    public AudioClip[] typewriterClips;
+    [Range(0f, 1f)] public float typewriterVolume = 0.8f;
     void Start()
     {
         PrepareStages();
@@ -92,7 +97,7 @@ public class StageManager : MonoBehaviour
     
             if (tw != null)
             {
-
+                ConfigureTypewriterAudio(tw);
                 string textToDisplay = tw.GetComponent<RTLTextMeshPro>().OriginalText;
                 yield return StartCoroutine(tw.SetText(textToDisplay));
                 yield return new WaitUntil(() => tw.IsFinished);
@@ -149,6 +154,39 @@ public class StageManager : MonoBehaviour
             }
             
         }
+    }
+
+    private void ConfigureTypewriterAudio(RTLTypewriter tw)
+    {
+        if (tw == null) return;
+
+        if ((tw.typingClips == null || tw.typingClips.Length == 0) &&
+            typewriterClips != null && typewriterClips.Length > 0)
+        {
+            tw.typingClips = typewriterClips;
+        }
+
+        if (tw.typingClips != null && tw.typingClips.Length > 0)
+        {
+            tw.playTypingSound = true;
+            tw.typingVolume = typewriterVolume;
+            if (tw.typingAudioSource == null)
+                tw.typingAudioSource = EnsureTypewriterAudioSource();
+        }
+    }
+
+    private AudioSource EnsureTypewriterAudioSource()
+    {
+        if (typewriterAudioSource == null)
+        {
+            typewriterAudioSource = GetComponent<AudioSource>();
+            if (typewriterAudioSource == null)
+                typewriterAudioSource = gameObject.AddComponent<AudioSource>();
+        }
+
+        typewriterAudioSource.playOnAwake = false;
+        typewriterAudioSource.spatialBlend = 0f;
+        return typewriterAudioSource;
     }
 
     public void ReturnToMenu()

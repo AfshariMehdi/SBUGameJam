@@ -71,9 +71,13 @@ public class UIManager : MonoBehaviour
 
     private void Deactive()
     {
-        UIAnimationManager.Instance.HideWindow(panel2, 0.5f);
-        UIAnimationManager.Instance.HideWindow(panel1, 0.5f);
-        blackBackground.gameObject.SetActive(false);
+        if (panel1Active) UIAnimationManager.Instance.HideWindow(panel1, 0.5f);
+        if (panel2Active) UIAnimationManager.Instance.HideWindow(panel2, 0.5f);
+        if (panel3Active) UIAnimationManager.Instance.HideWindow(panel3, 0.5f);
+        panel1Active = false;
+        panel2Active = false;
+        panel3Active = false;
+        if (blackBackground != null) blackBackground.gameObject.SetActive(false);
     }
     public void ExitGame()
     {

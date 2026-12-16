@@ -149,6 +149,8 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1900000502}
+  - {fileID: 1900000602}
   - {fileID: 643024603}
   m_Father: {fileID: 1790235599}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2590,6 +2592,10 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1900000102}
+  - {fileID: 1900000202}
+  - {fileID: 1900000302}
+  - {fileID: 1900000402}
   - {fileID: 1461694353}
   m_Father: {fileID: 1790235599}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -4288,6 +4294,858 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -124}
   m_SizeDelta: {x: 800, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1900000101
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000102}
+  - component: {fileID: 1900000104}
+  - component: {fileID: 1900000103}
+  m_Layer: 5
+  m_Name: CreditTitle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1900000102
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000101}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1260130704}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 315}
+  m_SizeDelta: {x: 440, y: 85}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1900000103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9839c2d141529145a431aef4d757ff3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RTLTMPro::RTLTMPro.RTLTextMeshPro
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uFEC3\uFEAE\uFE8D\uFEA3\uFE8E\uFEE5"
+  m_isRightToLeft: 1
+  m_fontAsset: {fileID: 11400000, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_sharedMaterial: {fileID: -4651305957293621940, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4285257215
+  m_fontColor: {r: 1, g: 0.8352941, b: 0.41960785, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 48
+  m_fontSizeBase: 48
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 28
+  m_fontSizeMax: 48
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+  preserveNumbers: 1
+  farsi: 1
+  originalText: "\u0637\u0631\u0627\u062D\u0627\u0646"
+  fixTags: 1
+  forceFix: 0
+--- !u!222 &1900000104
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000101}
+  m_CullTransparentMesh: 1
+--- !u!1 &1900000201
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000202}
+  - component: {fileID: 1900000204}
+  - component: {fileID: 1900000203}
+  m_Layer: 5
+  m_Name: CreditIntro
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1900000202
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000201}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1260130704}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 165}
+  m_SizeDelta: {x: 780, y: 155}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1900000203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9839c2d141529145a431aef4d757ff3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RTLTMPro::RTLTMPro.RTLTextMeshPro
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uFE8D\uFBFE\uFEE6 \uFE91\uFE8E\uFEAF\uFBFC \uFE8D\uFE9B\uFEAE\uFBFC \uFE97\uFECC\uFE8E\uFEE3\uFEE0\uFBFD \uFEED \uFEA9\uFE8D\uFEB3\uFE98\uFE8E\uFEE5 \uFEE3\uFEA4\uFEEE\uFEAD \uFE8D\uFEB3\uFE96 \uFB90\uFEEA \uFEA9\uFEAD \uFE81\uFEE5 \uFB94\uFED4\uFE96 \uFEED \uFB94\uFEEE\u060C \uFEEB\uFEEE\uFEB5 \uFEE3\uFEBC\uFEE8\uFEEE\uFECB\uFBFD \uFEED \uFED7\uFEAA\uFEAD\uFE95 \uFB90\uFEE0\uFEE4\uFE8E\uFE95 \uFEE3\uFEB4\uFBFF\uFEAE \uFEAD\uFEED\uFE8D\uFBFE\uFE96 \uFEAD\uFE8D \uFEE3\uFBFD \uFEB3\uFE8E\uFEAF\uFEE7\uFEAA.\n\uFE8D\uFBFE\uFEAA\uFEE9 \uFB58\uFEAE\uFEA9\uFE8D\uFEAF\uFBFC\u060C \uFEC3\uFEAE\uFE8D\uFEA3\uFBFD \uFEED \uFEA7\uFEE0\uFED6 \uFEA9\uFEE7\uFBFF\uFE8E\uFBFC \uFE8D\uFBFE\uFEE6 \uFE91\uFE8E\uFEAF\uFBFC \uFE91\uFE8E \uFEEB\uFEE4\uFEAE\uFE8D\uFEEB\uFBFD \uFE97\uFBFF\uFEE2 \uFEAF\uFBFE\uFEAE \uFEB7\uFB91\uFEDE \uFB94\uFEAE\uFED3\uFE98\uFEEA \uFE8D\uFEB3\uFE96:"
+  m_isRightToLeft: 1
+  m_fontAsset: {fileID: 11400000, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_sharedMaterial: {fileID: -4651305957293621940, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4293521394
+  m_fontColor: {r: 0.9490196, g: 0.9372549, b: 0.9137255, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 29
+  m_fontSizeBase: 29
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 21
+  m_fontSizeMax: 30
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 10
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+  preserveNumbers: 1
+  farsi: 1
+  originalText: "\u0627\u06CC\u0646 \u0628\u0627\u0632\u06CC \u0627\u062B\u0631\u06CC \u062A\u0639\u0627\u0645\u0644\u06CC \u0648 \u062F\u0627\u0633\u062A\u0627\u0646 \u0645\u062D\u0648\u0631 \u0627\u0633\u062A \u06A9\u0647 \u062F\u0631 \u0622\u0646 \u06AF\u0641\u062A \u0648 \u06AF\u0648\u060C \u0647\u0648\u0634 \u0645\u0635\u0646\u0648\u0639\u06CC \u0648 \u0642\u062F\u0631\u062A \u06A9\u0644\u0645\u0627\u062A \u0645\u0633\u06CC\u0631 \u0631\u0648\u0627\u06CC\u062A \u0631\u0627 \u0645\u06CC \u0633\u0627\u0632\u0646\u062F.\n\u0627\u06CC\u062F\u0647 \u067E\u0631\u062F\u0627\u0632\u06CC\u060C \u0637\u0631\u0627\u062D\u06CC \u0648 \u062E\u0644\u0642 \u062F\u0646\u06CC\u0627\u06CC \u0627\u06CC\u0646 \u0628\u0627\u0632\u06CC \u0628\u0627 \u0647\u0645\u0631\u0627\u0647\u06CC \u062A\u06CC\u0645 \u0632\u06CC\u0631 \u0634\u06A9\u0644 \u06AF\u0631\u0641\u062A\u0647 \u0627\u0633\u062A:"
+  fixTags: 1
+  forceFix: 0
+--- !u!222 &1900000204
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000201}
+  m_CullTransparentMesh: 1
+--- !u!1 &1900000301
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000302}
+  - component: {fileID: 1900000304}
+  - component: {fileID: 1900000303}
+  m_Layer: 5
+  m_Name: CreditNames
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1900000302
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000301}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1260130704}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -72}
+  m_SizeDelta: {x: 760, y: 290}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1900000303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9839c2d141529145a431aef4d757ff3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RTLTMPro::RTLTMPro.RTLTextMeshPro
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uFE8D\uFEE3\uFBFF\uFEAE \uFEA3\uFEB4\uFBFF\uFEE6 \uFECB\uFEE0\uFBFD \uFB58\uFEEE\uFEAD\n\uFEE3\uFEEC\uFEAA\uFBFC \uFE8D\uFED3\uFEB8\uFE8E\uFEAD\uFBFC\n\uFE81\uFEE7\uFE8E\uFEEB\uFBFF\uFE98\uFE8E \uFE91\uFBFF\uFE8E\uFEE7\uFBFD\n\uFEB3\uFBFF\uFEE8\uFE8E \uFEAD\uFEA3\uFBFF\uFEE4\uFBFD"
+  m_isRightToLeft: 1
+  m_fontAsset: {fileID: 11400000, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_sharedMaterial: {fileID: -4651305957293621940, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4285257215
+  m_fontColor: {r: 1, g: 0.8352941, b: 0.41960785, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 34
+  m_fontSizeBase: 34
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 24
+  m_fontSizeMax: 36
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 12
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+  preserveNumbers: 1
+  farsi: 1
+  originalText: "\u0627\u0645\u06CC\u0631 \u062D\u0633\u06CC\u0646 \u0639\u0644\u06CC \u067E\u0648\u0631\n\u0645\u0647\u062F\u06CC \u0627\u0641\u0634\u0627\u0631\u06CC\n\u0622\u0646\u0627\u0647\u06CC\u062A\u0627 \u0628\u06CC\u0627\u0646\u06CC\n\u0633\u06CC\u0646\u0627 \u0631\u062D\u06CC\u0645\u06CC"
+  fixTags: 1
+  forceFix: 0
+--- !u!222 &1900000304
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000301}
+  m_CullTransparentMesh: 1
+--- !u!1 &1900000401
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000402}
+  - component: {fileID: 1900000404}
+  - component: {fileID: 1900000403}
+  m_Layer: 5
+  m_Name: CreditFooter
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1900000402
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000401}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1260130704}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -305}
+  m_SizeDelta: {x: 760, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1900000403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9839c2d141529145a431aef4d757ff3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RTLTMPro::RTLTMPro.RTLTextMeshPro
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uFE91\uFE8E \uFEB3\uFB59\uFE8E\uFEB1 \uFE8D\uFEAF \uFEEB\uFEE4\uFEAE\uFE8D\uFEEB\uFBFD \uFEB7\uFEE4\uFE8E \uFEA9\uFEAD \uFE8D\uFBFE\uFEE6 \uFEE3\uFE8E\uFE9F\uFEAE\uFE8D\uFE9F\uFEEE\uFBFE\uFBFD \uFE97\uFECC\uFE8E\uFEE3\uFEE0\uFBFD"
+  m_isRightToLeft: 1
+  m_fontAsset: {fileID: 11400000, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_sharedMaterial: {fileID: -4651305957293621940, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4292924624
+  m_fontColor: {r: 0.8156863, g: 0.83137256, b: 0.8784314, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 18
+  m_fontSizeMax: 25
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+  preserveNumbers: 1
+  farsi: 1
+  originalText: "\u0628\u0627 \u0633\u067E\u0627\u0633 \u0627\u0632 \u0647\u0645\u0631\u0627\u0647\u06CC \u0634\u0645\u0627 \u062F\u0631 \u0627\u06CC\u0646 \u0645\u0627\u062C\u0631\u0627\u062C\u0648\u06CC\u06CC \u062A\u0639\u0627\u0645\u0644\u06CC"
+  fixTags: 1
+  forceFix: 0
+--- !u!222 &1900000404
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000401}
+  m_CullTransparentMesh: 1
+--- !u!1 &1900000501
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000502}
+  - component: {fileID: 1900000504}
+  - component: {fileID: 1900000503}
+  m_Layer: 5
+  m_Name: TechnicalTitle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1900000502
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000501}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 35579386}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 315}
+  m_SizeDelta: {x: 440, y: 85}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1900000503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9839c2d141529145a431aef4d757ff3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RTLTMPro::RTLTMPro.RTLTextMeshPro
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uFE91\uFEA8\uFEB6 \uFED3\uFEE8\uFBFD"
+  m_isRightToLeft: 1
+  m_fontAsset: {fileID: 11400000, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_sharedMaterial: {fileID: -4651305957293621940, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4285257215
+  m_fontColor: {r: 1, g: 0.8352941, b: 0.41960785, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 48
+  m_fontSizeBase: 48
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 28
+  m_fontSizeMax: 48
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+  preserveNumbers: 1
+  farsi: 1
+  originalText: "\u0628\u062E\u0634 \u0641\u0646\u06CC"
+  fixTags: 1
+  forceFix: 0
+--- !u!222 &1900000504
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000501}
+  m_CullTransparentMesh: 1
+--- !u!1 &1900000601
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1900000602}
+  - component: {fileID: 1900000604}
+  - component: {fileID: 1900000603}
+  m_Layer: 5
+  m_Name: TechnicalBody
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1900000602
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000601}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 35579386}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -75}
+  m_SizeDelta: {x: 820, y: 620}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1900000603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9839c2d141529145a431aef4d757ff3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RTLTMPro::RTLTMPro.RTLTextMeshPro
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "<color=#FFD56B>.1 \uFEEB\uFEEE\uFEB5 \uFEE3\uFEBC\uFEE8\uFEEE\uFECB\uFBFD \uFEED \uFE8D\uFE97\uFEBC\uFE8E\uFEDD \uFE91\uFEEA IPA \uFB94\uFEEE\uFB94\uFEDE:</color>\n\uFE8D\uFEB3\uFE98\uFED4\uFE8E\uFEA9\uFEE9 \uFEE3\uFEB4\uFE98\uFED8\uFBFF\uFEE2 \uFE8D\uFEAF oidutS IA elgooG \uFEED IPA TSER inimeG \uFE91\uFE8E \uFEE3\uFEAA\uFEDD \uFEB3\uFEAE\uFBFE\uFECA etil-hsalf-5.3-inimeg \uFE91\uFEAE\uFE8D\uFBFC \uFB58\uFE8E\uFEB3\uFEA8\uFB95\uFEEE\uFBFE\uFBFD \uFE91\uFEFC\uFEA9\uFEAD\uFEE7\uFB93\u061B \uFEEB\uFEE4\uFEAE\uFE8D\uFEE9 \uFE91\uFE8E \uFB58\uFEAE\uFEB3\uFEEE\uFEE7\uFE8E\uFBFC \uFE8D\uFEA7\uFE98\uFEBC\uFE8E\uFEBB\uFBFD \uFEEB\uFEAE \uFB90\uFE8E\uFEAD\uFE8D\uFB90\uFE98\uFEAE\u060C \uFEA3\uFE8E\uFED3\uFEC8\uFEEA \uFB94\uFED4\uFE98\uFB95\uFEEE \uFEED \uFEA7\uFEAE\uFEED\uFE9F\uFBFD \uFEB3\uFE8E\uFEA7\uFE98\uFE8E\uFEAD\uFBFE\uFE8E\uFED3\uFE98\uFEEA NOSJ \uFE9F\uFEEC\uFE96 \uFB90\uFEE8\uFE98\uFEAE\uFEDD \uFEE3\uFBFF\uFEB0\uFE8D\uFEE5 \uFE8D\uFED7\uFEE8\uFE8E\uFEC9\u060C \uFEA3\uFE8E\uFEDD \uFEAD\uFEED\uFEA3\uFBFD \uFEED \uFEE7\uFE92\uFEAE\uFEA9 \uFB58\uFE8E\uFBFE\uFE8E\uFEE7\uFBFD \uFE91\uFE8E \uFEB7\uFEEC\uFEAE\uFBFE\uFE8E\uFEAD.\n\n<color=#FFD56B>.2 \uFB58\uFEAE\uFEA9\uFE8D\uFEAF\uFEB5 \uFEBB\uFEAA\uFE8D \uFEED \uFE97\uFE92\uFEAA\uFBFE\uFEDE \uFB94\uFED4\uFE98\uFE8E\uFEAD \uFE91\uFEEA \uFEE3\uFE98\uFEE6:</color>\n\uFEBF\uFE92\uFEC2 \uFEBB\uFEAA\uFE8D\uFBFC \uFEE3\uFBFF\uFB91\uFEAE\uFEED\uFED3\uFEEE\uFEE5 \uFE91\uFE8E \uFED3\uFEAE\uFEE3\uFE96 VAW \uFEED \uFE97\uFE92\uFEAA\uFBFE\uFEDE \uFB94\uFED4\uFE98\uFE8E\uFEAD \uFED3\uFE8E\uFEAD\uFEB3\uFBFD \uFE91\uFEEA \uFEE3\uFE98\uFEE6 \uFE8D\uFEAF \uFEC3\uFEAE\uFBFE\uFED6 \uFEB3\uFEAE\uFEED\uFBFE\uFEB2 \uFEEB\uFE8E\uFBFC oiduA inimeG \uFEED duolC PLN \uFE91\uFEAE\uFE8D\uFBFC \uFB7C\uFE8E\uFEDF\uFEB6 \uFEEB\uFE8E\uFBFC \uFEBB\uFEEE\uFE97\uFBFD \uFE91\uFE8E\uFEAF\uFBFC.\n\n<color=#FFD56B>.3 \uFEE3\uFEEE\uFE97\uFEEE\uFEAD \uFE91\uFE8E\uFEAF\uFBFC \uFEED \uFEE3\uFEAA\uFBFE\uFEAE\uFBFE\uFE96 \uFEE3\uFEAE\uFE8D\uFEA3\uFEDE:</color>\n\uFB58\uFBFF\uFE8E\uFEA9\uFEE9 \uFEB3\uFE8E\uFEAF\uFBFC \uFEB7\uFEAA\uFEE9 \uFE91\uFE8E \uFEE3\uFEEE\uFE97\uFEEE\uFEAD 6 ytinU \uFEED \uFEAF\uFE91\uFE8E\uFEE5 \uFE91\uFEAE\uFEE7\uFE8E\uFEE3\uFEEA \uFEE7\uFEEE\uFBFE\uFEB4\uFBFD #C \uFEB7\uFE8E\uFEE3\uFEDE \uFE97\uFE8E\uFBFE\uFBFF\uFEAA \uFEED \uFEAB\uFEA7\uFBFF\uFEAE\uFEE9 \uFB90\uFEE0\uFBFF\uFEAA IPA \uFEA9\uFEAD \uFEE3\uFEE8\uFEEE\u060C \uFE8D\uFEE7\uFE98\uFEA8\uFE8E\uFE8F \uFE97\uFEBC\uFE8E\uFEA9\uFED3\uFBFD \uFEB7\uFEA8\uFEBC\uFBFF\uFE96 \uFEEB\uFE8E\u060C \uFEED\uFBFE\uFEAA\uFBFE\uFEEE\uFEEB\uFE8E\uFBFC \uFE81\uFECF\uFE8E\uFEAF \uFEED \uFB58\uFE8E\uFBFE\uFE8E\uFEE5 \uFEED \uFE97\uFE8E\uFBFE\uFB57 \uFEBB\uFEEE\uFE97\uFBFD \uFEE3\uFE98\uFEEE\uFEE5 \uFEE3\uFECC\uFEAE\uFED3\uFBFD \uFB90\uFE8E\uFEAD\uFE8D\uFB90\uFE98\uFEAE\uFEEB\uFE8E.\n\n<color=#FFD56B>.4 \uFEAD\uFE8D\uFE91\uFEC2 \uFB90\uFE8E\uFEAD\uFE91\uFEAE\uFBFC \uFEED \uFE97\uFE8E\uFBFE\uFB59\uFEEE\uFB94\uFEAE\uFE8D\uFED3\uFBFD \uFED3\uFE8E\uFEAD\uFEB3\uFBFD:</color>\n\uFB58\uFEB8\uFE98\uFBFF\uFE92\uFE8E\uFEE7\uFBFD \uFE8D\uFEAF \uFEE3\uFE98\uFEEE\uFEE5 \uFEAD\uFE8D\uFEB3\uFE96 \uFE91\uFEEA \uFB7C\uFB57 \uFE91\uFE8E \uFE8D\uFE91\uFEB0\uFE8D\uFEAD orPMTLTR \uFEED \uFED3\uFEEE\uFEE7\uFE96 \uFED3\uFE8E\uFEAD\uFEB3\uFBFD ntamrizaV \uFEEB\uFEE4\uFEAE\uFE8D\uFEE9 \uFE91\uFE8E \uFE8D\uFEE7\uFBFF\uFEE4\uFBFF\uFEB8\uFEE6 \uFEEB\uFE8E\uFBFC \uFEAD\uFE8D\uFE91\uFEC2 \uFB90\uFE8E\uFEAD\uFE91\uFEAE\uFBFC \uFE91\uFEAE \uFB58\uFE8E\uFBFE\uFEEA \uFB90\uFE98\uFE8E\uFE91\uFEA8\uFE8E\uFEE7\uFEEA neewTOD \uFE91\uFEAE\uFE8D\uFBFC \uFE97\uFEA0\uFEAE\uFE91\uFEEA \uFE8D\uFBFC \uFEAD\uFEED\uFE8D\uFEE5."
+  m_isRightToLeft: 1
+  m_fontAsset: {fileID: 11400000, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_sharedMaterial: {fileID: -4651305957293621940, guid: d5878947a39338f44933de196de8b731, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4293521394
+  m_fontColor: {r: 0.9490196, g: 0.9372549, b: 0.9137255, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 19
+  m_fontSizeMax: 27
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 6
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 10
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+  preserveNumbers: 1
+  farsi: 1
+  originalText: "<color=#FFD56B>1. \u0647\u0648\u0634 \u0645\u0635\u0646\u0648\u0639\u06CC \u0648 \u0627\u062A\u0635\u0627\u0644 \u0628\u0647 API \u06AF\u0648\u06AF\u0644:</color>\n\u0627\u0633\u062A\u0641\u0627\u062F\u0647 \u0645\u0633\u062A\u0642\u06CC\u0645 \u0627\u0632 Google AI Studio \u0648 Gemini REST API \u0628\u0627 \u0645\u062F\u0644 \u0633\u0631\u06CC\u0639 gemini-3.5-flash-lite \u0628\u0631\u0627\u06CC \u067E\u0627\u0633\u062E\u06AF\u0648\u06CC\u06CC \u0628\u0644\u0627\u062F\u0631\u0646\u06AF\u061B \u0647\u0645\u0631\u0627\u0647 \u0628\u0627 \u067E\u0631\u0633\u0648\u0646\u0627\u06CC \u0627\u062E\u062A\u0635\u0627\u0635\u06CC \u0647\u0631 \u06A9\u0627\u0631\u0627\u06A9\u062A\u0631\u060C \u062D\u0627\u0641\u0638\u0647 \u06AF\u0641\u062A\u06AF\u0648 \u0648 \u062E\u0631\u0648\u062C\u06CC \u0633\u0627\u062E\u062A\u0627\u0631\u06CC\u0627\u0641\u062A\u0647 JSON \u062C\u0647\u062A \u06A9\u0646\u062A\u0631\u0644 \u0645\u06CC\u0632\u0627\u0646 \u0627\u0642\u0646\u0627\u0639\u060C \u062D\u0627\u0644 \u0631\u0648\u062D\u06CC \u0648 \u0646\u0628\u0631\u062F \u067E\u0627\u06CC\u0627\u0646\u06CC \u0628\u0627 \u0634\u0647\u0631\u06CC\u0627\u0631.\n\n<color=#FFD56B>2. \u067E\u0631\u062F\u0627\u0632\u0634 \u0635\u062F\u0627 \u0648 \u062A\u0628\u062F\u06CC\u0644 \u06AF\u0641\u062A\u0627\u0631 \u0628\u0647 \u0645\u062A\u0646:</color>\n\u0636\u0628\u0637 \u0635\u062F\u0627\u06CC \u0645\u06CC\u06A9\u0631\u0648\u0641\u0648\u0646 \u0628\u0627 \u0641\u0631\u0645\u062A WAV \u0648 \u062A\u0628\u062F\u06CC\u0644 \u06AF\u0641\u062A\u0627\u0631 \u0641\u0627\u0631\u0633\u06CC \u0628\u0647 \u0645\u062A\u0646 \u0627\u0632 \u0637\u0631\u06CC\u0642 \u0633\u0631\u0648\u06CC\u0633 \u0647\u0627\u06CC Gemini Audio \u0648 NLP Cloud \u0628\u0631\u0627\u06CC \u0686\u0627\u0644\u0634 \u0647\u0627\u06CC \u0635\u0648\u062A\u06CC \u0628\u0627\u0632\u06CC.\n\n<color=#FFD56B>3. \u0645\u0648\u062A\u0648\u0631 \u0628\u0627\u0632\u06CC \u0648 \u0645\u062F\u06CC\u0631\u06CC\u062A \u0645\u0631\u0627\u062D\u0644:</color>\n\u067E\u06CC\u0627\u062F\u0647 \u0633\u0627\u0632\u06CC \u0634\u062F\u0647 \u0628\u0627 \u0645\u0648\u062A\u0648\u0631 Unity 6 \u0648 \u0632\u0628\u0627\u0646 \u0628\u0631\u0646\u0627\u0645\u0647 \u0646\u0648\u06CC\u0633\u06CC C# \u0634\u0627\u0645\u0644 \u062A\u0627\u06CC\u06CC\u062F \u0648 \u0630\u062E\u06CC\u0631\u0647 \u06A9\u0644\u06CC\u062F API \u062F\u0631 \u0645\u0646\u0648\u060C \u0627\u0646\u062A\u062E\u0627\u0628 \u062A\u0635\u0627\u062F\u0641\u06CC \u0634\u062E\u0635\u06CC\u062A \u0647\u0627\u060C \u0648\u06CC\u062F\u06CC\u0648\u0647\u0627\u06CC \u0622\u063A\u0627\u0632 \u0648 \u067E\u0627\u06CC\u0627\u0646 \u0648 \u062A\u0627\u06CC\u067E \u0635\u0648\u062A\u06CC \u0645\u062A\u0648\u0646 \u0645\u0639\u0631\u0641\u06CC \u06A9\u0627\u0631\u0627\u06A9\u062A\u0631\u0647\u0627.\n\n<color=#FFD56B>4. \u0631\u0627\u0628\u0637 \u06A9\u0627\u0631\u0628\u0631\u06CC \u0648 \u062A\u0627\u06CC\u067E\u0648\u06AF\u0631\u0627\u0641\u06CC \u0641\u0627\u0631\u0633\u06CC:</color>\n\u067E\u0634\u062A\u06CC\u0628\u0627\u0646\u06CC \u0627\u0632 \u0645\u062A\u0648\u0646 \u0631\u0627\u0633\u062A \u0628\u0647 \u0686\u067E \u0628\u0627 \u0627\u0628\u0632\u0627\u0631 RTLTMPro \u0648 \u0641\u0648\u0646\u062A \u0641\u0627\u0631\u0633\u06CC Vazirmatn \u0647\u0645\u0631\u0627\u0647 \u0628\u0627 \u0627\u0646\u06CC\u0645\u06CC\u0634\u0646 \u0647\u0627\u06CC \u0631\u0627\u0628\u0637 \u06A9\u0627\u0631\u0628\u0631\u06CC \u0628\u0631 \u067E\u0627\u06CC\u0647 \u06A9\u062A\u0627\u0628\u062E\u0627\u0646\u0647 DOTween \u0628\u0631\u0627\u06CC \u062A\u062C\u0631\u0628\u0647 \u0627\u06CC \u0631\u0648\u0627\u0646."
+  fixTags: 1
+  forceFix: 0
+--- !u!222 &1900000604
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900000601}
+  m_CullTransparentMesh: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

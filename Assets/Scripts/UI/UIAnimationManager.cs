@@ -3,20 +3,45 @@ using DG.Tweening;
 
 public class UIAnimationManager : MonoBehaviour
 {
-    public static UIAnimationManager Instance { get; private set; }
+    private static UIAnimationManager _instance;
+
+    public static UIAnimationManager Instance
+    {
+        get
+        {
+            if (_instance == null)
+            {
+                _instance = FindAnyObjectByType<UIAnimationManager>();
+                if (_instance == null)
+                {
+                    var go = new GameObject("UIAnimationManager");
+                    _instance = go.AddComponent<UIAnimationManager>();
+                }
+            }
+            return _instance;
+        }
+    }
 
     private void Awake()
     {
-        if (Instance != null && Instance != this)
+        // Keep UIAnimationManager scene-scoped so returning to MainMenu never destroys the new scene's UIManager GameObject
+        if (_instance != null && _instance != this && _instance.gameObject.scene == gameObject.scene)
         {
-            Destroy(gameObject);
+            Destroy(this);
+            return;
         }
-        else
+
+        _instance = this;
+    }
+
+    private void OnDestroy()
+    {
+        if (_instance == this)
         {
-            Instance = this;
-            DontDestroyOnLoad(gameObject);
+            _instance = null;
         }
     }
+
     public void ShowWindow(RectTransform window, float showWindowDuration)
     {
         if (window == null) return;
@@ -40,6 +65,7 @@ public class UIAnimationManager : MonoBehaviour
             .SetUpdate(true)
             .OnComplete(() =>
             {
+                if (fw == null) return;
                 if (!fw.gameObject.activeInHierarchy)
                     fw.gameObject.SetActive(true);
                 
@@ -54,7 +80,8 @@ public class UIAnimationManager : MonoBehaviour
         window.DOKill();
         window.DOScale(0f, hidWindowDuration).SetEase(Ease.InQuad).OnComplete(() =>
         {
-            window.gameObject.SetActive(false);
+            if (window != null)
+                window.gameObject.SetActive(false);
         }).SetUpdate(true);
     }
 }
