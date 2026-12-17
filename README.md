@@ -6,6 +6,13 @@
 
 <h1 align="center">سرزمین خاوران</h1>
 
+<p align="center" dir="ltr">
+  <img src="https://img.shields.io/badge/Unity-6000.3.2f1-222222?style=flat-square&amp;logo=unity&amp;logoColor=white" alt="Unity 6000.3.2f1">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/Language-Persian-00897B?style=flat-square" alt="زبان بازی فارسی">
+</p>
+
 <p align="center">یک بازی داستانی و گفت‌وگومحور به زبان فارسی<br>ساخته‌شده برای <a href="https://gamejam.sbu-ce.ir/">گیم‌جم هوش مصنوعی دانشگاه شهید بهشتی</a><br><strong>تم گیم‌جم</strong> · استفاده از هوش مصنوعی در بازی‌سازی</p>
 
 <p align="center">
@@ -13,12 +20,16 @@
   ·
   <a href="https://github.com/AfshariMehdi/SBUGameJam/releases/download/v1.0/MacOS.rar">دانلود مک</a>
   ·
+  <a href="docs/Khavaran-Gameplay.mp4">تماشای تریلر</a>
+  ·
   <a href="https://github.com/AfshariMehdi/SBUGameJam/releases/tag/v1.0">صفحه‌ی انتشار نسخه‌ی ۱.۰</a>
 </p>
 
 <p align="center">
   <img src="docs/khavaran.gif" width="640" alt="صحنه‌های آغازین فیروز، سرهنگ بیژن، رؤیا، نیما، بی‌بی مهتاب و شهریار">
 </p>
+
+در خاوران، دیالوگ‌ها را خودت به فارسی می‌نویسی. هر شخصیت با توجه به گذشته، باورها و گفت‌وگوهای قبلی‌اش با تو پاسخ می‌دهد.
 
 در هر دور بازی با سه نفر از پنج شخصیت خاوران دیدار می‌کنی. هر کدام چیزی در اختیار دارد که در رویارویی با شهریار به کارت می‌آید.
 
@@ -60,6 +71,20 @@
 <p align="center"><a href="docs/Khavaran-Gameplay.mp4">تماشای تریلر خاوران با صدا · ۴۹ ثانیه</a></p>
 
 <details>
+<summary><strong>فناوری‌های استفاده‌شده</strong></summary>
+
+| فناوری | کاربرد |
+| --- | --- |
+| Unity | موتور بازی‌سازی |
+| C# | پیاده‌سازی منطق بازی و مدیریت مراحل |
+| Google Gemini | تولید پاسخ‌های شخصیت‌ها با توجه به سابقه‌ی گفت‌وگو |
+| Speech-to-Text | تبدیل گفتار فارسی به متن |
+| DOTween | انیمیشن‌های رابط کاربری |
+| RTLTMPro | نمایش متن فارسی از راست به چپ |
+
+</details>
+
+<details>
 <summary><strong>اجرای پروژه در Unity</strong></summary>
 
 <pre dir="ltr"><code>git clone https://github.com/AfshariMehdi/SBUGameJam.git</code></pre>
@@ -73,19 +98,19 @@
 <table dir="rtl">
   <tr>
     <td><a href="https://github.com/AmirHosseinAlipour">امیرحسین علی‌پور</a></td>
-    <td>برنامه‌نویسی منطق بازی، مدیریت مراحل و پیاده‌سازی منوی اصلی</td>
+    <td>برنامه‌نویسی منطق بازی، مدیریت مراحل، پیاده‌سازی منوی اصلی و یکپارچه‌سازی اجزای بازی</td>
   </tr>
   <tr>
     <td><a href="https://github.com/AfshariMehdi">مهدی افشاری</a></td>
-    <td>طراحی شخصیت‌ها، توسعه‌ی سیستم گفت‌وگو با هوش مصنوعی و پیاده‌سازی مرحله‌ی پایانی</td>
+    <td>طراحی شخصیت‌ها، توسعه‌ی سیستم گفت‌وگو با هوش مصنوعی، پیاده‌سازی روایت آغازین و پایانی و مرحله‌ی شهریار</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Anahitabyi">آناهیتا بیانی</a></td>
-    <td>طراحی UI و راهنماها، قابلیت ترنسکرایب</td>
+    <td>طراحی UI و راهنماهای تعاملی، پیاده‌سازی ضبط صدا و تبدیل گفتار فارسی به متن</td>
   </tr>
   <tr>
     <td><a href="https://github.com/SinaSnyder">سینا رحیمی</a></td>
-    <td>گرافیک بازی و شخصیت‌ها</td>
+    <td>طراحی گرافیک بازی و شخصیت‌ها</td>
   </tr>
 </table>
 
