@@ -70,19 +70,6 @@
 
 <p align="center"><a href="docs/Khavaran-Gameplay.mp4">تماشای تریلر خاوران با صدا · ۴۹ ثانیه</a></p>
 
-<details>
-<summary><strong>فناوری‌های استفاده‌شده</strong></summary>
-
-| فناوری | کاربرد |
-| --- | --- |
-| Unity | موتور بازی‌سازی |
-| C# | پیاده‌سازی منطق بازی و مدیریت مراحل |
-| Google Gemini | تولید پاسخ‌های شخصیت‌ها با توجه به سابقه‌ی گفت‌وگو |
-| Speech-to-Text | تبدیل گفتار فارسی به متن |
-| DOTween | انیمیشن‌های رابط کاربری |
-| RTLTMPro | نمایش متن فارسی از راست به چپ |
-
-</details>
 
 <details>
 <summary><strong>اجرای پروژه در Unity</strong></summary>
